@@ -15,8 +15,8 @@
 1. `Project>build.gradle`の`allprojects>repositories`に以下を追加します。
 
  ```
-allprojects {
-    		// GenieeSDK
+	allprojects {
+			// GenieeSDK
 			maven { 
 				url "https://github.com/geniee-ssp/Geniee-Android-SDK/raw/master/repository" 
 			}
@@ -24,10 +24,8 @@ allprojects {
 		    maven{
 		        url "https://imobile-maio.github.io/maven"
 		    }
-
-		}
-}
-    
+	
+	}    
  ```
     
 2. `Module>build.gradle`の`dependencies`に以下を追加します。
@@ -76,10 +74,10 @@ allprojects {
 
   	  ```
 	    dependencies {
-	    	implementation fileTree(include: ['*.jar'], dir: 'libs')
+			implementation fileTree(include: ['*.jar'], dir: 'libs')
 	    	
-		    // Maio AAR integration
-		    implementation(name: 'maio-1.1.1', ext: 'aar')
+			// Maio AAR integration
+			implementation(name: 'maio-1.1.1', ext: 'aar')
 		}
   	  ```
   - `Project Structure`の`Dependencies`に追加されていることを確認します。

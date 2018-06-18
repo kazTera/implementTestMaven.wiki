@@ -17,12 +17,12 @@
 
  ```
 allprojects {
-		repositories {        	
-			// GenieeSDK
-			maven { 
-				url "https://github.com/geniee-ssp/Geniee-Android-SDK/raw/master/repository" 
-			}
+	repositories {        	
+		// GenieeSDK
+		maven { 
+			url "https://github.com/geniee-ssp/Geniee-Android-SDK/raw/master/repository" 
 		}
+	}
 }
  ```
     
@@ -70,13 +70,13 @@ allprojects {
   	  ```
   - `Module/build.gradle`の`dependencies`に追加します。
 
-	    ```
-	   	    dependencies {
-	    	implementation fileTree(include: ['*.jar'], dir: 'libs')		    		    			 
-		    // UnityAds
-			implementation(name: 'unity-ads-2.2.1', ext: ‘aar’)
-		}
-	    ```
+	```
+	dependencies {
+		implementation fileTree(include: ['*.jar'], dir: 'libs')		    		    			 
+		// UnityAds
+		implementation(name: 'unity-ads-2.2.1', ext: ‘aar’)
+	}
+	```
   - `Project Structure`の`Dependencies`に追加されていることを確認します。
 
 ![image](images/add-sdk.png)

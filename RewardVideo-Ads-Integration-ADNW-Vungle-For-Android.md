@@ -28,8 +28,7 @@ allprojects {
         	}
 		}
 }
-    
-    ```
+ ```
     
 2. `Module>build.gradle`の`dependencies`に以下を追加します。
 
@@ -41,7 +40,6 @@ allprojects {
 	    // Vungle
 	    implementation 'com.google.android.gms:play-services-gcm:15.0.1'
     }
-    
  ```
 
 ## 手動でライブラリを導入する
@@ -83,7 +81,7 @@ allprojects {
 		    // Vungle
 		    implementation 'com.google.android.gms:play-services-gcm:15.0.1'
 		}
-		```
+	    ```
   - `Project Structure`の`Dependencies`に追加されていることを確認します。
 
 ![image](images/add-sdk.png)
@@ -153,17 +151,16 @@ allprojects {
         android:name="com.evernote.android.job.JobRescheduleService"
         android:exported="false"
         android:permission="android.permission.BIND_JOB_SERVICE" />
-	```
+    ```
 
 3. SDKが使用するパーミッションを記述します。
 
 
-    ```java
+    ```
     <!--Vungle Required Permissions-->
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="18" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
     <uses-permission android:name="android.permission.WAKE_LOCK" />
-
-	```
+    ```

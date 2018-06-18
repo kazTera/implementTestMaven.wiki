@@ -34,7 +34,7 @@ allprojects {
 		}
 }
     
-    ```
+ ```
     
 2. `Module>build.gradle`の`dependencies`に以下を追加します。
 
@@ -72,19 +72,21 @@ allprojects {
   - libs フォルダに`RewardVideo-Adnws-Android-SDK`フォルダ配下の以下ファイルをコピーします。
 	    - AMoAd-5.2.1.jar
   - `Project/build.gradle`の`allprojects> repositories`に追加します。
-  - `Module/build.gradle`の`dependencies`に追加します。	    dependencies {
+  - `Module/build.gradle`の`dependencies`に追加します。
+ ```
+   	    dependencies {
 	    	implementation fileTree(include: ['*.jar'], dir: 'libs')
 	    	implementation 'com.android.support:appcompat-v7:27.1.1'
 	    	implementation 'com.android.support.constraint:constraint-layout:1.1.1'
 		}
-		```
+ ```
   - `Project Structure`の`Dependencies`に追加されていることを確認します。
 
 ![image](images/add-sdk.png)
 
-```
+ ```
 
-```
+ ```
 ![image](images/build-path.png)
 
 </details>
@@ -99,4 +101,4 @@ allprojects {
     ```
     <!-- Amoad -->
     <activity android:name="com.amoad.AMoAdInterstitialVideoActivity" />
-	```
+    ```

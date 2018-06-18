@@ -28,7 +28,7 @@ allprojects {
 		}
 }
     
-    ```
+ ```
     
 2. `Module>build.gradle`の`dependencies`に以下を追加します。
 
@@ -71,17 +71,17 @@ allprojects {
 		        }
 		    }
 		 }
-		```
+  	  ```
   - `Module/build.gradle`の`dependencies`に追加します。
 
-	    ```
+  	  ```
 	    dependencies {
 	    	implementation fileTree(include: ['*.jar'], dir: 'libs')
 	    	
 		    // Maio AAR integration
 		    implementation(name: 'maio-1.1.1', ext: 'aar')
 		}
-		```
+  	  ```
   - `Project Structure`の`Dependencies`に追加されていることを確認します。
 
 ![image](images/add-sdk.png)

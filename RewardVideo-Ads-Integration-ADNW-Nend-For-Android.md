@@ -29,8 +29,7 @@ allprojects {
 		    }
 		}
 }
-    
-    ```
+ ```
     
 2. `Module>build.gradle`の`dependencies`に以下を追加します。
 
@@ -43,7 +42,6 @@ allprojects {
 	    implementation 'com.android.support:recyclerview-v7:26.1.0'
 	    implementation 'com.android.support:cardview-v7:26.1.0'
     }
-    
  ```
 
 ## 手動でライブラリを導入する
@@ -78,7 +76,7 @@ allprojects {
 		        }
 		    }
 		 }
-		```
+  	  ```
   - `Module/build.gradle`の`dependencies`に追加します。
 
 	    ```    	
@@ -90,7 +88,7 @@ allprojects {
 		    implementation 'com.android.support:recyclerview-v7:26.1.0'
 		    implementation 'com.android.support:cardview-v7:26.1.0'
 		}
-		```
+	    ```
   - `Project Structure`の`Dependencies`に追加されていることを確認します。
 
 ![image](images/add-sdk.png)

@@ -66,18 +66,18 @@ allprojects {
   - libs フォルダに GenieeAdsSDK / jar ファイルをコピーします。
     - `GNAdSDK-<version_number>.jar`
   - `app/build.gradle`の'dependencies'に追加します。
-    - `compile files('libs/GNAdSDK-2.1.4.jar')`
+    - `implementation files('libs/GNAdSDK-3.1.-.jar')`
   - 'Project Structure'の'Dependencies'に追加されていることを確認します。
 
 ![image](images/add-sdk.png)
 
 ```
     dependencies {
-        compile fileTree(include: ['*.jar'], dir: 'libs')
-        compile 'com.android.support:appcompat-v7:24.2.0'
-        compile 'com.android.support.constraint:constraint-layout:1.0.0-alpha7'
-        compile 'com.google.android.gms:play-services-ads:8.1.0'
-        compile files('libs/GNAdSDK-2.1.4.jar')
+        implementation fileTree(include: ['*.jar'], dir: 'libs')
+        implementation 'com.android.support:appcompat-v7:26.1.0'
+        implementation 'com.android.support.constraint:constraint-layout:1.1.0-alpha7'
+        implementation 'com.google.android.gms:play-services-ads:15.0.1'
+        implementation files('libs/GNAdSDK-3.1.0.jar')
     }
 ```
 ![image](images/build-path.png)

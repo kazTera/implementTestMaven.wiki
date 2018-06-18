@@ -24,8 +24,7 @@ allprojects {
 			}
 		}
 }
-    
-    ```
+ ```
     
 2. `Module>build.gradle`の`dependencies`に以下を追加します。
 
@@ -34,7 +33,6 @@ allprojects {
     	// Geniee
         implementation 'jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-UnityAds:2.1.0'
     }
-    
  ```
 
 ## 手動でライブラリを導入する
@@ -69,7 +67,7 @@ allprojects {
 		        }
 		    }
 		 }
-		```
+  	  ```
   - `Module/build.gradle`の`dependencies`に追加します。
 
 	    ```
@@ -78,7 +76,7 @@ allprojects {
 		    // UnityAds
 			implementation(name: 'unity-ads-2.2.1', ext: ‘aar’)
 		}
-		```
+	    ```
   - `Project Structure`の`Dependencies`に追加されていることを確認します。
 
 ![image](images/add-sdk.png)

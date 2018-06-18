@@ -24,8 +24,7 @@ allprojects {
 			}
 		}
 }
-    
-    ```
+ ```
     
 2. `Module>build.gradle`の`dependencies`に以下を追加します。
 
@@ -64,7 +63,7 @@ allprojects {
 	    dependencies {
 	    	implementation fileTree(include: ['*.jar'], dir: 'libs')
 		}
-		```
+	    ``` 
   - `Project Structure`の`Dependencies`に追加されていることを確認します。
 
 ![image](images/add-sdk.png)
@@ -90,7 +89,7 @@ allprojects {
     <meta-data
         android:name="applovin.sdk.key"
         android:value="YOUR_APPLOVIN_SDK_KEY_HERE" />
-	```
+    ```
 
 
 2. AppLovinを使用する場合、`YOUR_APPLOVIN_SDK_KEY_HERE`に指定されているキーを入力して下さい。

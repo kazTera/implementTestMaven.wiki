@@ -175,6 +175,7 @@ allprojects {
 			    implementation 'com.google.android.gms:play-services-gcm:15.0.1'
 			}
 	    ```
+	    
   - `Project Structure`の`Dependencies`に追加されていることを確認します。
 
 ![image](images/add-sdk.png)

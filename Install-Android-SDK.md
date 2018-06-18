@@ -116,24 +116,24 @@ allprojects {
 		android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" 
 		android:screenOrientation="unspecified"/>
 		```
-    	- Videoの場合
-2. SDKが使用する Google Play Services SDK 情報を記述します。
-    - マニフェストファイルの`<application>`に記述します。
+    	- 動画リワードの場合<br>
+		[[動画リワード広告|RewardVideo-Ads-Integration-For-Android]]で記載。
+    	
+2. SDKが使用する Google Play Services SDK 情報を記述します。マニフェストファイルの`<application>`に記述します。
     
-		```
-		<meta-data android:name="com.google.android.gms.version"
-		```
+	```
+	<meta-data android:name="com.google.android.gms.version"
+	```
 
 3. 以下のパーミッションを記述します。
-		
-		```
-		<uses-permission android:name="android.permission.INTERNET"/>
-		<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
-		<uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
-		```
 
+	```
+	<uses-permission android:name="android.permission.INTERNET"/>
+	<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+	<uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
+	```
 
-6. SDKが使用する位置情報取得パーミッションを記述します。（オプション）
+4. SDKが使用する位置情報取得パーミッションを記述します。（オプション）
     - 「ACCESS_COARSE_LOCATION」、「ACCESS_FINE_LOCATION」どちらか一方の記述でも問題ありません。
     - 位置情報利用しない場合については記述不要です。
     ```java

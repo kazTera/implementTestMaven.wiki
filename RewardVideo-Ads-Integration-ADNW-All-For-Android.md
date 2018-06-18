@@ -90,6 +90,7 @@ allprojects {
 2. プロジェクトにGNSRewardAdapterを追加します。
   - libs フォルダーが存在しない場合、必要に応じて作成します。
   - libs フォルダに`GNSRewardAdapter`フォルダ配下の以下ファイルをコピーします。
+  
 	    - GNSRewardAdapter-AdColony2.1.0.jar
 	    - GNSRewardAdapter-Amoad2.1.0.jar
 	    - GNSRewardAdapter-AppLovin2.1.0.jar
@@ -100,6 +101,7 @@ allprojects {
 	    - GNSRewardAdapter-UnityAds2.1.0.jar
 	    - GNSRewardAdapter-Vungle2.1.0.jar
   - libs フォルダに`RewardVideo-Adnws-Android-SDK`フォルダ配下の以下ファイルをコピーします。
+  
 	    - AMoAd-5.2.1.jar
 	    - MediaSDK\_ver\_2\_0\_0.jar
 	    - VNG-moat-mobile-app-kit-2.2.0.jar
@@ -119,12 +121,17 @@ allprojects {
 	    - tapjoyconnectlibrary-11.12.2.jar
 	    - unity-ads-2.2.1.aar
 	    - vungle-android-sdk-6.2.5.jar
+
+	    
   - libs フォルダに`RewardVideo-Adnws-Android-SDK>AdColony`フォルダ配下の以下フォルダをコピーします。
+ 
 	    - arm64-v8a
 	    - armeabi
 	    - armeabi-v7a
 	    - x86
 	    - x86_64
+
+	    
   - `Project/build.gradle`の`allprojects> repositories`に追加します。
 
   

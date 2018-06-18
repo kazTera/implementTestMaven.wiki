@@ -36,10 +36,10 @@ allprojects {
 
  ```
     dependencies {	
-    	implementation fileTree(include: ['*.jar'], dir: 'libs')
-	    
-    	// Geniee
-        implementation 'jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-CAReward:2.1.0'
+		implementation fileTree(include: ['*.jar'], dir: 'libs')
+		    
+		// Geniee
+		implementation 'jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-CAReward:2.1.0'
     }
     
  ```

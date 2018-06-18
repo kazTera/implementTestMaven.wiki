@@ -17,12 +17,12 @@
 
  ```
 allprojects {
-		repositories {        	
-    		// GenieeSDK
-			maven { 
-				url "https://github.com/geniee-ssp/Geniee-Android-SDK/raw/master/repository" 
-			}
+	repositories {        	
+		// GenieeSDK
+		maven { 
+			url "https://github.com/geniee-ssp/Geniee-Android-SDK/raw/master/repository" 
 		}
+	}
 }
  ```
     
@@ -58,10 +58,10 @@ allprojects {
   	    - tapjoyconnectlibrary-11.12.2.jar
   - `Module/build.gradle`の`dependencies`に追加します。
 
-	    ```
-	    dependencies {
-	    	implementation fileTree(include: ['*.jar'], dir: 'libs')		}
-	    ```
+	```
+	dependencies {
+		implementation fileTree(include: ['*.jar'], dir: 'libs')		}
+	```
   - `Project Structure`の`Dependencies`に追加されていることを確認します。
 
 ![image](images/add-sdk.png)
@@ -81,10 +81,6 @@ allprojects {
     - マニフェストファイルの`<application>`に記述します。
     
     ```
-	<meta-data
-	android:name="com.google.android.gms.version"
-	android:value="@integer/google_play_services_version" />
-
     <!-- Tapjoy -->
     <activity
         android:name="com.tapjoy.TJAdUnitActivity"

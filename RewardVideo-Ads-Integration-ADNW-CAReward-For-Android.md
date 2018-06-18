@@ -23,12 +23,12 @@
 
  ```
 allprojects {
-		repositories {        	
-    		// GenieeSDK
-			maven { 
-				url "https://github.com/geniee-ssp/Geniee-Android-SDK/raw/master/repository" 
-			}
+	repositories {        	
+		// GenieeSDK
+		maven { 
+			url "https://github.com/geniee-ssp/Geniee-Android-SDK/raw/master/repository" 
 		}
+	}
 }
  ```
     
@@ -61,17 +61,17 @@ allprojects {
 
 2. プロジェクトにGNSRewardAdapterを追加します。
   - libs フォルダーが存在しない場合、必要に応じて作成します。
-  - libs フォルダに`GNSRewardAdapter`フォルダ配下の以下ファイルをコピーします。
+  - libs フォルダに`GNSRewardAdapter`フォルダ配下の以下ファイルをコピーします。<br>
 	    - GNSRewardAdapter-CAReward2.1.0.jar
-  - libs フォルダに`RewardVideo-Adnws-Android-SDK`フォルダ配下の以下ファイルをコピーします。
+  - libs フォルダに`RewardVideo-Adnws-Android-SDK`フォルダ配下の以下ファイルをコピーします。<br>
 	    - MediaSDK\_ver\_2\_0\_0.jar
   - `Module/build.gradle`の`android`と`dependencies`に追加します。
-
-	    ```
-	   dependencies {
-	    	implementation fileTree(include: ['*.jar'], dir: 'libs')
-		}
-	    ```
+	
+	```
+	dependencies {
+		implementation fileTree(include: ['*.jar'], dir: 'libs')
+	}
+	```
   - `Project Structure`の`Dependencies`に追加されていることを確認します。
 
 ![image](images/add-sdk.png)

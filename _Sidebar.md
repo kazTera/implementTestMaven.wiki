@@ -10,6 +10,7 @@
   - [[インタースティシャル広告|Interstitial-Integration-For-Android]]
   - [[ネイティブ広告|Native-Ads-Integration-For-Android]]
   - [[動画広告|Video-Ads-Integration-For-Android]]
+  - [[動画リワード広告|RewardVideo-Ads-Integration-For-Android]]
   - メディエーション
 	  - [[全アドネットワークの一括実装|RewardVideo-Ads-Integration-ADNW-All-For-Android]]
 	  - [[Maio|RewardVideo-Ads-Integration-ADNW-Maio-For-Android]]

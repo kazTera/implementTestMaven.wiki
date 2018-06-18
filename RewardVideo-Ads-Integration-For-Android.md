@@ -67,7 +67,6 @@ Android 動画広告配信には、下記クラスを使用します。
 2. `GNSRewardVideoAd`のインスタンスを`ZoneID`を指定して作成します。
 
 
-
     ```
    private GNSRewardVideoAd mReward;
 
@@ -76,6 +75,7 @@ Android 動画広告配信には、下記クラスを使用します。
     ```
 
 3. `GNAdVideoListener`インタフェースを実装します。
+
 
     ```
 mReward.setRewardVideoAdListener(new GNSRewardVideoAdListener() {

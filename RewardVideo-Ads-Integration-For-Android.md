@@ -27,7 +27,7 @@ GenieeSDKでは、メディエーション機能により各アドネットワ�
 	
 	動画リワードでは、アドネットワーク毎のSDKの設定とアダプター(`GNSRewardAdapter`)の設定が必要です。<br>
 	全アドネットワークを一括で設定するには、以下リンクの導入方法を参照して下さい。<br>
-	[全アドネットワークの一括実装](https://github.com/geniee-ssp/Geniee-Android-SDK/wiki/RewardVideo-Ads-Integration-ADNW-All-For-Android)
+	[全アドネットワークの一括実装](RewardVideo-Ads-Integration-ADNW-All-For-Android)
 	<br>
 
 		
@@ -35,14 +35,14 @@ GenieeSDKでは、メディエーション機能により各アドネットワ�
 
 	| アドネットワーク　　　　　　　　　　　　　 | 検証済みバージョン　　　　|
 	|:-----------|------------:|
-	| [maio](https://github.com/geniee-ssp/Geniee-Android-SDK/wiki/RewardVideo-Ads-Integration-ADNW-Maio-For-Android) | 1.1.1 |
-	| [AppLovin](https://github.com/geniee-ssp/Geniee-Android-SDK/wiki/RewardVideo-Ads-Integration-ADNW-Applovin-For-Android) | 8.0.1 | 
-	| [Unity Ads](https://github.com/geniee-ssp/Geniee-Android-SDK/wiki/RewardVideo-Ads-Integration-ADNW-UnityAds-For-Android) | 2.2.1 | 
-	| [AdColony](https://github.com/geniee-ssp/Geniee-Android-SDK/wiki/RewardVideo-Ads-Integration-ADNW-AdColony-For-Android) | 3.3.3 | 
-	| [CAReward](https://github.com/geniee-ssp/Geniee-Android-SDK/wiki/RewardVideo-Ads-Integration-ADNW-CAReward-For-Android) | 2.0.0 | 
-	| [Tapjoy](https://github.com/geniee-ssp/Geniee-Android-SDK/wiki/RewardVideo-Ads-Integration-ADNW-Tapjoy-For-Android) | 11.12.2 | 
-	| [Vungle](https://github.com/geniee-ssp/Geniee-Android-SDK/wiki/RewardVideo-Ads-Integration-ADNW-Vungle-For-Android) | 6.2.5 | 
-	| [Nend](https://github.com/geniee-ssp/Geniee-Android-SDK/wiki/RewardVideo-Ads-Integration-ADNW-Nend-For-Android) | 4.0.4 | 
+	| [maio](RewardVideo-Ads-Integration-ADNW-Maio-For-Android) | 1.1.1 |
+	| [AppLovin](RewardVideo-Ads-Integration-ADNW-Applovin-For-Android) | 8.0.1 | 
+	| [Unity Ads](RewardVideo-Ads-Integration-ADNW-UnityAds-For-Android) | 2.2.1 | 
+	| [AdColony](RewardVideo-Ads-Integration-ADNW-AdColony-For-Android) | 3.3.3 | 
+	| [CAReward](RewardVideo-Ads-Integration-ADNW-CAReward-For-Android) | 2.0.0 | 
+	| [Tapjoy](RewardVideo-Ads-Integration-ADNW-Tapjoy-For-Android) | 11.12.2 | 
+	| [Vungle](RewardVideo-Ads-Integration-ADNW-Vungle-For-Android) | 6.2.5 | 
+	| [Nend](RewardVideo-Ads-Integration-ADNW-Nend-For-Android) | 4.0.4 | 
 	| [AMoAd](https://github.com/geniee-ssp/RewardVideo-Ads-Integration-ADNW-Amoad-For-Android) | 5.2.1 | 
 
 

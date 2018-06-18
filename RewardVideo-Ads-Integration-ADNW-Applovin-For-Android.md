@@ -60,11 +60,11 @@ allprojects {
 	    - applovin-sdk-8.0.1.jar
   - `Module/build.gradle`の`dependencies`に追加します。
 
-	    ```    	
-	    dependencies {
-	    	implementation fileTree(include: ['*.jar'], dir: 'libs')
-		}
-	    ``` 
+	```    	
+	dependencies {
+		implementation fileTree(include: ['*.jar'], dir: 'libs')
+	}
+	``` 
   - `Project Structure`の`Dependencies`に追加されていることを確認します。
 
 ![image](images/add-sdk.png)

@@ -6,7 +6,13 @@ SDK 導入トラブルの解析には、Debugログ出力することで、原�
 ## Debugログ出力の設定
 
 - ログ出力フラグを設定します。
-    ```java
+	- 動画リワード以外 
+    ```
+    adView.setLogPriority(GNAdLogger.INFO);
+    ```
+	- 動画リワード
+		- マニフェストファイルの`<application>`に記述します。
+    ```
     adView.setLogPriority(GNAdLogger.INFO);
     ```
 

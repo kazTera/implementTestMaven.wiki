@@ -90,47 +90,48 @@ allprojects {
 
 1. SDKが使用するアクティビティの情報を記述します。
     
-    - マニフェストファイルの`<application>`に記述します。
-    
-    ```
-    <!-- Banner -->
-    <activity android:name="jp.co.geniee.gnadsdk.banner.GNAdWebActivity"
-	android:label="@string/app_name" android:screenOrientation="portrait"/>
+    - マニフェストファイルの`<application>`に記述します。<br>
+    	- Bannerの場合
+		    	
+		```
+		<!-- Banner -->
+		<activity android:name="jp.co.geniee.gnadsdk.banner.GNAdWebActivity"
+		android:label="@string/app_name" android:screenOrientation="portrait"/>
+		```
+    	- Interstitialの場合
+    	
+		```
+		<!-- Interstitial -->
+		<activity android:name="jp.co.geniee.gnadsdk.interstitial.GNInterstitialActivity" 
+		android:theme="@android:style/Theme.Translucent" 
+		android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" 
+		android:screenOrientation="behind"/>
+		```
+    	- Videoの場合
 
-    <!-- Interstitial -->
-	<activity android:name="jp.co.geniee.gnadsdk.interstitial.GNInterstitialActivity" 
-    android:theme="@android:style/Theme.Translucent" 
-    android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" 
-    android:screenOrientation="behind"/>
-
-    <!-- Video -->
-    <activity android:name="jp.co.geniee.gnadsdk.video.GNVideoViewActivity" 
-    android:theme="@android:style/Theme.Translucent" 
-    android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" 
-    android:screenOrientation="unspecified"/>
-	```
-
+		```
+		<!-- Video -->
+		<activity android:name="jp.co.geniee.gnadsdk.video.GNVideoViewActivity" 
+		android:theme="@android:style/Theme.Translucent" 
+		android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" 
+		android:screenOrientation="unspecified"/>
+		```
+    	- Videoの場合
 2. SDKが使用する Google Play Services SDK 情報を記述します。
     - マニフェストファイルの`<application>`に記述します。
-    ```java
-    <meta-data android:name="com.google.android.gms.version"
-	android:value="@integer/google_play_services_version"/>
-	```
+    
+		```
+		<meta-data android:name="com.google.android.gms.version"
+		```
 
-3. SDKが使用するインターネットのパーミッションを記述します。
-    ```java
-    <uses-permission android:name="android.permission.INTERNET"/>
-	```
+3. 以下のパーミッションを記述します。
+		
+		```
+		<uses-permission android:name="android.permission.INTERNET"/>
+		<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+		<uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
+		```
 
-4. SDKが使用するネットワーク接続状態確認のパーミッションを記述します。
-    ```java
-    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
-	```
-
-5. SDKが使用する Google Play Services SDK のパーミッションを記述します。
-    ```java
-    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
-	```
 
 6. SDKが使用する位置情報取得パーミッションを記述します。（オプション）
     - 「ACCESS_COARSE_LOCATION」、「ACCESS_FINE_LOCATION」どちらか一方の記述でも問題ありません。

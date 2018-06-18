@@ -17,15 +17,15 @@
 
  ```
 allprojects {
-		repositories {
-    		// GenieeSDK
-			maven { 
-				url "https://github.com/geniee-ssp/Geniee-Android-SDK/raw/master/repository" 
-		    //Adcolony SDK
-		    maven {
-		        url  "https://adcolony.bintray.com/AdColony"
-		    }
-		}
+	repositories {
+		// GenieeSDK
+		maven { 
+			url "https://github.com/geniee-ssp/Geniee-Android-SDK/raw/master/repository" 
+	    //Adcolony SDK
+	    maven {
+	        url  "https://adcolony.bintray.com/AdColony"
+	    }
+	}
 }
     
  ```
@@ -61,28 +61,28 @@ allprojects {
 	    - GNSRewardAdapter-AdColony2.1.0.jar
   - libs フォルダに`RewardVideo-Adnws-Android-SDK`フォルダ配下の以下ファイルをコピーします。<br>
 	    - adcolony-3.3.3.jar
-  - libs フォルダに`RewardVideo-Adnws-Android-SDK>AdColony`フォルダ配下の以下フォルダをコピーします。
-	    - arm64-v8a
-	    - armeabi
-	    - armeabi-v7a
-	    - x86
-	    - x86_64
+  - libs フォルダに`RewardVideo-Adnws-Android-SDK>AdColony`フォルダ配下の以下フォルダをコピーします。<br>
+	    - arm64-v8a<br>
+	    - armeabi<br>
+	    - armeabi-v7a<br>
+	    - x86<br>
+	    - x86_64<br>
 
   - `Module/build.gradle`の`android`と`dependencies`に追加します。
 
- 		```
-		android {
-	        sourceSets {
-		        main {
-		            jniLibs.srcDirs = ['libs']
-		        }
-		    }
-    	}
-
-	    dependencies {
-	    	implementation fileTree(include: ['*.jar'], dir: 'libs')
-		}
- 		```
+	```
+	android {
+	    sourceSets {
+	        main {
+	            jniLibs.srcDirs = ['libs']
+	        }
+	    }
+	}
+	
+	dependencies {
+		implementation fileTree(include: ['*.jar'], dir: 'libs')
+	}
+	```
   - `Project Structure`の`Dependencies`に追加されていることを確認します。
 
 ![image](images/add-sdk.png)

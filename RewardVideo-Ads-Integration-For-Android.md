@@ -79,7 +79,7 @@ Android 動画広告配信には、下記クラスを使用します。
 
 
 	```
-mReward.setRewardVideoAdListener(new GNSRewardVideoAdListener() {
+	mReward.setRewardVideoAdListener(new GNSRewardVideoAdListener() {
 	   @Override
 	   public void rewardVideoAdDidReceiveAd() {
 	       Log.i("GNSReward", "動画広告ロード成功");

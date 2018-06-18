@@ -15,20 +15,20 @@
 ## Mavenでライブラリを導入する
 1. `Project>build.gradle`の`allprojects>repositories`に以下を追加します。
 
- ```
+```
 allprojects {
-		repositories {        	
-    		// GenieeSDK
-			maven { 
-				url "https://github.com/geniee-ssp/Geniee-Android-SDK/raw/master/repository" 
-			}
-			// VangleSDK
-        	maven { 
-        		url 'https://jitpack.io' 
-        	}
+	repositories {        	
+		// GenieeSDK
+		maven { 
+			url "https://github.com/geniee-ssp/Geniee-Android-SDK/raw/master/repository" 
 		}
+		// VangleSDK
+		maven { 
+			url 'https://jitpack.io' 
+		}
+	}
 }
- ```
+```
     
 2. `Module>build.gradle`の`dependencies`に以下を追加します。
 
@@ -68,20 +68,20 @@ allprojects {
 	    - converter-gson-2.2.0.jar<br>
 	    - fetch-1.1.5.jar<br>
 	    - gson-2.7.jar<br>
-	    - logging-interceptor-3.7.0.jar	  <br>  
+	    - logging-interceptor-3.7.0.jar<br>  
 	    - okhttp-3.7.0.jar<br>
 	    - okio-1.12.0.jar<br>
 	    - retrofit-2.2.0.jar<br>
 	    - vungle-android-sdk-6.2.5.jar<br>
   - `Module/build.gradle`の`android`と`dependencies`に追加します。
 
-	    ```
-	    dependencies {
-	    	implementation fileTree(include: ['*.jar'], dir: 'libs')		
-			// Vungle
-			implementation 'com.google.android.gms:play-services-gcm:15.0.1'
-		}
-	    ```
+	```
+	dependencies {
+		implementation fileTree(include: ['*.jar'], dir: 'libs')		
+		// Vungle
+		implementation 'com.google.android.gms:play-services-gcm:15.0.1'
+	}
+	```
   - `Project Structure`の`Dependencies`に追加されていることを確認します。
 
 ![image](images/add-sdk.png)

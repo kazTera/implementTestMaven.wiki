@@ -16,20 +16,20 @@
 
 1. `Project>build.gradle`の`allprojects>repositories`に以下を追加します。
 
- ```
+```
 allprojects {
-		repositories {        	
-			// GenieeSDK
-			maven { 
-				url "https://github.com/geniee-ssp/Geniee-Android-SDK/raw/master/repository" 
-			}
-			// nendSDK
-        	maven {
-		        url 'http://fan-adn.github.io/nendSDK-Android-lib/library'
-		    }
+	repositories {        	
+		// GenieeSDK
+		maven { 
+			url "https://github.com/geniee-ssp/Geniee-Android-SDK/raw/master/repository" 
 		}
+		// nendSDK
+		maven {
+		    url 'http://fan-adn.github.io/nendSDK-Android-lib/library'
+		}
+	}
 }
- ```
+```
     
 2. `Module>build.gradle`の`dependencies`に以下を追加します。
 
@@ -81,12 +81,12 @@ allprojects {
 
 	    ```    	
 	    dependencies {
-	    	implementation fileTree(include: ['*.jar'], dir: 'libs')
+			implementation fileTree(include: ['*.jar'], dir: 'libs')
 			 
-		    // Nend
-		    implementation(name:'nend-sdk-4.0.4', ext:'aar')
-		    implementation 'com.android.support:recyclerview-v7:26.1.0'
-		    implementation 'com.android.support:cardview-v7:26.1.0'
+			// Nend
+			implementation(name:'nend-sdk-4.0.4', ext:'aar')
+			implementation 'com.android.support:recyclerview-v7:26.1.0'
+			implementation 'com.android.support:cardview-v7:26.1.0'
 		}
 	    ```
   - `Project Structure`の`Dependencies`に追加されていることを確認します。

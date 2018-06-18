@@ -35,14 +35,14 @@ GenieeSDKでは、メディエーション機能により各アドネットワ�
 
 	| アドネットワーク　　　　　　　　　　　　　 | 検証済みバージョン　　　　|
 	|:-----------|------------:|
-	| [maio](https://github.com/geniee-ssp/Geniee-Android-SDK/wiki/Install-Android-SDK) | 1.1.1 |
-	| [AppLovin](https://github.com/geniee-ssp/Geniee-Android-SDK/wiki/Install-Android-SDK) | 8.0.1 | 
-	| [Unity Ads](https://github.com/geniee-ssp/Geniee-Android-SDK/wiki/Install-Android-SDK) | 2.2.1 | 
+	| [maio](https://github.com/geniee-ssp/Geniee-Android-SDK/wiki/RewardVideo-Ads-Integration-ADNW-Maio-For-Android) | 1.1.1 |
+	| [AppLovin](https://github.com/geniee-ssp/Geniee-Android-SDK/wiki/RewardVideo-Ads-Integration-ADNW-Applovin-For-Android) | 8.0.1 | 
+	| [Unity Ads](https://github.com/geniee-ssp/Geniee-Android-SDK/wiki/RewardVideo-Ads-Integration-ADNW-UnityAds-For-Android) | 2.2.1 | 
 	| [AdColony](https://github.com/geniee-ssp/Geniee-Android-SDK/wiki/RewardVideo-Ads-Integration-ADNW-AdColony-For-Android) | 3.3.3 | 
 	| [CAReward](https://github.com/geniee-ssp/Geniee-Android-SDK/wiki/RewardVideo-Ads-Integration-ADNW-CAReward-For-Android) | 2.0.0 | 
 	| [Tapjoy](https://github.com/geniee-ssp/Geniee-Android-SDK/wiki/RewardVideo-Ads-Integration-ADNW-Tapjoy-For-Android) | 11.12.2 | 
-	| [Vungle](https://github.com/geniee-ssp/Geniee-Android-SDK/wiki/Install-Android-SDK) | 6.2.5 | 
-	| [Nend](https://github.com/geniee-ssp/Geniee-Android-SDK/wiki/RewardVideo-Ads-Integration-ADNW-Vungle-For-Android) | 4.0.4 | 
+	| [Vungle](https://github.com/geniee-ssp/Geniee-Android-SDK/wiki/RewardVideo-Ads-Integration-ADNW-Vungle-For-Android) | 6.2.5 | 
+	| [Nend](https://github.com/geniee-ssp/Geniee-Android-SDK/wiki/RewardVideo-Ads-Integration-ADNW-Nend-For-Android) | 4.0.4 | 
 	| [AMoAd](https://github.com/geniee-ssp/RewardVideo-Ads-Integration-ADNW-Amoad-For-Android) | 5.2.1 | 
 
 
@@ -77,6 +77,7 @@ import jp.co.geniee.gnadsdk.rewardvideo.GNSVideoRewardException;
 
 3. `GNAdVideoListener`インタフェースを実装します。
 
+    
     ```
 mReward.setRewardVideoAdListener(new GNSRewardVideoAdListener() {
 	   @Override

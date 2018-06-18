@@ -104,7 +104,7 @@ Android 動画広告配信には、下記クラスを使用します。
 	       	" Code:" + e.getCode() + " " +
 	       	 e.getMessage());
 	   }
-});
+	});
 
 
 

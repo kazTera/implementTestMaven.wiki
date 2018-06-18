@@ -150,33 +150,33 @@ allprojects {
 
 	 
     ```
-		android {
-			sourceSets {
-			    main {
-			        jniLibs.srcDirs = ['libs']
-			    }
-			}
+	android {
+		sourceSets {
+		    main {
+		        jniLibs.srcDirs = ['libs']
+		    }
 		}
+	}
+		
+	dependencies {
+		implementation fileTree(include: ['*.jar'], dir: 'libs')
+		implementation 'com.android.support:appcompat-v7:27.1.1'
+		implementation 'com.android.support.constraint:constraint-layout:1.1.1'
+		    
+		// Maio AAR integration
+		implementation(name: 'maio-1.1.1', ext: 'aar')
+		 
+		// UnityAds
+		implementation(name: 'unity-ads-2.2.1', ext: ‘aar’)
+		 
+		// Nend
+		implementation(name:'nend-sdk-4.0.4', ext:'aar')
+		implementation 'com.android.support:recyclerview-v7:26.1.0'
+		implementation 'com.android.support:cardview-v7:26.1.0'
 			
-		dependencies {
-			implementation fileTree(include: ['*.jar'], dir: 'libs')
-			implementation 'com.android.support:appcompat-v7:27.1.1'
-			implementation 'com.android.support.constraint:constraint-layout:1.1.1'
-			    
-			// Maio AAR integration
-			implementation(name: 'maio-1.1.1', ext: 'aar')
-			 
-			// UnityAds
-			implementation(name: 'unity-ads-2.2.1', ext: ‘aar’)
-			 
-			// Nend
-			implementation(name:'nend-sdk-4.0.4', ext:'aar')
-			implementation 'com.android.support:recyclerview-v7:26.1.0'
-			implementation 'com.android.support:cardview-v7:26.1.0'
-				
-			// Vungle
-			implementation 'com.google.android.gms:play-services-gcm:15.0.1'
-		}
+		// Vungle
+		implementation 'com.google.android.gms:play-services-gcm:15.0.1'
+	}
     ```
 	    
   - `Project Structure`の`Dependencies`に追加されていることを確認します。

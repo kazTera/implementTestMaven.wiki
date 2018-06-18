@@ -41,6 +41,7 @@ allprojects {
 
 
 <details><summary>手動導入手順はこちら</summary>
+
 ### Geniee Adapter SDK のダウンロード
 
 以下の URL から Geniee Android SDK をダウンロードします。

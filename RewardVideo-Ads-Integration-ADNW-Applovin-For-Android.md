@@ -17,12 +17,12 @@
 
  ```
 allprojects {
-		repositories {
-    		// GenieeSDK
-			maven { 
-				url "https://github.com/geniee-ssp/Geniee-Android-SDK/raw/master/repository" 
-			}
+	repositories {
+		// GenieeSDK
+		maven { 
+			url "https://github.com/geniee-ssp/Geniee-Android-SDK/raw/master/repository" 
 		}
+	}
 }
  ```
     

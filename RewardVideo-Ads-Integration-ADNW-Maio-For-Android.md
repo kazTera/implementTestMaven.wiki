@@ -55,9 +55,9 @@
 
 2. プロジェクトにGNSRewardAdapterを追加します。
   - libs フォルダーが存在しない場合、必要に応じて作成します。
-  - libs フォルダに GNSRewardAdapterの以下ファイルをコピーします。
+  - libs フォルダに GNSRewardAdapterの以下ファイルをコピーします。<br>
 	    - GNSRewardAdapter-Maio2.1.0.jar
-  - libs フォルダに GNSRewardAdapterの以下ファイルをコピーします。	    - maio-1.1.1.aar
+  - libs フォルダに GNSRewardAdapterの以下ファイルをコピーします。<br>	    - maio-1.1.1.aar
   - `Project/build.gradle`の`allprojects> repositories`に追加します。
 
   

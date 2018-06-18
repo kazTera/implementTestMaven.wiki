@@ -20,10 +20,10 @@
 			maven { 
 				url "https://github.com/geniee-ssp/Geniee-Android-SDK/raw/master/repository" 
 			}
-		    // Maio SDK
-		    maven{
-		        url "https://imobile-maio.github.io/maven"
-		    }
+			// Maio SDK
+			maven{
+			    url "https://imobile-maio.github.io/maven"
+			}
 	
 	}    
  ```

@@ -26,26 +26,26 @@
  ```
 allprojects {
 		repositories {        	
-    		// GenieeSDK
+			// GenieeSDK
 			maven { 
 				url "https://github.com/geniee-ssp/Geniee-Android-SDK/raw/master/repository" 
 			}
 			// VangleSDK
-        	maven { 
-        		url 'https://jitpack.io' 
-        	}
-		   	// nendSDK
-        	maven {
-		        url 'http://fan-adn.github.io/nendSDK-Android-lib/library'
-		    }
-		    // Maio SDK
-		    maven{
-		        url "https://imobile-maio.github.io/maven"
-		    }
-		    //Adcolony SDK
-		    maven {
-		        url  "https://adcolony.bintray.com/AdColony"
-		    }
+			maven { 
+				url 'https://jitpack.io' 
+			}
+			// nendSDK
+			maven {
+			    url 'http://fan-adn.github.io/nendSDK-Android-lib/library'
+			}
+			// Maio SDK
+			maven{
+			    url "https://imobile-maio.github.io/maven"
+			}
+			//Adcolony SDK
+			maven {
+			    url  "https://adcolony.bintray.com/AdColony"
+			}
 		}
 }
     

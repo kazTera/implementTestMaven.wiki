@@ -59,27 +59,27 @@ allprojects {
 
 2. プロジェクトにGNSRewardAdapterを追加します。
   - libs フォルダーが存在しない場合、必要に応じて作成します。
-  - libs フォルダに`GNSRewardAdapter`フォルダ配下の以下ファイルをコピーします。
+  - libs フォルダに`GNSRewardAdapter`フォルダ配下の以下ファイルをコピーします。<br>
 	    - GNSRewardAdapter-Vungle2.1.0.jar
-  - libs フォルダに`RewardVideo-Adnws-Android-SDK`フォルダ配下の以下ファイルをコピーします。
-	    - VNG-moat-mobile-app-kit-2.2.0.jar
-	    - android-job-1.2.0.jar
-	    - cat-1.0.5.jar
-	    - converter-gson-2.2.0.jar
-	    - fetch-1.1.5.jar
-	    - gson-2.7.jar
-	    - logging-interceptor-3.7.0.jar	    
-	    - okhttp-3.7.0.jar
-	    - okio-1.12.0.jar
-	    - retrofit-2.2.0.jar
-	    - vungle-android-sdk-6.2.5.jar
+  - libs フォルダに`RewardVideo-Adnws-Android-SDK`フォルダ配下の以下ファイルをコピーします。<br>
+	    - VNG-moat-mobile-app-kit-2.2.0.jar<br>
+	    - android-job-1.2.0.jar<br>
+	    - cat-1.0.5.jar<br>
+	    - converter-gson-2.2.0.jar<br>
+	    - fetch-1.1.5.jar<br>
+	    - gson-2.7.jar<br>
+	    - logging-interceptor-3.7.0.jar	  <br>  
+	    - okhttp-3.7.0.jar<br>
+	    - okio-1.12.0.jar<br>
+	    - retrofit-2.2.0.jar<br>
+	    - vungle-android-sdk-6.2.5.jar<br>
   - `Module/build.gradle`の`android`と`dependencies`に追加します。
 
 	    ```
 	    dependencies {
 	    	implementation fileTree(include: ['*.jar'], dir: 'libs')		
-		    // Vungle
-		    implementation 'com.google.android.gms:play-services-gcm:15.0.1'
+			// Vungle
+			implementation 'com.google.android.gms:play-services-gcm:15.0.1'
 		}
 	    ```
   - `Project Structure`の`Dependencies`に追加されていることを確認します。

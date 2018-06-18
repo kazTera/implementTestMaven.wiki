@@ -30,8 +30,7 @@ allprojects {
 			}
 		}
 }
-    
-    ```
+ ```
     
 2. `Module>build.gradle`の`dependencies`に以下を追加します。
 
@@ -72,7 +71,7 @@ allprojects {
 	   dependencies {
 	    	implementation fileTree(include: ['*.jar'], dir: 'libs')
 		}
-		```
+	    ```
   - `Project Structure`の`Dependencies`に追加されていることを確認します。
 
 ![image](images/add-sdk.png)

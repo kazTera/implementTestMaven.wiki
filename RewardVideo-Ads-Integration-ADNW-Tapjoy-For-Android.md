@@ -52,9 +52,9 @@ allprojects {
 
 2. プロジェクトにGNSRewardAdapterを追加します。
   - libs フォルダーが存在しない場合、必要に応じて作成します。
-  - libs フォルダに`GNSRewardAdapter`フォルダ配下の以下ファイルをコピーします。
+  - libs フォルダに`GNSRewardAdapter`フォルダ配下の以下ファイルをコピーします。<br>
 	    - GNSRewardAdapter-Tapjoy2.1.0.jar
-  - libs フォルダに`RewardVideo-Adnws-Android-SDK`フォルダ配下の以下ファイルをコピーします。
+  - libs フォルダに`RewardVideo-Adnws-Android-SDK`フォルダ配下の以下ファイルをコピーします。<br>
   	    - tapjoyconnectlibrary-11.12.2.jar
   - `Module/build.gradle`の`dependencies`に追加します。
 

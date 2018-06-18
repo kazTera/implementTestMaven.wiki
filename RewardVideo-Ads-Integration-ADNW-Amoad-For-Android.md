@@ -25,14 +25,14 @@
 1. `Project>build.gradle`の`allprojects>repositories`に以下を追加します。
 
  ```
-allprojects {
+	allprojects {
 		repositories {        	
-    		// GenieeSDK
+			// GenieeSDK
 			maven { 
 				url "https://github.com/geniee-ssp/Geniee-Android-SDK/raw/master/repository" 
 			}
 		}
-}
+	}
     
  ```
     
@@ -74,11 +74,11 @@ allprojects {
   - `Project/build.gradle`の`allprojects> repositories`に追加します。
   - `Module/build.gradle`の`dependencies`に追加します。
  ```
-   	    dependencies {
-	    	implementation fileTree(include: ['*.jar'], dir: 'libs')
-	    	implementation 'com.android.support:appcompat-v7:27.1.1'
-	    	implementation 'com.android.support.constraint:constraint-layout:1.1.1'
-		}
+    dependencies {
+    	implementation fileTree(include: ['*.jar'], dir: 'libs')
+    	implementation 'com.android.support:appcompat-v7:27.1.1'
+    	implementation 'com.android.support.constraint:constraint-layout:1.1.1'
+	}
  ```
   - `Project Structure`の`Dependencies`に追加されていることを確認します。
 

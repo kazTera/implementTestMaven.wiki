@@ -2,8 +2,8 @@
 
 動画リワード広告のメディエーション設定をするための、Maioの実装手順を記載します。
 スタートアップガイドや動画リワード広告の実装については、以下の実装手順を参照して下さい。<br>
-[スタートアップ](https://github.com/geniee-ssp/Geniee-Android-SDK/wiki/Install-Android-SDK)<br>
-[動画リワード広告の実装](https://github.com/geniee-ssp/Geniee-Android-SDK/wiki/RewardVideo-Ads-Integration-For-Android)
+[スタートアップ](Install-Android-SDK)<br>
+[動画リワード広告の実装](RewardVideo-Ads-Integration-For-Android)
 
 実装手順:
 

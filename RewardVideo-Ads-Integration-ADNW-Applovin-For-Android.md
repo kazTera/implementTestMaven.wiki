@@ -2,8 +2,8 @@
 
 動画リワード広告のメディエーション設定をするための、Applovinの実装手順を記載します。
 スタートアップガイドや動画リワード広告の実装については、以下の実装手順を参照して下さい。<br>
-[スタートアップ](https://github.com/geniee-ssp/Geniee-Android-SDK/wiki/Install-Android-SDK)<br>
-[動画リワード広告の実装](https://github.com/geniee-ssp/Geniee-Android-SDK/wiki/RewardVideo-Ads-Integration-For-Android)
+[スタートアップ](Install-Android-SDK)<br>
+[動画リワード広告の実装](RewardVideo-Ads-Integration-For-Android)
 
 
 実装手順:
@@ -54,9 +54,9 @@ allprojects {
 
 2. プロジェクトにGNSRewardAdapterを追加します。
   - libs フォルダーが存在しない場合、必要に応じて作成します。
-  - libs フォルダに`GNSRewardAdapter`フォルダ配下の以下ファイルをコピーします。
+  - libs フォルダに`GNSRewardAdapter`フォルダ配下の以下ファイルをコピーします。<br>
 	    - GNSRewardAdapter-AppLovin2.1.0.jar
-  - libs フォルダに`RewardVideo-Adnws-Android-SDK`フォルダ配下の以下ファイルをコピーします。
+  - libs フォルダに`RewardVideo-Adnws-Android-SDK`フォルダ配下の以下ファイルをコピーします。<br>
 	    - applovin-sdk-8.0.1.jar
   - `Module/build.gradle`の`dependencies`に追加します。
 

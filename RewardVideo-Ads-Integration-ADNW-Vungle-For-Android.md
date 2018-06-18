@@ -1,0 +1,169 @@
+## 全アドネットワークの一括実装
+
+動画リワード広告のメディエーション設定をするための、全アドネットワーク一括実装手順を記載します。
+スタートアップガイドや動画リワード広告の実装については、以下の実装手順を参照して下さい。<br>
+[スタートアップ](https://github.com/geniee-ssp/Geniee-Android-SDK/wiki/Install-Android-SDK)<br>
+[動画リワード広告の実装](https://github.com/geniee-ssp/Geniee-Android-SDK/wiki/RewardVideo-Ads-Integration-For-Android)
+
+
+実装手順:
+
+1. Mavenでライブラリを導入する
+2. 手動でライブラリを導入する
+3. マニフェストファイルの記述
+
+## Mavenでライブラリを導入する
+1. `Project>build.gradle`の`allprojects>repositories`に以下を追加します。
+
+ ```
+allprojects {
+		repositories {        	
+    		// GenieeSDK
+			maven { 
+				url "https://github.com/geniee-ssp/Geniee-Android-SDK/raw/master/repository" 
+			}
+			// VangleSDK
+        	maven { 
+        		url 'https://jitpack.io' 
+        	}
+		}
+}
+    
+    ```
+    
+2. `Module>build.gradle`の`dependencies`に以下を追加します。
+
+ ```
+    dependencies {	
+    	// Geniee
+        implementation 'jp.co.geniee.gnsrewardadapter:GNSRewardAdapter:2.1.0'
+	    
+	    // Vungle
+	    implementation 'com.google.android.gms:play-services-gcm:15.0.1'
+    }
+    
+ ```
+
+## 手動でライブラリを導入する
+`Mavenでライブラリを導入する`の手順を実行した場合、この手順は実行する必要はありません。
+
+
+<details><summary>手動導入手順はこちら</summary>
+### Geniee Adapter SDK のダウンロード
+
+以下の URL から Geniee Android SDK をダウンロードします。
+
+- **[Geniee-Android-SDK](https://github.com/geniee-ssp/Geniee-Android-SDK/releases)**
+
+### Localライブラリの配置
+
+1. Geniee Android SDK を解凍します。
+
+2. プロジェクトにGNSRewardAdapterを追加します。
+  - libs フォルダーが存在しない場合、必要に応じて作成します。
+  - libs フォルダに`GNSRewardAdapter`フォルダ配下の以下ファイルをコピーします。
+	    - GNSRewardAdapter-Vungle2.1.0.jar
+  - libs フォルダに`RewardVideo-Adnws-Android-SDK`フォルダ配下の以下ファイルをコピーします。
+	    - VNG-moat-mobile-app-kit-2.2.0.jar
+	    - android-job-1.2.0.jar
+	    - cat-1.0.5.jar
+	    - converter-gson-2.2.0.jar
+	    - fetch-1.1.5.jar
+	    - gson-2.7.jar
+	    - logging-interceptor-3.7.0.jar	    
+	    - okhttp-3.7.0.jar
+	    - okio-1.12.0.jar
+	    - retrofit-2.2.0.jar
+	    - vungle-android-sdk-6.2.5.jar
+  - `Module/build.gradle`の`android`と`dependencies`に追加します。
+
+	    ```
+	    dependencies {
+	    	implementation fileTree(include: ['*.jar'], dir: 'libs')		
+		    // Vungle
+		    implementation 'com.google.android.gms:play-services-gcm:15.0.1'
+		}
+		```
+  - `Project Structure`の`Dependencies`に追加されていることを確認します。
+
+![image](images/add-sdk.png)
+
+```
+
+```
+![image](images/build-path.png)
+
+</details>
+
+
+## マニフェストファイルの記述
+マニフェストファイル AndroidManifest.xml に必要情報を記述します。
+
+1. SDKが使用するアクティビティの情報を記述します。
+    - マニフェストファイルの`<application>`に記述します。
+    
+    ```
+    <!-- Vungle -->
+    <activity
+        android:name="com.vungle.warren.ui.VungleActivity"
+        android:configChanges="keyboardHidden|orientation|screenSize|screenLayout|smallestScreenSize"
+        android:launchMode="singleTop"
+        android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+
+    <!-- android-job -->
+    <service
+        android:name="com.evernote.android.job.v21.PlatformJobService"
+        android:exported="false"
+        android:permission="android.permission.BIND_JOB_SERVICE" />
+    <service
+        android:name="com.evernote.android.job.v14.PlatformAlarmService"
+        android:exported="false"
+        android:permission="android.permission.BIND_JOB_SERVICE" />
+    <service
+        android:name="com.evernote.android.job.v14.PlatformAlarmServiceExact"
+        android:exported="false" />
+    <receiver
+        android:name="com.evernote.android.job.v14.PlatformAlarmReceiver"
+        android:exported="false" >
+        <intent-filter>
+            <!-- Keep the filter for legacy intents -->
+            <action android:name="com.evernote.android.job.v14.RUN_JOB" />
+            <action android:name="net.vrallev.android.job.v14.RUN_JOB" />
+        </intent-filter>
+    </receiver>
+    <receiver
+        android:name="com.evernote.android.job.JobBootReceiver"
+        android:exported="false" >
+        <intent-filter>
+            <action android:name="android.intent.action.BOOT_COMPLETED" />
+            <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+            <action android:name="com.htc.intent.action.QUICKBOOT_POWERON" />
+            <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+        </intent-filter>
+    </receiver>
+    <service
+        android:name="com.evernote.android.job.gcm.PlatformGcmService"
+        android:enabled="true"
+        tools:replace="android:enabled">
+        <intent-filter>
+            <action android:name="com.google.android.gms.gcm.ACTION_TASK_READY" />
+        </intent-filter>
+    </service>
+    <service
+        android:name="com.evernote.android.job.JobRescheduleService"
+        android:exported="false"
+        android:permission="android.permission.BIND_JOB_SERVICE" />
+	```
+
+3. SDKが使用するパーミッションを記述します。
+
+
+    ```java
+    <!--Vungle Required Permissions-->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="18" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+
+	```

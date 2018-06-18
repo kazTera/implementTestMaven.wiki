@@ -1,0 +1,112 @@
+## AdColonyの実装
+
+動画リワード広告のメディエーション設定をするための、AdColonyの実装手順を記載します。
+スタートアップガイドや動画リワード広告の実装については、以下の実装手順を参照して下さい。<br>
+[スタートアップ](https://github.com/geniee-ssp/Geniee-Android-SDK/wiki/Install-Android-SDK)<br>
+[動画リワード広告の実装](https://github.com/geniee-ssp/Geniee-Android-SDK/wiki/RewardVideo-Ads-Integration-For-Android)
+
+
+実装手順:
+
+1. Mavenでライブラリを導入する
+2. 手動でライブラリを導入する
+3. マニフェストファイルの記述
+
+## Mavenでライブラリを導入する
+1. `Project>build.gradle`の`allprojects>repositories`に以下を追加します。
+
+ ```
+allprojects {
+		repositories {
+    		// GenieeSDK
+			maven { 
+				url "https://github.com/geniee-ssp/Geniee-Android-SDK/raw/master/repository" 
+		    //Adcolony SDK
+		    maven {
+		        url  "https://adcolony.bintray.com/AdColony"
+		    }
+		}
+}
+    
+    ```
+    
+2. `Module>build.gradle`の`dependencies`に以下を追加します。
+
+ ```
+    dependencies {	
+    	// Geniee
+        implementation 'jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-AdColony:2.1.0'
+    }
+    
+ ```
+
+## 手動でライブラリを導入する
+`Mavenでライブラリを導入する`の手順を実行した場合、この手順は実行する必要はありません。
+
+
+<details><summary>手動導入手順はこちら</summary>
+### Geniee Adapter SDK のダウンロード
+
+以下の URL から Geniee Android SDK をダウンロードします。
+
+- **[Geniee-Android-SDK](https://github.com/geniee-ssp/Geniee-Android-SDK/releases)**
+
+### Localライブラリの配置
+
+1. Geniee Android SDK を解凍します。
+
+2. プロジェクトにGNSRewardAdapterを追加します。
+  - libs フォルダーが存在しない場合、必要に応じて作成します。
+  - libs フォルダに`GNSRewardAdapter`フォルダ配下の以下ファイルをコピーします。
+	    - GNSRewardAdapter-AdColony2.1.0.jar
+  - libs フォルダに`RewardVideo-Adnws-Android-SDK`フォルダ配下の以下ファイルをコピーします。
+	    - adcolony-3.3.3.jar
+  - libs フォルダに`RewardVideo-Adnws-Android-SDK>AdColony`フォルダ配下の以下フォルダをコピーします。
+	    - arm64-v8a
+	    - armeabi
+	    - armeabi-v7a
+	    - x86
+	    - x86_64
+
+  - `Module/build.gradle`の`android`と`dependencies`に追加します。
+
+	    ```
+		android {
+	        sourceSets {
+		        main {
+		            jniLibs.srcDirs = ['libs']
+		        }
+		    }
+    	}
+
+	    dependencies {
+	    	implementation fileTree(include: ['*.jar'], dir: 'libs')
+		}
+		```
+  - `Project Structure`の`Dependencies`に追加されていることを確認します。
+
+![image](images/add-sdk.png)
+
+```
+
+```
+![image](images/build-path.png)
+
+</details>
+
+
+## マニフェストファイルの記述
+マニフェストファイル AndroidManifest.xml に必要情報を記述します。
+
+1. SDKが使用するアクティビティの情報を記述します。
+    - マニフェストファイルの`<application>`に記述します。
+    
+    ```
+    <!-- AdColony -->
+    <activity android:name="com.adcolony.sdk.AdColonyInterstitialActivity"
+        android:configChanges="keyboardHidden|orientation|screenSize"
+        android:hardwareAccelerated="true"/>
+    <activity android:name="com.adcolony.sdk.AdColonyAdViewActivity"
+        android:configChanges="keyboardHidden|orientation|screenSize"
+        android:hardwareAccelerated="true"/>
+	```

@@ -58,10 +58,10 @@ Android 動画広告配信には、下記クラスを使用します。
 
 
     ```
-    import jp.co.geniee.gnadsdk.rewardvideo.GNSRewardVideoAd;
-import jp.co.geniee.gnadsdk.rewardvideo.GNSRewardVideoAdListener;
-import jp.co.geniee.gnadsdk.rewardvideo.GNSVideoRewardData;
-import jp.co.geniee.gnadsdk.rewardvideo.GNSVideoRewardException;
+	import jp.co.geniee.gnadsdk.rewardvideo.GNSRewardVideoAd;
+	import jp.co.geniee.gnadsdk.rewardvideo.GNSRewardVideoAdListener;
+	import jp.co.geniee.gnadsdk.rewardvideo.GNSVideoRewardData;
+	import jp.co.geniee.gnadsdk.rewardvideo.GNSVideoRewardException;
     ```
 
 2. `GNSRewardVideoAd`のインスタンスを`ZoneID`を指定して作成します。
@@ -105,7 +105,6 @@ mReward.setRewardVideoAdListener(new GNSRewardVideoAdListener() {
 	       	 e.getMessage());
 	   }
 });
-
     ```
 
 
@@ -132,12 +131,11 @@ mReward.setRewardVideoAdListener(new GNSRewardVideoAdListener() {
 
 6. コールバックメソッドのdidRewardUserWithRewardで、ユーザーに報酬を付与します。
 
-	```  
+	```
 	@Override
     public void didRewardUserWithReward(GNSVideoRewardData data) {
       Log.i("GNSReward", "ユーザにリワードを付与。(" + data.adName + " " + data.amount + data.type + ")"));
     }
-
 	```
 	
 	- ジーニーの動画リワード広告で収益を最大化するためには、動画視聴者に報酬を与えることが重要です。GNSAdRewardメソッドには以下の項目が含まれます。
@@ -187,7 +185,7 @@ mReward.setRewardVideoAdListener(new GNSRewardVideoAdListener() {
 	   }
 	   super.onDestroy();
 	}
-	```
+    ```
 
 
 - アプリケーション全体で動画リワードを使用する場合

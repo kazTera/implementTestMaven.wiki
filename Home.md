@@ -8,6 +8,7 @@
   - [[バナー広告|Banner-Integration-For-Android]]
   - [[インタースティシャル広告|Interstitial-Integration-For-Android]]
   - [[ネイティブ広告|Native-Ads-Integration-For-Android]]
+  - [[動画広告|Video-Ads-Integration-For-Android]]
   - [[動画リワード広告|RewardVideo-Ads-Integration-For-Android]]
 
 ### 広告配信の最適化

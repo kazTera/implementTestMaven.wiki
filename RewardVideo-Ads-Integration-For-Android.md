@@ -23,6 +23,7 @@ GenieeSDKでは、メディエーション機能により各アドネットワ�
 	<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
 	<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
 	```
+	
 - 各アドネットワーク用SDKとアダプター
 	
 	動画リワードでは、アドネットワーク毎のSDKの設定とアダプター(`GNSRewardAdapter`)の設定が必要です。<br>
@@ -66,18 +67,18 @@ Android 動画広告配信には、下記クラスを使用します。
 
 2. `GNSRewardVideoAd`のインスタンスを`ZoneID`を指定して作成します。
 
-
-    ```
+	```
    private GNSRewardVideoAd mReward;
 
    setContentView(R.layout.activity_main);
    mReward = new GNSRewardVideoAd("YOUR_SSP_APP_ID", MainActivity.this);
-    ```
+	```
+	
 
 3. `GNAdVideoListener`インタフェースを実装します。
 
 
-    ```
+	```
 mReward.setRewardVideoAdListener(new GNSRewardVideoAdListener() {
 	   @Override
 	   public void rewardVideoAdDidReceiveAd() {
@@ -104,7 +105,7 @@ mReward.setRewardVideoAdListener(new GNSRewardVideoAdListener() {
 	       	 e.getMessage());
 	   }
 });
-    ```
+	```
 
 
 4. 動画リワードのloadRequestメソッドを実装します。

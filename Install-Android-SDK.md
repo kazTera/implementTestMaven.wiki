@@ -20,7 +20,7 @@ Google Play Services SDKの導入手順は以下の通りです。
         implementation 'com.google.android.gms:play-services-ads:15.0.1'
     }
     
-    ```
+ ```
   - Google Play Services SDKを既に導入済み場合、追加は必要ありません。
     - Google Developers公式サイト[Setting Up Google Play Services](https://developers.google.com/android/guides/setup)
     - `Project Structure`の`Dependencies`に追加されていることを確認します。
@@ -35,7 +35,7 @@ allprojects {
 		}
 }
     
-    ```
+ ```
     
 2. `Module>build.gradle`の`dependencies`に以下を追加します。
 

@@ -77,7 +77,6 @@ Android 動画広告配信には、下記クラスを使用します。
 
 3. `GNAdVideoListener`インタフェースを実装します。
 
-    
     ```
 mReward.setRewardVideoAdListener(new GNSRewardVideoAdListener() {
 	   @Override

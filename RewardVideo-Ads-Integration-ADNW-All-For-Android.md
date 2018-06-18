@@ -198,10 +198,6 @@ allprojects {
     - マニフェストファイルの`<application>`に記述します。
     
     ```
-	<meta-data
-	android:name="com.google.android.gms.version"
-	android:value="@integer/google_play_services_version" />
-
     <!-- AppLovin -->
     <activity android:name="com.applovin.adview.AppLovinInterstitialActivity" android:configChanges="orientation|screenSize"/>
     <activity android:name="com.applovin.adview.AppLovinConfirmationActivity" android:configChanges="orientation|screenSize"/>

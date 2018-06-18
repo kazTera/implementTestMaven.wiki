@@ -7,19 +7,25 @@ SDK 導入トラブルの解析には、Debugログ出力することで、原�
 
 - ログ出力フラグを設定します。
 	- 動画リワード以外 
+		- コードに以下を記述します。
+    
     ```
     adView.setLogPriority(GNAdLogger.INFO);
     ```
 	- 動画リワード
 		- マニフェストファイルの`<application>`に記述します。
+    
     ```
-    adView.setLogPriority(GNAdLogger.INFO);
+    <meta-data
+        android:name="jp.co.geniee.gnadsdk.rewardvideo.gnslogger.priority"
+        android:value="DEBUG" />
+
     ```
 
 - ログ出力フラグの設定一覧
 
-    |  ログ出力フラグ   |  出力レベル  |
-    |---------------- |------------|
-    GNAdLogger.INFO | 全てログを出力します
-    GNAdLogger.WARN | WRANとERRORを出力します
-    GNAdLogger.NONE | ログを出力しません
+    |  動画リワード以外   |  動画リワード  |  出力レベル  |
+    |---------------- |------------|------------|
+    GNAdLogger.INFO | android:value="INFO"| 全てログを出力します
+    GNAdLogger.WARN | android:value="WARN"| WRANとERRORを出力します
+    GNAdLogger.NONE | android:value="NONE"| ログを出力しません

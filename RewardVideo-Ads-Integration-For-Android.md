@@ -10,7 +10,7 @@ GenieeSDKでは、メディエーション機能により各アドネットワ�
 - Geniee SDK
 
 	下記スタートガイドより、Geniee SDK(`GNAdSDK`) をアプリに導入する必要があります。  
-	[スタートガイド](https://github.com/geniee-ssp/Geniee-Android-SDK/wiki/Install-Android-SDK)
+	[スタートガイド](Install-Android-SDK)
 	
 - AndroidManifest.xml
 

@@ -144,8 +144,10 @@ allprojects {
 		    }
 		 }
   	  ```
+  	  
   - `Module/build.gradle`の`android`と`dependencies`に追加します。
 
+	 
 	    ```
 		   android {
 		        sourceSets {

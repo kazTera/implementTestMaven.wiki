@@ -19,7 +19,8 @@
 
 ```
 allprojects {
-	repositories {        	
+	repositories {
+      	google()     	
 		// GenieeSDK
 		maven { 
 			url "https://github.com/geniee-ssp/Geniee-Android-SDK/raw/master/repository" 

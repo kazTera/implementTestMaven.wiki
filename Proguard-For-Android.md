@@ -82,6 +82,7 @@ public static final ** CREATOR;
 
 
 <details><summary>各アドネットワーク個別設定</summary>
+
 #### MaioのみのProguard設定
 Proguard設定は不要です。
 

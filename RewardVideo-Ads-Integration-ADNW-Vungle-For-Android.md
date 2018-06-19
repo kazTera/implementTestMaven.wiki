@@ -16,32 +16,32 @@
 ## Mavenでライブラリを導入する
 1. `Project>build.gradle`の`allprojects>repositories`に以下を追加します。
 
-```
-allprojects {
-	repositories {        	
-		// GenieeSDK
-		maven { 
-			url "https://github.com/geniee-ssp/Geniee-Android-SDK/raw/master/repository" 
-		}
-		// VangleSDK
-		maven { 
-			url 'https://jitpack.io' 
+	```
+	allprojects {
+		repositories {        	
+			// GenieeSDK
+			maven { 
+				url "https://github.com/geniee-ssp/Geniee-Android-SDK/raw/master/repository" 
+			}
+			// VangleSDK
+			maven { 
+				url 'https://jitpack.io' 
+			}
 		}
 	}
-}
-```
+	```
     
 2. `Module>build.gradle`の`dependencies`に以下を追加します。
 
- ```
-    dependencies {	
-    	// Geniee
-        implementation 'jp.co.geniee.gnsrewardadapter:GNSRewardAdapter:2.1.0'
+	```
+	dependencies {	
+		// Geniee
+	    implementation 'jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-Vungle:2.1.0'
 	    
 	    // Vungle
 	    implementation 'com.google.android.gms:play-services-gcm:15.0.1'
-    }
- ```
+	}
+	```
 
 ## 手動でライブラリを導入する
 `Mavenでライブラリを導入する`の手順を実行した場合、この手順は実行する必要はありません。

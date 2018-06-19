@@ -81,6 +81,8 @@ public static final ** CREATOR;
 ```
 
 
+#### 各アドネットワーク個別設定
+`全アドネットワークのProguard設定`を実施している場合は設定不要です。
 <details><summary>各アドネットワーク個別設定</summary>
 
 #### MaioのみのProguard設定

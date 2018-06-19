@@ -3,6 +3,7 @@
 
   - [[App IDの取得|Get-AppID]]
   - [[広告SDKの導入|Install-Android-SDK]]
+  - [[Proguard設定|Proguard-For-Android]]
 
 **広告SDKの実装**
 

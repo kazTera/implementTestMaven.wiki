@@ -11,6 +11,7 @@
 1. Mavenでライブラリを導入する
 2. 手動でライブラリを導入する
 3. マニフェストファイルの記述
+4. 注意事項
 
 ## Mavenでライブラリを導入する
 1. Geniee Adapter SDK のダウンロード
@@ -332,4 +333,29 @@ allprojects {
 2. `compileSdkVersion`と`targetSdkVersion`を`27`に設定しAndroid8.0で動作させると、以下のメッセージでクラッシュする場合があります。この場合、`compileSdkVersion`と`targetSdkVersion`を`26`にする必要があります。
 	```
 	java.lang.IllegalStateException: Only fullscreen activities can request orientation
+	```
+
+### Tapjoy SDKについて
+1. Proguardを使用している場合は、Tapjoy SDKを使用する際に設定ファイルに次の行を追加してください。
+
+	```
+	-keep class com.tapjoy.** { *; }
+	-keep class com.moat.** { *; }
+	-keepattributes JavascriptInterface
+	-keepattributes *Annotation*
+	-keep class * extends java.util.ListResourceBundle {
+	protected Object[][] getContents();
+	}
+	-keep public class com.google.android.gms.common.internal.safeparcel.SafeParcelable {
+	public static final *** NULL;
+	}
+	-keepnames @com.google.android.gms.common.annotation.KeepName class *
+	-keepclassmembernames class * {
+	@com.google.android.gms.common.annotation.KeepName *;
+	}
+	-keepnames class * implements android.os.Parcelable {
+	public static final ** CREATOR;
+	}
+	-keep class com.google.android.gms.ads.identifier.** { *; }
+	-dontwarn com.tapjoy.**
 	```

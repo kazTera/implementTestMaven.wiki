@@ -11,6 +11,7 @@
 1. Mavenでライブラリを導入する
 2. 手動でライブラリを導入する
 3. マニフェストファイルの記述
+4. 注意事項
 
 ## Mavenでライブラリを導入する
 1. `Project>build.gradle`の`allprojects>repositories`に以下を追加します。
@@ -102,3 +103,6 @@ allprojects {
 	        android:value="YOUR_APPLOVIN_SDK_KEY_HERE" />
 	
 	```
+	
+## 注意事項
+注意事項はありません。

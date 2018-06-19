@@ -11,6 +11,7 @@
 1. Mavenでライブラリを導入する
 2. 手動でライブラリを導入する
 3. マニフェストファイルの記述
+4. 注意事項
 
 ## Mavenでライブラリを導入する
 1. Geniee Adapter SDK のダウンロード
@@ -97,3 +98,6 @@ allprojects {
         android:configChanges="orientation|keyboardHidden|screenSize"
         android:hardwareAccelerated="true" />
 	```
+
+## 注意事項
+注意事項はありません。

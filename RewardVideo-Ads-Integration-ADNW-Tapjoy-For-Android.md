@@ -1,6 +1,6 @@
-## 全アドネットワークの一括実装
+## Tapjoyの一括実装
 
-動画リワード広告のメディエーション設定をするための、全アドネットワーク一括実装手順を記載します。
+動画リワード広告のメディエーション設定をするための、Tapjoyの実装手順を記載します。
 スタートアップガイドや動画リワード広告の実装については、以下の実装手順を参照して下さい。<br>
 [スタートアップ](https://github.com/geniee-ssp/Geniee-Android-SDK/wiki/Install-Android-SDK)<br>
 [動画リワード広告の実装](https://github.com/geniee-ssp/Geniee-Android-SDK/wiki/RewardVideo-Ads-Integration-For-Android)
@@ -11,13 +11,15 @@
 1. Mavenでライブラリを導入する
 2. 手動でライブラリを導入する
 3. マニフェストファイルの記述
+4. 注意事項
 
 ## Mavenでライブラリを導入する
 1. `Project>build.gradle`の`allprojects>repositories`に以下を追加します。
 
  ```
 allprojects {
-	repositories {        	
+	repositories {
+		jcenter()      	
 		// GenieeSDK
 		maven { 
 			url "https://github.com/geniee-ssp/Geniee-Android-SDK/raw/master/repository" 
@@ -100,3 +102,29 @@ allprojects {
         android:theme="@android:style/Theme.Translucent.NoTitleBar"
         android:hardwareAccelerated="true" />
     ```
+    
+ ## 注意事項
+ 1. Proguardを使用している場合は、設定ファイルに次の行を追加してください。
+
+	```
+	-keep class com.tapjoy.** { *; }
+	-keep class com.moat.** { *; }
+	-keepattributes JavascriptInterface
+	-keepattributes *Annotation*
+	-keep class * extends java.util.ListResourceBundle {
+	protected Object[][] getContents();
+	}
+	-keep public class com.google.android.gms.common.internal.safeparcel.SafeParcelable {
+	public static final *** NULL;
+	}
+	-keepnames @com.google.android.gms.common.annotation.KeepName class *
+	-keepclassmembernames class * {
+	@com.google.android.gms.common.annotation.KeepName *;
+	}
+	-keepnames class * implements android.os.Parcelable {
+	public static final ** CREATOR;
+	}
+	-keep class com.google.android.gms.ads.identifier.** { *; }
+	-dontwarn com.tapjoy.**
+	```
+

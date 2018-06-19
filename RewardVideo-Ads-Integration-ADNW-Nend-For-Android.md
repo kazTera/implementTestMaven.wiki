@@ -89,16 +89,11 @@ allprojects {
 			implementation(name:'nend-sdk-4.0.4', ext:'aar')
 			implementation 'com.android.support:recyclerview-v7:26.1.0'
 			implementation 'com.android.support:cardview-v7:26.1.0'
+    		implementation 'com.android.support.constraint:constraint-layout:1.0.2'
 		}
 	    ```
   - `Project Structure`の`Dependencies`に追加されていることを確認します。
 
-![image](images/add-sdk.png)
-
-```
-
-```
-![image](images/build-path.png)
 
 </details>
 

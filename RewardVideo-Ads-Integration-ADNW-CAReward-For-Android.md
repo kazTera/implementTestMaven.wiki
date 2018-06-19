@@ -75,12 +75,6 @@ allprojects {
 	```
   - `Project Structure`の`Dependencies`に追加されていることを確認します。
 
-![image](images/add-sdk.png)
-
-```
-
-```
-![image](images/build-path.png)
 
 </details>
 

@@ -80,7 +80,6 @@ allprojects {
         implementation files('libs/GNAdSDK-3.1.0.jar')
     }
 ```
-![image](images/build-path.png)
 
 </details>
 

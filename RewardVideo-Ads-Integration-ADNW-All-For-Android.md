@@ -241,57 +241,6 @@ allprojects {
 
     <!-- Amoad -->
     <activity android:name="com.amoad.AMoAdInterstitialVideoActivity" />
-
-    <!-- Vungle -->
-    <activity
-        android:name="com.vungle.warren.ui.VungleActivity"
-        android:configChanges="keyboardHidden|orientation|screenSize|screenLayout|smallestScreenSize"
-        android:launchMode="singleTop"
-        android:theme="@android:style/Theme.Translucent.NoTitleBar" />
-
-    <!-- android-job -->
-    <service
-        android:name="com.evernote.android.job.v21.PlatformJobService"
-        android:exported="false"
-        android:permission="android.permission.BIND_JOB_SERVICE" />
-    <service
-        android:name="com.evernote.android.job.v14.PlatformAlarmService"
-        android:exported="false"
-        android:permission="android.permission.BIND_JOB_SERVICE" />
-    <service
-        android:name="com.evernote.android.job.v14.PlatformAlarmServiceExact"
-        android:exported="false" />
-    <receiver
-        android:name="com.evernote.android.job.v14.PlatformAlarmReceiver"
-        android:exported="false" >
-        <intent-filter>
-            <!-- Keep the filter for legacy intents -->
-            <action android:name="com.evernote.android.job.v14.RUN_JOB" />
-            <action android:name="net.vrallev.android.job.v14.RUN_JOB" />
-        </intent-filter>
-    </receiver>
-    <receiver
-        android:name="com.evernote.android.job.JobBootReceiver"
-        android:exported="false" >
-        <intent-filter>
-            <action android:name="android.intent.action.BOOT_COMPLETED" />
-            <action android:name="android.intent.action.QUICKBOOT_POWERON" />
-            <action android:name="com.htc.intent.action.QUICKBOOT_POWERON" />
-            <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
-        </intent-filter>
-    </receiver>
-    <service
-        android:name="com.evernote.android.job.gcm.PlatformGcmService"
-        android:enabled="true"
-        tools:replace="android:enabled">
-        <intent-filter>
-            <action android:name="com.google.android.gms.gcm.ACTION_TASK_READY" />
-        </intent-filter>
-    </service>
-    <service
-        android:name="com.evernote.android.job.JobRescheduleService"
-        android:exported="false"
-        android:permission="android.permission.BIND_JOB_SERVICE" />
     ```
 
 
@@ -303,19 +252,83 @@ allprojects {
 	        android:value="YOUR_APPLOVIN_SDK_KEY_HERE" />
 	
 	```
+	
+3. `Mavenでライブラリを導入する`の手順を実行した場合、この手順は実行する必要はありません。
+	
+	
+	<details><summary>手動導入手順はこちら</summary>
+	
+	
+	1. SDKが使用するアクティビティの情報を記述します。	
+	    - マニフェストファイルの`<application>`に記述します。
+	    
+	    ```
+	    <!-- Vungle -->
+	    <activity
+	        android:name="com.vungle.warren.ui.VungleActivity"
+	        android:configChanges="keyboardHidden|orientation|screenSize|screenLayout|smallestScreenSize"
+	        android:launchMode="singleTop"
+	        android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+	
+	    <!-- android-job -->
+	    <service
+	        android:name="com.evernote.android.job.v21.PlatformJobService"
+	        android:exported="false"
+	        android:permission="android.permission.BIND_JOB_SERVICE" />
+	    <service
+	        android:name="com.evernote.android.job.v14.PlatformAlarmService"
+	        android:exported="false"
+	        android:permission="android.permission.BIND_JOB_SERVICE" />
+	    <service
+	        android:name="com.evernote.android.job.v14.PlatformAlarmServiceExact"
+	        android:exported="false" />
+	    <receiver
+	        android:name="com.evernote.android.job.v14.PlatformAlarmReceiver"
+	        android:exported="false" >
+	        <intent-filter>
+	            <!-- Keep the filter for legacy intents -->
+	            <action android:name="com.evernote.android.job.v14.RUN_JOB" />
+	            <action android:name="net.vrallev.android.job.v14.RUN_JOB" />
+	        </intent-filter>
+	    </receiver>
+	    <receiver
+	        android:name="com.evernote.android.job.JobBootReceiver"
+	        android:exported="false" >
+	        <intent-filter>
+	            <action android:name="android.intent.action.BOOT_COMPLETED" />
+	            <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+	            <action android:name="com.htc.intent.action.QUICKBOOT_POWERON" />
+	            <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+	        </intent-filter>
+	    </receiver>
+	    <service
+	        android:name="com.evernote.android.job.gcm.PlatformGcmService"
+	        android:enabled="true"
+	        tools:replace="android:enabled">
+	        <intent-filter>
+	            <action android:name="com.google.android.gms.gcm.ACTION_TASK_READY" />
+	        </intent-filter>
+	    </service>
+	    <service
+	        android:name="com.evernote.android.job.JobRescheduleService"
+	        android:exported="false"
+	        android:permission="android.permission.BIND_JOB_SERVICE" />
+	    ```
+	
+	
+	2. SDKが使用するパーミッションを記述します。
+	
+	
+	    ```
+	    <!--Vungle Required Permissions-->
+	    <uses-permission android:name="android.permission.INTERNET" />
+	    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="18" />
+	    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+	    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+	    <uses-permission android:name="android.permission.WAKE_LOCK" />
+	    ```
+	</details>
 
-3. SDKが使用するパーミッションを記述します。
-
-
-    ```
-    <!--Vungle Required Permissions-->
-    <uses-permission android:name="android.permission.INTERNET" />
-    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="18" />
-    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
-    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
-    <uses-permission android:name="android.permission.WAKE_LOCK" />
-    ```
-    
 ## 注意事項
 ### Tapjoy SDKについて
 1. Proguardを使用している場合は、Tapjoy SDKを使用する際に設定ファイルに次の行を追加してください。

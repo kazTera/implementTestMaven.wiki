@@ -100,7 +100,12 @@
 ## マニフェストファイルの記述
 マニフェストファイル AndroidManifest.xml に必要情報を記述します。
 
-1. SDKが使用するアクティビティの情報を記述します。
+`Mavenでライブラリを導入する`の手順を実行した場合、この手順は実行する必要はありません。
+
+
+<details><summary>手動導入手順はこちら</summary>
+
+1. SDKが使用するアクティビティの情報を記述します。	
     - マニフェストファイルの`<application>`に記述します。
     
     ```
@@ -156,6 +161,7 @@
         android:permission="android.permission.BIND_JOB_SERVICE" />
     ```
 
+
 3. SDKが使用するパーミッションを記述します。
 
 
@@ -167,6 +173,7 @@
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
     <uses-permission android:name="android.permission.WAKE_LOCK" />
     ```
+</details>
     
 ## 注意事項
 1. Android Studiosには、次のようなクラッシュが発生する可能性のある既知の問題があります。 最新のAndroid Studiosインスタント実行をご利用の場合は、このクラッシュを解消するためにAndroid Studios Instant Runを無効にしてください。

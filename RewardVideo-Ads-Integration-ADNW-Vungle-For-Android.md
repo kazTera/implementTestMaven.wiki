@@ -18,7 +18,9 @@
 
 	```
 	allprojects {
-		repositories {        	
+		repositories {
+			jcenter()
+			google()    	
 			// GenieeSDK
 			maven { 
 				url "https://github.com/geniee-ssp/Geniee-Android-SDK/raw/master/repository" 
@@ -69,7 +71,7 @@
 	    - converter-gson-2.2.0.jar<br>
 	    - fetch-1.1.5.jar<br>
 	    - gson-2.7.jar<br>
-	    - logging-interceptor-3.7.0.jar<br>  
+	    - logging-interceptor-3.7.0.jar<br>
 	    - okhttp-3.7.0.jar<br>
 	    - okio-1.12.0.jar<br>
 	    - retrofit-2.2.0.jar<br>

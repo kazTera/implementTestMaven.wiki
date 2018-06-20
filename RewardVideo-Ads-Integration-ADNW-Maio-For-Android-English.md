@@ -58,7 +58,6 @@ Download Geniee Android SDK from the following URL.
 2. Add GNSRewardAdapter to the project.
   - If the `libs` folder does not exist, create it as necessary.
   - Copy the following files under the `GNSRewardAdapter` folder to the `libs` folder. <br>
-  
 	    - GNSRewardAdapter-Maio2.1.0.jar
   - Copy the following files under the `RewardVideo-Adnws-Android-SDK` folder to the `libs` folder. <br>
 	    - maio-1.1.1.aar

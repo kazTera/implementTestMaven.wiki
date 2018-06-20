@@ -63,11 +63,11 @@ Download Geniee Android SDK from the following URL.
 	    - applovin-sdk-8.0.1.jar
   - Add it to `dependencies` of `Module/build.gradle`.
 
-		```    	
+	```   	
 		dependencies {
 			implementation fileTree(include: ['*.jar'], dir: 'libs')
 		}
-		``` 
+	```
 
 </details>
 

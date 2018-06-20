@@ -11,7 +11,6 @@
 1. Mavenでライブラリを導入する
 2. 手動でライブラリを導入する
 3. マニフェストファイルの記述
-4. 注意事項
 
 ## Mavenでライブラリを導入する
 1. Geniee Adapter SDK のダウンロード
@@ -20,7 +19,8 @@
 
 	
 	 **[Geniee-Android-SDK](https://github.com/geniee-ssp/Geniee-Android-SDK/releases)**
-	- libs フォルダに GNSRewardAdapterの以下ファイルをコピーします。
+	- `libs` フォルダーが存在しない場合、必要に応じて作成します。
+	- `libs` フォルダに GNSRewardAdapterの以下ファイルをコピーします。
 	    - AMoAd-5.2.1.jar
 
 1. `Project>build.gradle`の`allprojects>repositories`に以下を追加します。
@@ -67,20 +67,20 @@
 1. Geniee Android SDK を解凍します。
 
 2. プロジェクトにGNSRewardAdapterを追加します。
-  - libs フォルダーが存在しない場合、必要に応じて作成します。
-  - libs フォルダに`GNSRewardAdapter`フォルダ配下の以下ファイルをコピーします。
+  - `libs` フォルダーが存在しない場合、必要に応じて作成します。
+  - `libs` フォルダに`GNSRewardAdapter`フォルダ配下の以下ファイルをコピーします。
 	    - GNSRewardAdapter-Amoad2.1.0.jar
-  - libs フォルダに`RewardVideo-Adnws-Android-SDK`フォルダ配下の以下ファイルをコピーします。
+  - `libs` フォルダに`RewardVideo-Adnws-Android-SDK`フォルダ配下の以下ファイルをコピーします。
 	    - AMoAd-5.2.1.jar
-  - `Project/build.gradle`の`allprojects> repositories`に追加します。
   - `Module/build.gradle`の`dependencies`に追加します。
- ```
-    dependencies {
-    	implementation fileTree(include: ['*.jar'], dir: 'libs')
-    	implementation 'com.android.support:appcompat-v7:27.1.1'
-    	implementation 'com.android.support.constraint:constraint-layout:1.1.2'
-	}
- ```
+ 
+	 ```
+	    dependencies {
+	    	implementation fileTree(include: ['*.jar'], dir: 'libs')
+	    	implementation 'com.android.support:appcompat-v7:27.1.1'
+	    	implementation 'com.android.support.constraint:constraint-layout:1.1.2'
+		}
+	 ```
 
 </details>
 
@@ -96,5 +96,3 @@
     <activity android:name="com.amoad.AMoAdInterstitialVideoActivity" />
     ```
     
-## 注意事項
-注意事項はありません。

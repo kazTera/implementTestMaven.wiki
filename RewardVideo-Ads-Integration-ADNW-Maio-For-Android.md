@@ -10,7 +10,6 @@
 1. Mavenでライブラリを導入する
 2. 手動でライブラリを導入する
 3. マニフェストファイルの記述
-4. 注意事項
 
 ## Mavenでライブラリを導入する
 1. `Project>build.gradle`の`allprojects>repositories`に以下を追加します。
@@ -56,10 +55,10 @@
 1. Geniee Android SDK を解凍します。
 
 2. プロジェクトにGNSRewardAdapterを追加します。
-  - libs フォルダーが存在しない場合、必要に応じて作成します。
-  - libs フォルダに GNSRewardAdapterの以下ファイルをコピーします。<br>
+  - `libs` フォルダーが存在しない場合、必要に応じて作成します。
+  - `libs` フォルダに GNSRewardAdapterの以下ファイルをコピーします。<br>
 	    - GNSRewardAdapter-Maio2.1.0.jar
-  - libs フォルダに GNSRewardAdapterの以下ファイルをコピーします。<br>	    - maio-1.1.1.aar
+  - `libs` フォルダに GNSRewardAdapterの以下ファイルをコピーします。<br>	    - maio-1.1.1.aar
   - `Project/build.gradle`の`allprojects> repositories`に追加します。
 
   
@@ -82,7 +81,6 @@
 			implementation(name: 'maio-1.1.1', ext: 'aar')
 		}
   	  ```
-  - `Project Structure`の`Dependencies`に追加されていることを確認します。
 
 
 </details>
@@ -90,6 +88,3 @@
 
 ## マニフェストファイルの記述
 マニフェストの記述は不要です。
-
-## 注意事項
-注意事項はありません。

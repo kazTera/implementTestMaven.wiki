@@ -11,7 +11,6 @@
 1. Mavenでライブラリを導入する
 2. 手動でライブラリを導入する
 3. マニフェストファイルの記述
-4. 注意事項
 
 ## Mavenでライブラリを導入する
 1. `Project>build.gradle`の`allprojects>repositories`に以下を追加します。
@@ -57,35 +56,31 @@ allprojects {
   - libs フォルダに`GNSRewardAdapter`フォルダ配下の以下ファイルをコピーします。<br>
 	    - GNSRewardAdapter-UnityAds2.1.0.jar
   - libs フォルダに`RewardVideo-Adnws-Android-SDK`フォルダ配下の以下ファイルをコピーします。<br>
-  	    - unity-ads-2.2.1.aar
+  - unity-ads-2.2.1.aar
   - `Project/build.gradle`の`allprojects> repositories`に追加します。
-
-  
-  	  ```
-	    allprojects {
+		
+		  
+		```
+		allprojects {
 		    repositories {
 		        flatDir {
 		            dirs 'libs'
 		        }
 		    }
 		 }
-  	  ```
+		```
   - `Module/build.gradle`の`dependencies`に追加します。
-
-	```
-	dependencies {
-		implementation fileTree(include: ['*.jar'], dir: 'libs')		    		    			 
-		// UnityAds
-		implementation(name: 'unity-ads-2.2.1', ext: 'aar')
-	}
-	```
-  - `Project Structure`の`Dependencies`に追加されていることを確認します。
+		
+		```
+		dependencies {
+			implementation fileTree(include: ['*.jar'], dir: 'libs')		    		    			 
+			// UnityAds
+			implementation(name: 'unity-ads-2.2.1', ext: 'aar')
+		}
+		```
 
 </details>
 
 
 ## マニフェストファイルの記述
 マニフェストの記述は不要です。
-
-## 注意事項
-注意事項はありません。

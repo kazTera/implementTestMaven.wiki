@@ -1,7 +1,6 @@
 ## 全アドネットワークの一括実装
 
-動画リワード広告のメディエーション設定をするための、全アドネットワーク一括実装手順を記載します。
-スタートアップガイドや動画リワード広告の実装については、以下の実装手順を参照して下さい。<br>
+動画リワード広告のメディエーション設定をするための、全アドネットワーク一括実装手順を記載します。 スタートアップガイドや動画リワード広告の実装については、以下の実装手順を参照して下さい。<br>
 [スタートアップ](Install-Android-SDK)<br>
 [動画リワード広告の実装](RewardVideo-Ads-Integration-For-Android)
 
@@ -11,14 +10,14 @@
 1. Mavenでライブラリを導入する
 2. 手動でライブラリを導入する
 3. マニフェストファイルの記述
-4. 注意事項
 
 ## Mavenでライブラリを導入する
 1. Geniee Adapter SDK のダウンロード
 
 	- 以下の URL から Geniee Android SDK をダウンロードします。
 	 **[Geniee-Android-SDK](https://github.com/geniee-ssp/Geniee-Android-SDK/releases)**
-	- libs フォルダに GNSRewardAdapterの以下ファイルをコピーします。
+	- `libs` フォルダーが存在しない場合、必要に応じて作成します。
+	- `libs` フォルダに GNSRewardAdapterの以下ファイルをコピーします。
 	    - AMoAd-5.2.1.jar
 	    - MediaSDK\_ver\_2\_0\_0.jar
 
@@ -91,8 +90,8 @@ allprojects {
 1. Geniee Android SDK を解凍します。
 
 2. プロジェクトにGNSRewardAdapterを追加します。
-  - libs フォルダーが存在しない場合、必要に応じて作成します。
-  - libs フォルダに`GNSRewardAdapter`フォルダ配下の以下ファイルをコピーします。
+  - `libs` フォルダーが存在しない場合、必要に応じて作成します。
+  - `libs` フォルダに`GNSRewardAdapter`フォルダ配下の以下ファイルをコピーします。
   
 	    - GNSRewardAdapter-AdColony2.1.0.jar
 	    - GNSRewardAdapter-Amoad2.1.0.jar
@@ -103,7 +102,7 @@ allprojects {
 	    - GNSRewardAdapter-Tapjoy2.1.0.jar
 	    - GNSRewardAdapter-UnityAds2.1.0.jar
 	    - GNSRewardAdapter-Vungle2.1.0.jar
-  - libs フォルダに`RewardVideo-Adnws-Android-SDK`フォルダ配下の以下ファイルをコピーします。
+  - `libs` フォルダに`RewardVideo-Adnws-Android-SDK`フォルダ配下の以下ファイルをコピーします。
   
 	    - AMoAd-5.2.1.jar
 	    - MediaSDK\_ver\_2\_0\_0.jar
@@ -126,7 +125,7 @@ allprojects {
 	    - vungle-android-sdk-6.2.5.jar
 
 	    
-  - libs フォルダに`RewardVideo-Adnws-Android-SDK>AdColony`フォルダ配下の以下フォルダをコピーします。
+  - `libs` フォルダに`RewardVideo-Adnws-Android-SDK>AdColony`フォルダ配下の以下フォルダをコピーします。
  
 	    - arm64-v8a
 	    - armeabi
@@ -150,36 +149,36 @@ allprojects {
   	  
   - `Module/build.gradle`の`android`と`dependencies`に追加します。
 
-	 
-    ```
-	android {
-		sourceSets {
-		    main {
-		        jniLibs.srcDirs = ['libs']
-		    }
+		 
+	    ```
+		android {
+			sourceSets {
+			    main {
+			        jniLibs.srcDirs = ['libs']
+			    }
+			}
 		}
-	}
-		
-	dependencies {
-		implementation fileTree(include: ['*.jar'], dir: 'libs')
-		implementation 'com.android.support:appcompat-v7:27.1.1'
-		implementation 'com.android.support.constraint:constraint-layout:1.1.2'
-		    
-		// Maio AAR integration
-		implementation(name: 'maio-1.1.1', ext: 'aar')
-		 
-		// UnityAds
-		implementation(name: 'unity-ads-2.2.1', ext: ‘aar’)
-		 
-		// Nend
-		implementation(name:'nend-sdk-4.0.4', ext:'aar')
-		implementation 'com.android.support:recyclerview-v7:26.1.0'
-		implementation 'com.android.support:cardview-v7:26.1.0'
 			
-		// Vungle
-		implementation 'com.google.android.gms:play-services-gcm:15.0.1'
-	}
-    ```
+		dependencies {
+			implementation fileTree(include: ['*.jar'], dir: 'libs')
+			implementation 'com.android.support:appcompat-v7:27.1.1'
+			implementation 'com.android.support.constraint:constraint-layout:1.1.2'
+			    
+			// Maio AAR integration
+			implementation(name: 'maio-1.1.1', ext: 'aar')
+			 
+			// UnityAds
+			implementation(name: 'unity-ads-2.2.1', ext: ‘aar’)
+			 
+			// Nend
+			implementation(name:'nend-sdk-4.0.4', ext:'aar')
+			implementation 'com.android.support:recyclerview-v7:26.1.0'
+			implementation 'com.android.support:cardview-v7:26.1.0'
+				
+			// Vungle
+			implementation 'com.google.android.gms:play-services-gcm:15.0.1'
+		}
+	    ```
 	    
 </details>
 
@@ -189,125 +188,124 @@ allprojects {
 
 1. SDKが使用するアクティビティの情報を記述します。
     - マニフェストファイルの`<application>`に記述します。
-    
-    ```
-    <!-- AppLovin -->
-    <activity android:name="com.applovin.adview.AppLovinInterstitialActivity" android:configChanges="orientation|screenSize"/>
-    <activity android:name="com.applovin.adview.AppLovinConfirmationActivity" android:configChanges="orientation|screenSize"/>
-    <meta-data
-        android:name="applovin.sdk.key"
-        android:value="YOUR_APPLOVIN_SDK_KEY_HERE" />
+		
+		```
+		<!-- AppLovin -->
+		<activity android:name="com.applovin.adview.AppLovinInterstitialActivity" android:configChanges="orientation|screenSize"/>
+		<activity android:name="com.applovin.adview.AppLovinConfirmationActivity" android:configChanges="orientation|screenSize"/>
+		<meta-data
+		    android:name="applovin.sdk.key"
+		    android:value="YOUR_APPLOVIN_SDK_KEY_HERE" />
+			
+		<!-- AdColony -->
+		<activity android:name="com.adcolony.sdk.AdColonyInterstitialActivity"
+		    android:configChanges="keyboardHidden|orientation|screenSize"
+		    android:hardwareAccelerated="true"/>
+		<activity android:name="com.adcolony.sdk.AdColonyAdViewActivity"
+		    android:configChanges="keyboardHidden|orientation|screenSize"
+		    android:hardwareAccelerated="true"/>
+			
+		<!-- CAReward-->
+		<activity
+		    android:name="jp.co.mediasdk.mscore.ui.pva.MSPVAActivity"
+		    android:configChanges="orientation|keyboardHidden|screenSize"
+		    android:hardwareAccelerated="true" />
+			
+		<!-- Tapjoy -->
+		<activity
+		    android:name="com.tapjoy.TJAdUnitActivity"
+		    android:configChanges="orientation|keyboardHidden|screenSize"
+		    android:hardwareAccelerated="true"
+		    android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen" />
+		<activity
+		    android:name="com.tapjoy.mraid.view.ActionHandler"
+		    android:configChanges="orientation|keyboardHidden|screenSize" />
+		<activity
+		    android:name="com.tapjoy.mraid.view.Browser"
+		    android:configChanges="orientation|keyboardHidden|screenSize" />
+		<activity
+		    android:name="com.tapjoy.TJContentActivity"
+		    android:configChanges="orientation|keyboardHidden|screenSize"
+		    android:theme="@android:style/Theme.Translucent.NoTitleBar"
+		    android:hardwareAccelerated="true" />
+			
+		<!-- Amoad -->
+		<activity android:name="com.amoad.AMoAdInterstitialVideoActivity" />
+		```
+		
 
-    <!-- AdColony -->
-    <activity android:name="com.adcolony.sdk.AdColonyInterstitialActivity"
-        android:configChanges="keyboardHidden|orientation|screenSize"
-        android:hardwareAccelerated="true"/>
-    <activity android:name="com.adcolony.sdk.AdColonyAdViewActivity"
-        android:configChanges="keyboardHidden|orientation|screenSize"
-        android:hardwareAccelerated="true"/>
+2. AppLovinのキー入力
+    - AppLovinを使用する場合、`YOUR_APPLOVIN_SDK_KEY_HERE`に指定されているキーを入力して下さい。
 
-    <!-- CAReward-->
-    <activity
-        android:name="jp.co.mediasdk.mscore.ui.pva.MSPVAActivity"
-        android:configChanges="orientation|keyboardHidden|screenSize"
-        android:hardwareAccelerated="true" />
-
-    <!-- Tapjoy -->
-    <activity
-        android:name="com.tapjoy.TJAdUnitActivity"
-        android:configChanges="orientation|keyboardHidden|screenSize"
-        android:hardwareAccelerated="true"
-        android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen" />
-    <activity
-        android:name="com.tapjoy.mraid.view.ActionHandler"
-        android:configChanges="orientation|keyboardHidden|screenSize" />
-    <activity
-        android:name="com.tapjoy.mraid.view.Browser"
-        android:configChanges="orientation|keyboardHidden|screenSize" />
-    <activity
-        android:name="com.tapjoy.TJContentActivity"
-        android:configChanges="orientation|keyboardHidden|screenSize"
-        android:theme="@android:style/Theme.Translucent.NoTitleBar"
-        android:hardwareAccelerated="true" />
-
-    <!-- Amoad -->
-    <activity android:name="com.amoad.AMoAdInterstitialVideoActivity" />
-    ```
-
-
-2. AppLovinを使用する場合、`YOUR_APPLOVIN_SDK_KEY_HERE`に指定されているキーを入力して下さい。
-
-	```
-	<meta-data
-	        android:name="applovin.sdk.key"
-	        android:value="YOUR_APPLOVIN_SDK_KEY_HERE" />
-	
-	```
+		```
+		<meta-data
+		        android:name="applovin.sdk.key"
+		        android:value="YOUR_APPLOVIN_SDK_KEY_HERE" />
+			
+		```
 	
 3. `Mavenでライブラリを導入する`の手順を実行した場合、この手順は実行する必要はありません。
 	
 	
 	<details><summary>手動導入手順はこちら</summary>
 	
-	
-	1. SDKが使用するアクティビティの情報を記述します。	
-	    - マニフェストファイルの`<application>`に記述します。
-	    
-	    ```
-	    <!-- Vungle -->
-	    <activity
-	        android:name="com.vungle.warren.ui.VungleActivity"
-	        android:configChanges="keyboardHidden|orientation|screenSize|screenLayout|smallestScreenSize"
-	        android:launchMode="singleTop"
-	        android:theme="@android:style/Theme.Translucent.NoTitleBar" />
-	
-	    <!-- android-job -->
-	    <service
-	        android:name="com.evernote.android.job.v21.PlatformJobService"
-	        android:exported="false"
-	        android:permission="android.permission.BIND_JOB_SERVICE" />
-	    <service
-	        android:name="com.evernote.android.job.v14.PlatformAlarmService"
-	        android:exported="false"
-	        android:permission="android.permission.BIND_JOB_SERVICE" />
-	    <service
-	        android:name="com.evernote.android.job.v14.PlatformAlarmServiceExact"
-	        android:exported="false" />
-	    <receiver
-	        android:name="com.evernote.android.job.v14.PlatformAlarmReceiver"
-	        android:exported="false" >
-	        <intent-filter>
-	            <!-- Keep the filter for legacy intents -->
-	            <action android:name="com.evernote.android.job.v14.RUN_JOB" />
-	            <action android:name="net.vrallev.android.job.v14.RUN_JOB" />
-	        </intent-filter>
-	    </receiver>
-	    <receiver
-	        android:name="com.evernote.android.job.JobBootReceiver"
-	        android:exported="false" >
-	        <intent-filter>
-	            <action android:name="android.intent.action.BOOT_COMPLETED" />
-	            <action android:name="android.intent.action.QUICKBOOT_POWERON" />
-	            <action android:name="com.htc.intent.action.QUICKBOOT_POWERON" />
-	            <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
-	        </intent-filter>
-	    </receiver>
-	    <service
-	        android:name="com.evernote.android.job.gcm.PlatformGcmService"
-	        android:enabled="true"
-	        tools:replace="android:enabled">
-	        <intent-filter>
-	            <action android:name="com.google.android.gms.gcm.ACTION_TASK_READY" />
-	        </intent-filter>
-	    </service>
-	    <service
-	        android:name="com.evernote.android.job.JobRescheduleService"
-	        android:exported="false"
-	        android:permission="android.permission.BIND_JOB_SERVICE" />
-	    ```
+    - マニフェストファイルの`<application>`にSDKが使用するアクティビティの情報を記述します。
+			    
+		```
+		<!-- Vungle -->
+		<activity
+		android:name="com.vungle.warren.ui.VungleActivity"
+		android:configChanges="keyboardHidden|orientation|screenSize|screenLayout|smallestScreenSize"
+		android:launchMode="singleTop"
+		android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+			
+		<!-- android-job -->
+		<service
+		android:name="com.evernote.android.job.v21.PlatformJobService"
+		android:exported="false"
+		android:permission="android.permission.BIND_JOB_SERVICE" />
+		<service
+		android:name="com.evernote.android.job.v14.PlatformAlarmService"
+		android:exported="false"
+		android:permission="android.permission.BIND_JOB_SERVICE" />
+		<service
+		android:name="com.evernote.android.job.v14.PlatformAlarmServiceExact"
+		android:exported="false" />
+		<receiver
+		android:name="com.evernote.android.job.v14.PlatformAlarmReceiver"
+		android:exported="false" >
+		<intent-filter>
+		    <!-- Keep the filter for legacy intents -->
+		    <action android:name="com.evernote.android.job.v14.RUN_JOB" />
+		    <action android:name="net.vrallev.android.job.v14.RUN_JOB" />
+		</intent-filter>
+		</receiver>
+		<receiver
+		android:name="com.evernote.android.job.JobBootReceiver"
+		android:exported="false" >
+		<intent-filter>
+		    <action android:name="android.intent.action.BOOT_COMPLETED" />
+		    <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+		    <action android:name="com.htc.intent.action.QUICKBOOT_POWERON" />
+		    <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+		</intent-filter>
+		</receiver>
+		<service
+		android:name="com.evernote.android.job.gcm.PlatformGcmService"
+		android:enabled="true"
+		tools:replace="android:enabled">
+		<intent-filter>
+		    <action android:name="com.google.android.gms.gcm.ACTION_TASK_READY" />
+		</intent-filter>
+		</service>
+		<service
+		android:name="com.evernote.android.job.JobRescheduleService"
+		android:exported="false"
+		android:permission="android.permission.BIND_JOB_SERVICE" />
+		```
 	
 	
-	2. SDKが使用するパーミッションを記述します。
+    - マニフェストファイルにSDKが使用するパーミッションを記述します。
 	
 	
 	    ```
@@ -319,29 +317,3 @@ allprojects {
 	    <uses-permission android:name="android.permission.WAKE_LOCK" />
 	    ```
 	</details>
-
-## 注意事項
-### Tapjoy SDKについて
-1. Proguardを使用している場合は、Tapjoy SDKを使用する際に設定ファイルに次の行を追加してください。
-
-	```
-	-keep class com.tapjoy.** { *; }
-	-keep class com.moat.** { *; }
-	-keepattributes JavascriptInterface
-	-keepattributes *Annotation*
-	-keep class * extends java.util.ListResourceBundle {
-	protected Object[][] getContents();
-	}
-	-keep public class com.google.android.gms.common.internal.safeparcel.SafeParcelable {
-	public static final *** NULL;
-	}
-	-keepnames @com.google.android.gms.common.annotation.KeepName class *
-	-keepclassmembernames class * {
-	@com.google.android.gms.common.annotation.KeepName *;
-	}
-	-keepnames class * implements android.os.Parcelable {
-	public static final ** CREATOR;
-	}
-	-keep class com.google.android.gms.ads.identifier.** { *; }
-	-dontwarn com.tapjoy.**
-	```

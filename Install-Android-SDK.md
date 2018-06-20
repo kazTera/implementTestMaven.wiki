@@ -133,7 +133,7 @@ allprojects {
 	<uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
 	```
 
-4. SDKが使用する位置情報取得パーミッションを記述します。（オプション）
+4. RewardVideo以外の場合、SDKが使用する位置情報取得パーミッションを記述します。（オプション）
     - 「ACCESS_COARSE_LOCATION」、「ACCESS_FINE_LOCATION」どちらか一方の記述でも問題ありません。
     - 位置情報利用しない場合については記述不要です。
     ```java

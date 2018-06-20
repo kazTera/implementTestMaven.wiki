@@ -11,7 +11,6 @@
 1. Mavenでライブラリを導入する
 2. 手動でライブラリを導入する
 3. マニフェストファイルの記述
-4. 注意事項
 
 ## Mavenでライブラリを導入する
 1. `Project>build.gradle`の`allprojects>repositories`に以下を追加します。
@@ -55,20 +54,18 @@ allprojects {
 1. Geniee Android SDK を解凍します。
 
 2. プロジェクトにGNSRewardAdapterを追加します。
-  - libs フォルダーが存在しない場合、必要に応じて作成します。
-  - libs フォルダに`GNSRewardAdapter`フォルダ配下の以下ファイルをコピーします。<br>
+  - `libs` フォルダーが存在しない場合、必要に応じて作成します。
+  - `libs` フォルダに`GNSRewardAdapter`フォルダ配下の以下ファイルをコピーします。<br>
 	    - GNSRewardAdapter-AppLovin2.1.0.jar
-  - libs フォルダに`RewardVideo-Adnws-Android-SDK`フォルダ配下の以下ファイルをコピーします。<br>
+  - `libs` フォルダに`RewardVideo-Adnws-Android-SDK`フォルダ配下の以下ファイルをコピーします。<br>
 	    - applovin-sdk-8.0.1.jar
   - `Module/build.gradle`の`dependencies`に追加します。
 
-	```    	
-	dependencies {
-		implementation fileTree(include: ['*.jar'], dir: 'libs')
-	}
-	``` 
-  - `Project Structure`の`Dependencies`に追加されていることを確認します。
-
+		```    	
+		dependencies {
+			implementation fileTree(include: ['*.jar'], dir: 'libs')
+		}
+		``` 
 
 </details>
 
@@ -79,24 +76,23 @@ allprojects {
 1. SDKが使用するアクティビティの情報を記述します。
     - マニフェストファイルの`<application>`に記述します。
     
-    ```
-    <!-- AppLovin -->
-    <activity android:name="com.applovin.adview.AppLovinInterstitialActivity" android:configChanges="orientation|screenSize"/>
-    <activity android:name="com.applovin.adview.AppLovinConfirmationActivity" android:configChanges="orientation|screenSize"/>
-    <meta-data
-        android:name="applovin.sdk.key"
-        android:value="YOUR_APPLOVIN_SDK_KEY_HERE" />
-    ```
-
-
-2. AppLovinを使用する場合、`YOUR_APPLOVIN_SDK_KEY_HERE`に指定されているキーを入力して下さい。
-
-	```
-	<meta-data
+	    ```
+	    <!-- AppLovin -->
+	    <activity android:name="com.applovin.adview.AppLovinInterstitialActivity" android:configChanges="orientation|screenSize"/>
+	    <activity android:name="com.applovin.adview.AppLovinConfirmationActivity" android:configChanges="orientation|screenSize"/>
+	    <meta-data
 	        android:name="applovin.sdk.key"
 	        android:value="YOUR_APPLOVIN_SDK_KEY_HERE" />
+	    ```
+
+
+2. AppLovinのキー入力
+    - AppLovinを使用する場合、`YOUR_APPLOVIN_SDK_KEY_HERE`に指定されているキーを入力して下さい。
+
+		```
+		<meta-data
+		        android:name="applovin.sdk.key"
+		        android:value="YOUR_APPLOVIN_SDK_KEY_HERE" />
+			
+		```
 	
-	```
-	
-## 注意事項
-注意事項はありません。

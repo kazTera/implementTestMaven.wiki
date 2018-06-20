@@ -11,7 +11,6 @@
 1. Mavenでライブラリを導入する
 2. 手動でライブラリを導入する
 3. マニフェストファイルの記述
-4. 注意事項
 
 ## Mavenでライブラリを導入する
 1. `Project>build.gradle`の`allprojects>repositories`に以下を追加します。
@@ -57,12 +56,12 @@ allprojects {
 1. Geniee Android SDK を解凍します。
 
 2. プロジェクトにGNSRewardAdapterを追加します。
-  - libs フォルダーが存在しない場合、必要に応じて作成します。
-  - libs フォルダに`GNSRewardAdapter`フォルダ配下の以下ファイルをコピーします。<br>
+  - `libs` フォルダーが存在しない場合、必要に応じて作成します。
+  - `libs` フォルダに`GNSRewardAdapter`フォルダ配下の以下ファイルをコピーします。<br>
 	    - GNSRewardAdapter-AdColony2.1.0.jar
-  - libs フォルダに`RewardVideo-Adnws-Android-SDK`フォルダ配下の以下ファイルをコピーします。<br>
+  - `libs` フォルダに`RewardVideo-Adnws-Android-SDK`フォルダ配下の以下ファイルをコピーします。<br>
 	    - adcolony-3.3.3.jar
-  - libs フォルダに`RewardVideo-Adnws-Android-SDK>AdColony`フォルダ配下の以下フォルダをコピーします。<br>
+  - `libs` フォルダに`RewardVideo-Adnws-Android-SDK>AdColony`フォルダ配下の以下フォルダをコピーします。<br>
 	    - arm64-v8a<br>
 	    - armeabi<br>
 	    - armeabi-v7a<br>
@@ -70,20 +69,20 @@ allprojects {
 	    - x86_64<br>
 
   - `Module/build.gradle`の`android`と`dependencies`に追加します。
-
-	```
-	android {
-	    sourceSets {
-	        main {
-	            jniLibs.srcDirs = ['libs']
-	        }
-	    }
-	}
-	
-	dependencies {
-		implementation fileTree(include: ['*.jar'], dir: 'libs')
-	}
-	```
+		
+		```
+		android {
+		    sourceSets {
+		        main {
+		            jniLibs.srcDirs = ['libs']
+		        }
+		    }
+		}
+			
+		dependencies {
+			implementation fileTree(include: ['*.jar'], dir: 'libs')
+		}
+		```
 
 
 </details>
@@ -95,15 +94,13 @@ allprojects {
 1. SDKが使用するアクティビティの情報を記述します。
     - マニフェストファイルの`<application>`に記述します。
     
-    ```
-    <!-- AdColony -->
-    <activity android:name="com.adcolony.sdk.AdColonyInterstitialActivity"
-        android:configChanges="keyboardHidden|orientation|screenSize"
-        android:hardwareAccelerated="true"/>
-    <activity android:name="com.adcolony.sdk.AdColonyAdViewActivity"
-        android:configChanges="keyboardHidden|orientation|screenSize"
-        android:hardwareAccelerated="true"/>
-	```
+	    ```
+	    <!-- AdColony -->
+	    <activity android:name="com.adcolony.sdk.AdColonyInterstitialActivity"
+	        android:configChanges="keyboardHidden|orientation|screenSize"
+	        android:hardwareAccelerated="true"/>
+	    <activity android:name="com.adcolony.sdk.AdColonyAdViewActivity"
+	        android:configChanges="keyboardHidden|orientation|screenSize"
+	        android:hardwareAccelerated="true"/>
+		```
 	
-## 注意事項
-注意事項はありません。

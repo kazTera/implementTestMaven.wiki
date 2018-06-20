@@ -11,27 +11,26 @@
 1. Mavenでライブラリを導入する
 2. 手動でライブラリを導入する
 3. マニフェストファイルの記述
-4. 注意事項
 
 ## Mavenでライブラリを導入する
 
 1. `Project>build.gradle`の`allprojects>repositories`に以下を追加します。
 
-```
-allprojects {
-	repositories {
-      	google()     	
-		// GenieeSDK
-		maven { 
-			url "https://github.com/geniee-ssp/Geniee-Android-SDK/raw/master/repository" 
-		}
-		// nendSDK
-		maven {
-		    url 'http://fan-adn.github.io/nendSDK-Android-lib/library'
+	```
+	allprojects {
+		repositories {
+	      	google()     	
+			// GenieeSDK
+			maven { 
+				url "https://github.com/geniee-ssp/Geniee-Android-SDK/raw/master/repository" 
+			}
+			// nendSDK
+			maven {
+			    url 'http://fan-adn.github.io/nendSDK-Android-lib/library'
+			}
 		}
 	}
-}
-```
+	```
     
 2. `Module>build.gradle`の`dependencies`に以下を追加します。
 
@@ -62,10 +61,10 @@ allprojects {
 1. Geniee Android SDK を解凍します。
 
 2. プロジェクトにGNSRewardAdapterを追加します。
-  - libs フォルダーが存在しない場合、必要に応じて作成します。
-  - libs フォルダに`GNSRewardAdapter`フォルダ配下の以下ファイルをコピーします。<br>
+  - `libs` フォルダーが存在しない場合、必要に応じて作成します。
+  - `libs` フォルダに`GNSRewardAdapter`フォルダ配下の以下ファイルをコピーします。<br>
 	    - GNSRewardAdapter-Nend2.1.0.jar
-  - libs フォルダに`RewardVideo-Adnws-Android-SDK`フォルダ配下の以下ファイルをコピーします。<br>
+  - `libs` フォルダに`RewardVideo-Adnws-Android-SDK`フォルダ配下の以下ファイルをコピーします。<br>
   	    - nend-sdk-4.0.4.aar
   - `Project/build.gradle`の`allprojects> repositories`に追加します。
 
@@ -92,7 +91,6 @@ allprojects {
     		implementation 'com.android.support.constraint:constraint-layout:1.0.2'
 		}
 	    ```
-  - `Project Structure`の`Dependencies`に追加されていることを確認します。
 
 
 </details>
@@ -100,6 +98,3 @@ allprojects {
 
 ## マニフェストファイルの記述
 マニフェストの記述は不要です。
-
-## 注意事項
-注意事項はありません。

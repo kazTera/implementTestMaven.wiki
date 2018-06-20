@@ -70,11 +70,11 @@ Download Geniee Android SDK from the following URL.
 	    - MediaSDK\_ver\_2\_0\_0.jar
   - Add it to `dependencies` of `Module/build.gradle`.
 	
-		```
+  	  ```
 		dependencies {
 			implementation fileTree(include: ['*.jar'], dir: 'libs')
 		}
-		```
+  	  ```
 
 
 </details>

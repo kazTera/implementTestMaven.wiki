@@ -82,7 +82,7 @@ Download Geniee Android SDK from the following URL.
   	  ```
   - Add it to `dependencies` of `Module/build.gradle`.
 
-	    ```    	
+  	  ```   	
 	    dependencies {
 			implementation fileTree(include: ['*.jar'], dir: 'libs')
 			 
@@ -92,7 +92,7 @@ Download Geniee Android SDK from the following URL.
 			implementation 'com.android.support:cardview-v7:26.1.0'
     		implementation 'com.android.support.constraint:constraint-layout:1.0.2'
 		}
-	    ```
+  	  ```
 
 
 </details>

@@ -18,7 +18,7 @@ SDK 導入トラブルの解析には、Debugログ出力することで、原�
     ```
     <meta-data
         android:name="jp.co.geniee.gnadsdk.rewardvideo.gnslogger.priority"
-        android:value="DEBUG" />
+        android:value="INFO" />
 
     ```
 

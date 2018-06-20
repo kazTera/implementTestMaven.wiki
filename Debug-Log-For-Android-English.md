@@ -17,7 +17,7 @@ Please do not output logs when you release application.
     ```
     <meta-data
         android:name="jp.co.geniee.gnadsdk.rewardvideo.gnslogger.priority"
-        android:value="DEBUG" />
+        android:value="INFO" />
 
     ```
 

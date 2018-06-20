@@ -74,13 +74,13 @@ Download Geniee Android SDK from the following URL.
 	    - AMoAd-5.2.1.jar
   - Add it to `android` and `dependencies` of `Module/build.gradle`.
 		
-		```
+  	  ```
 		dependencies {
 			implementation fileTree(include: ['*.jar'], dir: 'libs')
 			implementation 'com.android.support:appcompat-v7:27.1.1'
 			implementation 'com.android.support.constraint:constraint-layout:1.1.2'
 		}
-		```
+  	  ```
 
 </details>
 

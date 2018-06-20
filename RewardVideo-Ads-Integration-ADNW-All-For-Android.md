@@ -138,7 +138,7 @@ allprojects {
 
   
   	  ```
-	    allprojects {
+		allprojects {
 		    repositories {
 		        flatDir {
 		            dirs 'libs'
@@ -150,7 +150,7 @@ allprojects {
   - `Module/build.gradle`の`android`と`dependencies`に追加します。
 
 		 
-	    ```
+  	  ```
 		android {
 			sourceSets {
 			    main {
@@ -178,7 +178,7 @@ allprojects {
 			// Vungle
 			implementation 'com.google.android.gms:play-services-gcm:15.0.1'
 		}
-	    ```
+  	  ```
 	    
 </details>
 

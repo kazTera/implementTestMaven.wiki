@@ -139,15 +139,15 @@ Download Geniee Android SDK from the following URL.
 	    
   - Add it to `allprojects>repositories` in `Project/build.gradle`.
 
-		```
-		allprojects {
-		    repositories {
-		        flatDir {
-		            dirs 'libs'
-		        }
-		    }
-		 }
-		```
+	```
+	allprojects {
+	    repositories {
+	        flatDir {
+	            dirs 'libs'
+	        }
+	    }
+	 }
+	```
   	  
   - Add it to `android` and `dependencies` of `Module/build.gradle`.
 		

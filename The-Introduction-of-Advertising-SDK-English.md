@@ -115,7 +115,7 @@ Write the necessary information in the manifest file AndroidManifest.xml.
 		android:screenOrientation="unspecified"/>
 		```
     	- For Reward Video<br>
-		Described in [[RewardVideo|RewardVideo-Ads-Integration-For-Android]]
+		Described in [[RewardVideo|RewardVideo-Ads-Integration-For-Android-English]]
     	
 2. Describe the Google Play Services SDK information used by the SDK. Write it in `<application>` of the manifest file.
     

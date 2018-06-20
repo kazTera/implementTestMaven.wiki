@@ -29,7 +29,7 @@ For RewardVideo Advertisement, the following implementation preparation is neces
 	
 	For video rewarding, it is necessary to set the SDK for each ad network and the adapter (`GNSRewardAdapter`). <br>
 	To set all the ad networks collectively, please refer to the following link introduction method. <br>
-	[Bulk Implementation of All Ad Networks] (RewardVideo-Ads-Integration-ADNW-All-For-Android)
+	[Bulk Implementation of All Ad Networks] (RewardVideo-Ads-Integration-ADNW-All-For-Android-English)
 			
 	Also, in order to use the ad network individually, please select the ad network link from the following and refer to the introduction method.
 	

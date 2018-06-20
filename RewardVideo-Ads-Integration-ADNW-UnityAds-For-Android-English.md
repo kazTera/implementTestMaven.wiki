@@ -2,8 +2,8 @@
 
 Describe the UnityAds implementation procedure for mediation setting of RewardVide advertisement.
 For implementation of the startup guide and RewardVide advertisement, refer to the following implementation procedure. <br>
-[Startup](https://github.com/geniee-ssp/Geniee-Android-SDK/wiki/Install-Android-SDK)<br>
-[Implementation of RewardVide advertisement](https://github.com/geniee-ssp/Geniee-Android-SDK/wiki/RewardVideo-Ads-Integration-For-Android)
+[[Startup|The Introduction of Advertising SDK-english]]<br>
+[[Implementation of RewardVide advertisement|RewardVideo-Ads-Integration-For-Android-English]]
 
 
 Implementation procedure:

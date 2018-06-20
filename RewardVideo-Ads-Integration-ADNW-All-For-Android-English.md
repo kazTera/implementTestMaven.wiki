@@ -3,8 +3,8 @@
 
 Describe the procedure for bulk implementation of all ad networks for mediation setting of video reward advertisement.
 For implementation of the startup guide and video reward advertisement, refer to the following implementation procedure. <br>
-[Startup](https://github.com/geniee-ssp/Geniee-Android-SDK/wiki/Install-Android-SDK)<br>
-[Implementation of RewardVide advertisement](https://github.com/geniee-ssp/Geniee-Android-SDK/wiki/RewardVideo-Ads-Integration-For-Android)
+[[Startup|The Introduction of Advertising SDK-english]]<br>
+[[Implementation of RewardVide advertisement|RewardVideo-Ads-Integration-For-Android-English]]
 
 
 Implementation procedure:

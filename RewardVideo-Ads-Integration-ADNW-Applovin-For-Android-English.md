@@ -79,14 +79,14 @@ Write the necessary information in the manifest file AndroidManifest.xml.
    
     - Write it in `<application>` of the manifest file.
     
-	    ```
+	```
 	    <!-- AppLovin -->
 	    <activity android:name="com.applovin.adview.AppLovinInterstitialActivity" android:configChanges="orientation|screenSize"/>
 	    <activity android:name="com.applovin.adview.AppLovinConfirmationActivity" android:configChanges="orientation|screenSize"/>
 	    <meta-data
 	        android:name="applovin.sdk.key"
 	        android:value="YOUR_APPLOVIN_SDK_KEY_HERE" />
-	    ```
+	```
 
 
 2. Enter the AppLovin key

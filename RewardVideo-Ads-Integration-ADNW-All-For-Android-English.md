@@ -234,7 +234,7 @@ Write the necessary information in the manifest file AndroidManifest.xml.
 		
 		<!-- Amoad -->
 		<activity android:name="com.amoad.AMoAdInterstitialVideoActivity" />
-	```
+		```
 
 
 2. Enter the AppLovin key

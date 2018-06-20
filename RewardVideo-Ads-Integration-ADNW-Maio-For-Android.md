@@ -32,7 +32,7 @@
 
  ```
     dependencies {	
-    	  // Geniee
+    	 // Geniee
         implementation 'jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-Maio:2.1.0'
     }
     

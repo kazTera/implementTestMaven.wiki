@@ -62,11 +62,11 @@ Download Geniee Android SDK from the following URL.
   	    - tapjoyconnectlibrary-11.12.2.jar
   - Add it to `dependencies` of `Module/build.gradle`.
 		
-		```
+  	  ```
 		dependencies {
 			implementation fileTree(include: ['*.jar'], dir: 'libs')
 		}
-		```
+  	  ```
 
 </details>
 

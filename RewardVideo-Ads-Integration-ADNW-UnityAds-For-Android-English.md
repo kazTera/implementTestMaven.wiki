@@ -62,7 +62,7 @@ Download Geniee Android SDK from the following URL.
   - Add it to `allprojects>repositories` in `Project/build.gradle`.
 		
 		  
-		```
+  	  ```
 		allprojects {
 		    repositories {
 		        flatDir {
@@ -70,16 +70,16 @@ Download Geniee Android SDK from the following URL.
 		        }
 		    }
 		 }
-		```
+  	  ```
   - Add it to `dependencies` of `Module/build.gradle`.
 		
-		```
+  	  ```
 		dependencies {
 			implementation fileTree(include: ['*.jar'], dir: 'libs')		    		    			 
 			// UnityAds
 			implementation(name: 'unity-ads-2.2.1', ext: 'aar')
 		}
-		```
+  	  ```
 
 </details>
 

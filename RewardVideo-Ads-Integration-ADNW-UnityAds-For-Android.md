@@ -56,7 +56,7 @@ allprojects {
   - libs フォルダに`GNSRewardAdapter`フォルダ配下の以下ファイルをコピーします。<br>
 	    - GNSRewardAdapter-UnityAds2.1.0.jar
   - libs フォルダに`RewardVideo-Adnws-Android-SDK`フォルダ配下の以下ファイルをコピーします。<br>
-  - unity-ads-2.2.1.aar
+	    - unity-ads-2.2.1.aar
   - `Project/build.gradle`の`allprojects> repositories`に追加します。
 		
 		  

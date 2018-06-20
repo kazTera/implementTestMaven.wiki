@@ -70,8 +70,8 @@ Download Geniee Android SDK from the following URL.
 	    - x86_64<br>
 
   - Add it to `android` and `dependencies` of `Module/build.gradle`.
-
-		```
+		
+  	  ```
 		android {
 		    sourceSets {
 		        main {
@@ -79,11 +79,11 @@ Download Geniee Android SDK from the following URL.
 		        }
 		    }
 		}
-		
+			
 		dependencies {
 			implementation fileTree(include: ['*.jar'], dir: 'libs')
 		}
-		```
+  	  ```
 
 
 </details>

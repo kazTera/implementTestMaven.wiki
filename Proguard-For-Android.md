@@ -86,17 +86,13 @@ public static final ** CREATOR;
 <details><summary>各アドネットワーク個別設定</summary>
 
 #### MaioのみのProguard設定
-Proguard設定は不要です。
+- Proguard設定は不要です。
 
 #### AppLovinのみのProguard設定
-<details><summary> AppLovinのみ</summary>
-	```
-	
-	```
-</details>
+- Proguard設定は不要です。
 
 #### Unity AdsのみのProguard設定
-Proguard設定は不要です。
+- Proguard設定は不要です。
 
 #### AdColonyのみのProguard設定
 
@@ -121,7 +117,7 @@ Proguard設定は不要です。
 </details>
 
 #### CARewardのみのProguard設定
-Proguard設定は不要です。
+- Proguard設定は不要です。
 
 #### TapjoyのみのProguard設定
 
@@ -182,17 +178,17 @@ public static final ** CREATOR;
 
 #### NendのみのProguard設定
 <details><summary> Nendのみ</summary>
-
+	
 ```
 # Nend SDK
 -keep class net.nend.android.** { *; }
 -dontwarn net.nend.android.**
 ```
-
+	
 </details>
 
 #### AMoAdのみのProguard設定
-Proguard設定は不要です。
+- Proguard設定は不要です。
 
 </details>
 </details>

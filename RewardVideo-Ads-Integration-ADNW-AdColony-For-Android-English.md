@@ -45,6 +45,7 @@ allprojects {
 If you followed the `Introducing libraries in Maven` procedure, you do not need to do this step.
 
 <details><summary>Manual introduction procedure here</summary>
+
 ### Download Geniee Adapter SDK
 
 Download Geniee Android SDK from the following URL.

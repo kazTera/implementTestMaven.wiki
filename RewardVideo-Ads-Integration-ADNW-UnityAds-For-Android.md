@@ -60,7 +60,7 @@ allprojects {
   - `Project/build.gradle`の`allprojects> repositories`に追加します。
 		
 		  
-		```
+  	  ```
 		allprojects {
 		    repositories {
 		        flatDir {
@@ -68,16 +68,16 @@ allprojects {
 		        }
 		    }
 		 }
-		```
+  	  ```
   - `Module/build.gradle`の`dependencies`に追加します。
 		
-		```
+  	  ```
 		dependencies {
 			implementation fileTree(include: ['*.jar'], dir: 'libs')		    		    			 
 			// UnityAds
 			implementation(name: 'unity-ads-2.2.1', ext: 'aar')
 		}
-		```
+  	  ```
 
 </details>
 

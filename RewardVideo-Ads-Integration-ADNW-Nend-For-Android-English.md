@@ -33,7 +33,7 @@ Implementation procedure:
     
 2. Add the following to `dependencies` of `Module>build.gradle`.
 
- ```
+	```
     dependencies {
     	// Geniee
         implementation 'jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-Nend:2.1.0'
@@ -42,7 +42,7 @@ Implementation procedure:
 	    implementation 'com.android.support:recyclerview-v7:26.1.0'
 	    implementation 'com.android.support:cardview-v7:26.1.0'
     }
- ```
+	```
  
 ## Manually install libraries
 

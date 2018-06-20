@@ -10,7 +10,7 @@ For RewardVideo Advertisement, the following implementation preparation is neces
 - Geniee SDK
 
 	From the start guide below, you need to install Geniee SDK (`GNAdSDK`) in the application. 
-	[StartGuide](Install-Android-SDK)
+	[StartGuide](Install-Android-SDK-English)
 	
 - AndroidManifest.xml
 

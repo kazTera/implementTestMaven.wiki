@@ -64,9 +64,9 @@ Download Geniee Android SDK from the following URL.
   - Add it to `dependencies` of `Module/build.gradle`.
 
 	```   	
-		dependencies {
-			implementation fileTree(include: ['*.jar'], dir: 'libs')
-		}
+	dependencies {
+		implementation fileTree(include: ['*.jar'], dir: 'libs')
+	}
 	```
 
 </details>

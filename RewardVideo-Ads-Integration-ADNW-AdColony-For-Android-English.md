@@ -34,7 +34,11 @@ allprojects {
 
  ```
     dependencies {	
+       // Google SDK
+       
+       
     	// Geniee
+        implementation 'jp.co.geniee.gnadsdk:GNAdSDK:3.1.0' // GenieeSDK
         implementation 'jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-AdColony:2.1.0'
     }
     

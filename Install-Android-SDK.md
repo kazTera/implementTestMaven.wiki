@@ -46,11 +46,40 @@ allprojects {
     
  ```
 
+3. 実装例
+  - `Project>build.gradle`
+
+ ```
+allprojects {
+		google()
+		jcenter()
+		repositories {
+			maven { url "https://github.com/geniee-ssp/Geniee-Android-SDK/raw/master/repository" }
+		}
+}
+    
+ ```
+ 
+  - `Module>build.gradle`
+
+ ```
+	dependencies {
+	    implementation fileTree(include: ['*.jar'], dir: 'libs')
+	    implementation 'com.android.support:appcompat-v7:26.1.0'
+	    implementation 'com.android.support.constraint:constraint-layout:1.1.0-alpha7'
+	    implementation 'com.google.android.gms:play-services-ads:15.0.1'
+	    
+	    //Geniee SDK
+	    implementation 'jp.co.geniee.gnadsdk:GNAdSDK:3.1.0'
+	}
+ ```
+ 
 ## 手動でライブラリを導入する
 `Mavenでライブラリを導入する`の手順を実行した場合、この手順は実行する必要はありません。
 
 
 <details><summary>手動導入手順はこちら</summary>
+
 ### Geniee SDK のダウンロード
 
 以下の URL から Geniee Android SDK をダウンロードします。

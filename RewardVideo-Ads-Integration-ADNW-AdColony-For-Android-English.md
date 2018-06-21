@@ -16,17 +16,19 @@ Implementation procedure:
 1. Add the following to `allprojects>repositories` in `Project>build.gradle`.
 
  ```
-allprojects {
-	repositories {
-		// GenieeSDK
-		maven { 
-			url "https://github.com/geniee-ssp/Geniee-Android-SDK/raw/master/repository" 
-	    //Adcolony SDK
-	    maven {
-	        url  "https://adcolony.bintray.com/AdColony"
-	    }
+	allprojects {
+		repositories {
+			// GenieeSDK
+			maven { 
+				url "https://github.com/geniee-ssp/Geniee-Android-SDK/raw/master/repository" 
+		    }
+
+		    //Adcolony SDK
+		    maven {
+		        url  "https://adcolony.bintray.com/AdColony"
+		    }
+		}
 	}
-}
     
  ```
     
@@ -41,7 +43,46 @@ allprojects {
         implementation 'jp.co.geniee.gnadsdk:GNAdSDK:3.1.0' // GenieeSDK
         implementation 'jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-AdColony:2.1.0'
     }
+ ```
     
+3. Implementation example
+
+- Project>build.gradle
+
+ ```
+	allprojects {
+		repositories {
+		   	google()
+   			jcenter()
+   			
+			// GenieeSDK
+			maven { 
+				url "https://github.com/geniee-ssp/Geniee-Android-SDK/raw/master/repository" 
+		    }
+
+				
+		    //Adcolony SDK
+		    maven {
+		        url  "https://adcolony.bintray.com/AdColony"
+		    }
+		}
+	}
+    
+ ```
+
+- Module>build.gradle
+
+ ```
+		dependencies {	
+		  // Google SDK
+        implementation 'com.android.support:appcompat-v7:26.1.0'
+        implementation 'com.android.support.constraint:constraint-layout:1.1.0-alpha7'
+        implementation 'com.google.android.gms:play-services-ads:15.0.1'
+		   
+    	  // Geniee
+        implementation 'jp.co.geniee.gnadsdk:GNAdSDK:3.1.0' // GenieeSDK
+        implementation 'jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-AdColony:2.1.0'
+    }
  ```
 
 ## Manually install libraries

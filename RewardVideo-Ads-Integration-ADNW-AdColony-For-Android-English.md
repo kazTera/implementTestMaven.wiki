@@ -20,7 +20,7 @@ Implementation procedure:
 		repositories {
 			// GenieeSDK
 			maven { 
-				url "https://github.com/geniee-ssp/Geniee-Android-SDK/raw/master/repository"
+            url 'https://raw.github.com/geniee-ssp/Geniee-Android-SDK/master/repository'
 		    }
 
 		    //Adcolony SDK
@@ -54,7 +54,7 @@ Implementation procedure:
 				
 			// GenieeSDK
 			maven { 
-				url "https://github.com/geniee-ssp/Geniee-Android-SDK/raw/master/repository" 
+				url 'https://raw.github.com/geniee-ssp/Geniee-Android-SDK/master/repository'
 			}
 			
 			//Adcolony SDK

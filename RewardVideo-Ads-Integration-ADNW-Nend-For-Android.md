@@ -22,7 +22,7 @@
 	      	google()     	
 			// GenieeSDK
 			maven { 
-				url "https://github.com/geniee-ssp/Geniee-Android-SDK/raw/master/repository" 
+				url 'https://raw.github.com/geniee-ssp/Geniee-Android-SDK/master/repository'
 			}
 			// nendSDK
 			maven {
@@ -38,6 +38,48 @@
     dependencies {
     	// Geniee
         implementation 'jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-Nend:2.1.0'
+	    
+	    // Nend
+	    implementation 'com.android.support:recyclerview-v7:26.1.0'
+	    implementation 'com.android.support:cardview-v7:26.1.0'
+    }
+ ```
+
+3. 実装例
+
+- Project>build.gradle
+
+ ```
+	allprojects {
+		repositories {
+			google()
+			jcenter()
+				
+			// GenieeSDK
+			maven { 
+				url 'https://raw.github.com/geniee-ssp/Geniee-Android-SDK/master/repository'
+			}
+			// nendSDK
+			maven {
+			    url 'http://fan-adn.github.io/nendSDK-Android-lib/library'
+			}
+		}
+	}
+    
+ ```
+
+- Module>build.gradle
+
+ ```
+	dependencies {	
+		 // Google SDK
+	    implementation 'com.android.support:appcompat-v7:26.1.0'
+	    implementation 'com.android.support.constraint:constraint-layout:1.1.1'
+	    implementation 'com.google.android.gms:play-services-ads:15.0.1'
+		   
+		 // Geniee
+	    implementation 'jp.co.geniee.gnadsdk:GNAdSDK:3.1.0' // GenieeSDK
+	    implementation 'jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-Nend:2.1.0'
 	    
 	    // Nend
 	    implementation 'com.android.support:recyclerview-v7:26.1.0'

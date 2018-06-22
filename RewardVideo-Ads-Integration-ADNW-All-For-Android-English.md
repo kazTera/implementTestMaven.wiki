@@ -31,7 +31,7 @@ Implementation procedure:
 			jcenter()        	
 			// GenieeSDK
 			maven { 
-				url "https://github.com/geniee-ssp/Geniee-Android-SDK/raw/master/repository" 
+				url 'https://raw.github.com/geniee-ssp/Geniee-Android-SDK/master/repository'
 			}
 			// VangleSDK
 			maven { 
@@ -59,7 +59,6 @@ Implementation procedure:
 	```
 	dependencies {	
 		implementation fileTree(include: ['*.jar'], dir: 'libs')
-		implementation 'com.android.support:appcompat-v7:27.1.1'
 		implementation 'com.android.support.constraint:constraint-layout:1.1.1'
 	    
 		// Geniee
@@ -75,6 +74,65 @@ Implementation procedure:
 	    
 	```
 
+3. Implementation example
+
+- Project>build.gradle
+
+ ```
+	allprojects {
+		repositories {
+			google()
+			jcenter()
+			
+			// GenieeSDK
+			maven { 
+				url 'https://raw.github.com/geniee-ssp/Geniee-Android-SDK/master/repository'
+			}
+			// VangleSDK
+			maven { 
+				url 'https://jitpack.io' 
+			}
+			// nendSDK
+			maven {
+			    url 'http://fan-adn.github.io/nendSDK-Android-lib/library'
+			}
+			// Maio SDK
+			maven{
+			    url "https://imobile-maio.github.io/maven"
+			}
+			//Adcolony SDK
+			maven {
+			    url  "https://adcolony.bintray.com/AdColony"
+			}
+		}
+	}
+    
+ ```
+
+- Module>build.gradle
+
+ ```
+	dependencies {	
+		 implementation fileTree(include: ['*.jar'], dir: 'libs')
+		 // Google SDK
+	    implementation 'com.android.support:appcompat-v7:26.1.0'
+	    implementation 'com.android.support.constraint:constraint-layout:1.1.1'
+	    implementation 'com.google.android.gms:play-services-ads:15.0.1'
+		   
+	    
+		// Geniee
+	    implementation 'jp.co.geniee.gnadsdk:GNAdSDK:3.1.0' // GenieeSDK
+	    implementation 'jp.co.geniee.gnsrewardadapter:GNSRewardAdapter:2.1.0'
+	    
+	    // Nend
+	    implementation 'com.android.support:recyclerview-v7:26.1.0'
+	    implementation 'com.android.support:cardview-v7:26.1.0'
+		
+	    // Vungle
+	    implementation 'com.google.android.gms:play-services-gcm:15.0.1'
+    }
+ ```
+ 
 ## Manually install libraries
 
 If you followed the `Introducing libraries in Maven` procedure, you do not need to do this step.

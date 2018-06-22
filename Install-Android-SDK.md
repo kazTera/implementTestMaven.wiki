@@ -31,7 +31,9 @@ Google Play Services SDKの導入手順は以下の通りです。
  ```
 allprojects {
 		repositories {
-			maven { url "https://github.com/geniee-ssp/Geniee-Android-SDK/raw/master/repository" }
+			maven { 
+				url 'http://raw.github.com/geniee-ssp/Geniee-Android-SDK/master/repository'
+ 			}
 		}
 }
     
@@ -47,6 +49,7 @@ allprojects {
  ```
 
 3. 実装例
+
   - `Project>build.gradle`
 
  ```
@@ -66,7 +69,7 @@ allprojects {
 	dependencies {
 	    implementation fileTree(include: ['*.jar'], dir: 'libs')
 	    implementation 'com.android.support:appcompat-v7:26.1.0'
-	    implementation 'com.android.support.constraint:constraint-layout:1.1.0-alpha7'
+	    implementation 'com.android.support.constraint:constraint-layout:1.1.1'
 	    implementation 'com.google.android.gms:play-services-ads:15.0.1'
 	    
 	    //Geniee SDK

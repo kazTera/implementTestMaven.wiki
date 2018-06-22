@@ -30,8 +30,9 @@ The Google Play Services SDK installation procedure is as follows.
 
  ```
 allprojects {
-		repositories {
-			maven { url "https://github.com/geniee-ssp/Geniee-Android-SDK/raw/master/repository" }
+		// GenieeSDK
+		maven { 
+			url 'https://raw.github.com/geniee-ssp/Geniee-Android-SDK/master/repository'
 		}
 }
     
@@ -46,6 +47,37 @@ allprojects {
     
  ```
 
+3. Implementation example
+  - `Project>build.gradle`
+
+ ```
+allprojects {
+		repositories {
+			google()
+			jcenter()
+			// GenieeSDK
+			maven { 
+				url 'https://raw.github.com/geniee-ssp/Geniee-Android-SDK/master/repository'
+			}
+		}
+}
+    
+ ```
+ 
+  - `Module>build.gradle`
+
+ ```
+	dependencies {
+	    implementation fileTree(include: ['*.jar'], dir: 'libs')
+	    implementation 'com.android.support:appcompat-v7:26.1.0'
+	    implementation 'com.android.support.constraint:constraint-layout:1.1.1'
+	    implementation 'com.google.android.gms:play-services-ads:15.0.1'
+	    
+	    //Geniee SDK
+	    implementation 'jp.co.geniee.gnadsdk:GNAdSDK:3.1.0'
+	}
+ ```
+ 
 ## Manually install the library
 If it followed the procedure `Installing libraries with Maven ', you do not need to perform this step.
 
@@ -75,7 +107,7 @@ Download Geniee Android SDK from the following URL.
 	    dependencies {
 	        implementation fileTree(include: ['*.jar'], dir: 'libs')
 	        implementation 'com.android.support:appcompat-v7:26.1.0'
-	        implementation 'com.android.support.constraint:constraint-layout:1.1.0-alpha7'
+	        implementation 'com.android.support.constraint:constraint-layout:1.1.1''
 	        implementation 'com.google.android.gms:play-services-ads:15.0.1'
 	        implementation files('libs/GNAdSDK-3.1.0.jar')
 	    }

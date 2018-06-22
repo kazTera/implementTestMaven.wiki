@@ -70,12 +70,12 @@ allprojects {
 	dependencies {	
 	    implementation fileTree(include: ['*.jar'], dir: 'libs')
 	    
-		 // Google SDK
+	    // Google SDK
 	    implementation 'com.android.support:appcompat-v7:26.1.0'
 	    implementation 'com.android.support.constraint:constraint-layout:1.1.1'
 	    implementation 'com.google.android.gms:play-services-ads:15.0.1'
 		   
-		 // Geniee
+	    // Geniee
 	    implementation 'jp.co.geniee.gnadsdk:GNAdSDK:3.1.0' // GenieeSDK
 	    implementation 'jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-CAReward:2.1.0'
     }

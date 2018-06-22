@@ -33,7 +33,7 @@ allprojects {
 		repositories {
 			maven { 
 				url 'http://raw.github.com/geniee-ssp/Geniee-Android-SDK/master/repository'
- 			}
+			}
 		}
 }
     

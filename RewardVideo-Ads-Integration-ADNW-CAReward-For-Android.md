@@ -68,7 +68,7 @@ allprojects {
 
  ```
 	dependencies {	
-		 implementation fileTree(include: ['*.jar'], dir: 'libs')
+	    implementation fileTree(include: ['*.jar'], dir: 'libs')
 		 // Google SDK
 	    implementation 'com.android.support:appcompat-v7:26.1.0'
 	    implementation 'com.android.support.constraint:constraint-layout:1.1.0-alpha7'

@@ -16,18 +16,19 @@
 1. `Project>build.gradle`の`allprojects>repositories`に以下を追加します。
 
  ```
-allprojects {
-	repositories {
-		// GenieeSDK
-		maven { 
-			url "https://raw.github.com/geniee-ssp/Geniee-Android-SDK/master/repository" 
-	    //Adcolony SDK
-	    maven {
-	        url  "https://adcolony.bintray.com/AdColony"
-	    }
-	}
-}
-    
+	allprojects {
+		repositories {
+		    // GenieeSDK
+		    maven { 
+		        url 'https://raw.github.com/geniee-ssp/Geniee-Android-SDK/master/repository'
+		    }
+
+		    //Adcolony SDK
+		    maven {
+		        url  "https://adcolony.bintray.com/AdColony"
+		    }
+		}
+	} 
  ```
     
 2. `Module>build.gradle`の`dependencies`に以下を追加します。

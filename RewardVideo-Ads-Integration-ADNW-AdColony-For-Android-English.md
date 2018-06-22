@@ -18,9 +18,9 @@ Implementation procedure:
  ```
 	allprojects {
 		repositories {
-			// GenieeSDK
-			maven { 
-            url 'https://raw.github.com/geniee-ssp/Geniee-Android-SDK/master/repository'
+		    // GenieeSDK
+		    maven { 
+		        url 'https://raw.github.com/geniee-ssp/Geniee-Android-SDK/master/repository'
 		    }
 
 		    //Adcolony SDK
@@ -29,7 +29,6 @@ Implementation procedure:
 		    }
 		}
 	}
-    
  ```
     
 2. Add the following to `dependencies` of `Module>build.gradle`.

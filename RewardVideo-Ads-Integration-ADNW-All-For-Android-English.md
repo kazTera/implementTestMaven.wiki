@@ -58,10 +58,10 @@ Implementation procedure:
 
 	```
 	dependencies {	
-		implementation fileTree(include: ['*.jar'], dir: 'libs')
-		implementation 'com.android.support.constraint:constraint-layout:1.1.1'
+	    implementation fileTree(include: ['*.jar'], dir: 'libs')
+	    implementation 'com.android.support.constraint:constraint-layout:1.1.1'
 	    
-		// Geniee
+	    // Geniee
 	    implementation 'jp.co.geniee.gnsrewardadapter:GNSRewardAdapter:2.1.0'
 	    
 	    // Nend

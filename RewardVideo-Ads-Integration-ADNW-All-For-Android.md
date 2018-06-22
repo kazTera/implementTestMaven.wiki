@@ -29,11 +29,11 @@ allprojects {
 		jcenter()        	
 		// GenieeSDK
 		maven { 
-			url 'https://raw.github.com/geniee-ssp/Geniee-Android-SDK/master/repository'
+		    url 'https://raw.github.com/geniee-ssp/Geniee-Android-SDK/master/repository'
 		}
 		// VangleSDK
 		maven { 
-			url 'https://jitpack.io' 
+		    url 'https://jitpack.io' 
 		}
 		// nendSDK
 		maven {

@@ -78,7 +78,7 @@ Implementation procedure:
 
 - Project>build.gradle
 
- ```
+ 	```
 	allprojects {
 		repositories {
 			google()
@@ -107,11 +107,11 @@ Implementation procedure:
 		}
 	}
     
- ```
+ 	```
 
 - Module>build.gradle
 
- ```
+ 	```
 	dependencies {	
 		 implementation fileTree(include: ['*.jar'], dir: 'libs')
 		 // Google SDK
@@ -131,7 +131,7 @@ Implementation procedure:
 	    // Vungle
 	    implementation 'com.google.android.gms:play-services-gcm:15.0.1'
     }
- ```
+ 	```
  
 ## Manually install libraries
 

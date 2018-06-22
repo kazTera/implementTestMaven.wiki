@@ -98,6 +98,8 @@ Download Geniee Android SDK from the following URL.
 
 - **[Geniee-Android-SDK](https://github.com/geniee-ssp/Geniee-Android-SDK/releases)**
 
+Please check with your sales representative for `Reward Video - Adnws - Android - SDK` required for` manually installing libraries `.
+
 ### Placing the Local Library
 
 1. Unzip Geniee Android SDK.

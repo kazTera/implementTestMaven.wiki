@@ -16,11 +16,12 @@
 1. Geniee Adapter SDK のダウンロード
 
 	- 以下の URL から Geniee Android SDK をダウンロードします。
-
 	
 	 **[Geniee-Android-SDK](https://github.com/geniee-ssp/Geniee-Android-SDK/releases)**
+	 
+	- 必要な`RewardVideo-Adnws-Android-SDK`については、営業担当者にご確認ください。
 	- `libs` フォルダーが存在しない場合、必要に応じて作成します。
-	- `libs` フォルダに GNSRewardAdapterの以下ファイルをコピーします。
+	- `libs` フォルダ`RewardVideo-Adnws-Android-SDK`の以下ファイルをコピーします。
 	    - AMoAd-5.2.1.jar
 
 1. `Project>build.gradle`の`allprojects>repositories`に以下を追加します。
@@ -94,6 +95,8 @@
 以下の URL から Geniee Android SDK をダウンロードします。
 
 - **[Geniee-Android-SDK](https://github.com/geniee-ssp/Geniee-Android-SDK/releases)**
+
+`手動でライブラリを導入する`で必要な`RewardVideo-Adnws-Android-SDK`については、営業担当者にご確認ください。
 
 ### Localライブラリの配置
 

@@ -17,8 +17,9 @@ Implementation procedure:
 
 	- Download Geniee Android SDK from the following URL.
 	 **[Geniee-Android-SDK](https://github.com/geniee-ssp/Geniee-Android-SDK/releases)**
+	- For the necessary `RewardVideo-Adnws-Android-SDK` please contact your sales representative.
 	- If the `libs` folder does not exist, create it as necessary.
-	- Copy the following file of GNSRewardAdapter to the `libs` folder.<br>	    - MediaSDK\_ver\_2\_0\_0.jar
+	- Copy the following file of `RewardVideo-Adnws-Android-SDK` to the `libs` folder.<br>	    - MediaSDK\_ver\_2\_0\_0.jar
 
 1. Add the following to `allprojects>repositories` in `Project>build.gradle`.
 
@@ -93,6 +94,8 @@ If you followed the `Introducing libraries in Maven` procedure, you do not need 
 Download Geniee Android SDK from the following URL.
 
 - **[Geniee-Android-SDK](https://github.com/geniee-ssp/Geniee-Android-SDK/releases)**
+
+Please check with your sales representative for `Reward Video - Adnws - Android - SDK` required for` manually installing libraries `.
 
 ### Placing the Local Library
 

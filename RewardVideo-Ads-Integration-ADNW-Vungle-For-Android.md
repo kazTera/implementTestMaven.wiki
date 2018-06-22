@@ -97,6 +97,8 @@
 
 - **[Geniee-Android-SDK](https://github.com/geniee-ssp/Geniee-Android-SDK/releases)**
 
+`手動でライブラリを導入する`で必要な`RewardVideo-Adnws-Android-SDK`については、営業担当者にご確認ください。
+
 ### Localライブラリの配置
 
 1. Geniee Android SDK を解凍します。

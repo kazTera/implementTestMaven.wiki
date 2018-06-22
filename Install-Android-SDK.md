@@ -54,9 +54,9 @@ allprojects {
 
  ```
 allprojects {
-		google()
-		jcenter()
 		repositories {
+			google()
+			jcenter()
 			maven { url "https://github.com/geniee-ssp/Geniee-Android-SDK/raw/master/repository" }
 		}
 }

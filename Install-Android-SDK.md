@@ -35,8 +35,7 @@ allprojects {
 				url 'http://raw.github.com/geniee-ssp/Geniee-Android-SDK/master/repository'
 			}
 		}
-}
-    
+}  
  ```
     
 2. `Module>build.gradle`の`dependencies`に以下を追加します。

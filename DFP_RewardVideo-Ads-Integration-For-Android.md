@@ -1,6 +1,7 @@
-## DFP動画リワードçの実装
+## DFP動画リワードメディエーションの実装（DFP配下でGenieeの動画リワードを配信する）
 
-DFPのメディエーション機能を使用することで、Geniee SDKの動画リワードをDFPから配信することができます。。
+
+DFPのメディエーション機能を使用することで、Geniee SDKの動画リワードをDFPから配信することができます。
 
 ## 実装準備
 動画リワード広告では、以下の実装準備が必要です。
@@ -41,7 +42,7 @@ Google Play Services SDKの導入手順は以下の通りです。
 	
 - 各アドネットワーク用SDKとアダプター
 	
-	Geniee SDKを使用して配信する、アドネットワーク毎のSDKの設定とアダプター(`GNSRewardAdapter`)の設定が必要です。<br>
+	DFPのメディエーション機能とGeniee SDKを使用して配信する、アドネットワーク毎のSDKの設定とアダプター(`GNSRewardAdapter`)の設定が必要です。<br>
 	全アドネットワークを一括で設定するには、以下リンクの導入方法を参照して下さい。<br>
 	[全アドネットワークの一括実装](RewardVideo-Ads-Integration-ADNW-All-For-Android)
 	<br>
@@ -140,9 +141,37 @@ Google Play Services SDKの導入手順は以下の通りです。
     }
 	```
 
+## 手動でライブラリを導入する
+`Mavenでライブラリを導入する`の手順を実行した場合、この手順は実行する必要はありません。
 
 
+<details><summary>手動導入手順はこちら</summary>
+### Geniee Adapter SDK のダウンロード
+
+以下の URL から Geniee Android SDK をダウンロードします。
+
+- **[Geniee-Android-SDK](https://github.com/geniee-ssp/Geniee-Android-SDK/releases)**
+
+### Localライブラリの配置
+
+1. Geniee Android SDK を解凍します。
+
+2. プロジェクトにGNSRewardAdapterを追加します。
+  - `libs` フォルダーが存在しない場合、必要に応じて作成します。
+  - `libs` フォルダに`GNAdDFPRewardMediationAdapter`フォルダ配下の以下ファイルをコピーします。<br>
+	    - GNAdDFPRewardMediationAdapter-1.0.0.jar
+
+  - `Module/build.gradle`の`dependencies`に追加します。
+
+	```
+	dependencies {
+		implementation fileTree(include: ['*.jar'], dir: 'libs')
+	}
+	```
+
+</details>
 
 ## DFP動画リワード広告の実装
-DFPの動画リワードの実装方法については、以下のサイトを参考にしてください。
+DFPの管理画面でメディエーション設定した動画リワードのUnitIDで呼び出すことで、DFPのメディエーションすることが可能です。<br>
+DFPの動画リワードの実装方法については、以下のサイトを参考にしてください。<br>
 [https://developers.google.com/mobile-ads-sdk/docs/dfp/android/rewarded-video](https://developers.google.com/mobile-ads-sdk/docs/dfp/android/rewarded-video)

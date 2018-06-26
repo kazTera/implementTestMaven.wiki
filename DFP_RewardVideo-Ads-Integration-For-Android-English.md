@@ -18,7 +18,8 @@ The Google Play Services SDK installation procedure is as follows.
  ```
 
   - If you have already installed the Google Play Services SDK, no addition is required.
-    - Google Developers Official Site [Setting Up Google Play Services] (https://developers.google.com/android/guides/setup)
+    - Google Developers Official Site
+[Setting Up Google Play Services] (https://developers.google.com/android/guides/setup)
     - Make sure that it is added to `Dependencies` of` Project Structure`.
  
 - Geniee SDK

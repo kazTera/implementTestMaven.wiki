@@ -74,7 +74,7 @@ allprojects {
     
  ```
 
-3. Implementation example
+3. 実装例
 
 - Project>build.gradle
 

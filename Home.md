@@ -59,8 +59,7 @@
 	  - [[AMoAd|RewardVideo-Ads-Integration-ADNW-Amoad-For-Android-English]]
 
 ### Third party SDK ad delivery
-  - [[Distribution of Geniee advertisements via DFP SDK
-|DFP_RewardVideo-Ads-Integration-For-Android]]
+  - [[Distribution of Geniee advertisements via DFP SDK|DFP_RewardVideo-Ads-Integration-For-Android-English]]
 
 ### Optimization for Ad delivery
   - [[Optimization for Ad delivery|Optimization-For-Android-english]]

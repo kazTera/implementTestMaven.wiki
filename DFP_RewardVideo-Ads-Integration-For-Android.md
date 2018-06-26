@@ -88,7 +88,7 @@ Google Play Services SDKの導入手順は以下の通りです。
 
 - Project>build.gradle
 
- ```
+	```
 	allprojects {
 		repositories {
 			jcenter()        	
@@ -114,12 +114,11 @@ Google Play Services SDKの導入手順は以下の通りです。
 			}
 		}
 	}
-    
- ```
+	```
 
 - Module>build.gradle
 
- ```
+	```
 	dependencies {	
 	    implementation fileTree(include: ['*.jar'], dir: 'libs')
 		 // Google SDK
@@ -139,7 +138,7 @@ Google Play Services SDKの導入手順は以下の通りです。
 	    // Vungle
 	    implementation 'com.google.android.gms:play-services-gcm:15.0.1'
     }
- ```
+	```
 
 
 

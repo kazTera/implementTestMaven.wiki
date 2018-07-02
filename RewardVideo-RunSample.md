@@ -23,13 +23,6 @@ iPhone 5 Tall(9:16) など縦サイズに変えてください。
 
 16:10 Portrait(10:16) など縦サイズに変えてください。
 
-## 4. ZoneIDの設定
-Projectビューの Assets -> Sample -> Scripts -> ManageClick.cs を開いてください。
-
-OnClickSetID1Button()、OnClickSetID2Button()、OnClickInValidIDButton()は、それぞれボタンを押した際にZoneIDを設定するようになっています。
-
-AdManagement.ZoneId に使用するzoneIDを設定してください。複数必要ない場合は、一つ設定するだけで構いません。
-
 ## 5. パッケージビルド
 
 下記を参照してください。
@@ -56,21 +49,14 @@ AdManagement.ZoneId に使用するzoneIDを設定してください。複数必
 
 |名前|用途|
 |:--|:--|
-|Set ID 1|ID1を設定する|
-|Set ID 2|ID2を設定する|
-|Set InValid ID|無効なIDを設定する|
 |Load|リワード動画をロードする|
-|IsLoaded?|リワード動画がロードされたか確認する|
 |Show|リワード動画を再生する|
-|AddEventHandler|コールバックイベントハンドラを設定する|
-|RemoveEventHandler|コールバックイベントハンドラを削除する|
 |Next Scene|SubシーンまたはSampleシーンに移動する|
 |Exit|アプリを終了する|
 
 ### 操作例
 
-1. IDが設定されていない状態なので、`Set ID 1`ボタンを押し、IDを設定します
-1. コールバックイベントハンドラを登録するために`AddEventHandler`ボタンを押します
+1. ZoneIDを入力します
 1. `Load`ボタンを押し、動画をロードします
 1. しばらくすると下のログ表示に`OnAdLoaded`が表示されます。
 1. `Show`ボタンを押し、動画を再生します。

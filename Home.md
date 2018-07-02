@@ -9,7 +9,8 @@
 
 ### 動画リワード広告SDK Unity Pluginの実装
   - [[動画リワード広告SDK Unity Pluginの導入|RewardVideo-BuildPackage]]
-  - [[動画リワード広告|RewardVideo-PluginInstallation]]
+  - [[動画リワード広告(Androidパッケージビルド手順)|RewardVideo-PluginInstallation_Android]]
+  - [[動画リワード広告(iOSパッケージビルド手順)|RewardVideo-PluginInstallation_iOS]]
   - [[動画リワード広告サンプルの実行確認|RewardVideo-RunSample]]
 
 ### 導入サポート

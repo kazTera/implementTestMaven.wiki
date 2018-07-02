@@ -151,9 +151,3 @@ private void ShowRewardVideoAd()
 Points to note when you want to load the next ad before showing advertisement
 
 Implement LoadAd (zoneId); into the ad close event (OnAdClosed), not within the reward grant event (OnAdRewarded).
-
-## Package build
-
-Please refer to the following.
-
-[Package Build Procedure] (BuildPackage.md)

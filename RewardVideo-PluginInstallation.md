@@ -143,10 +143,3 @@ private void ShowRewardVideoAd()
 広告表示後、事前に次の広告をロードしたい場合の注意点
 
 報酬付与イベント(OnAdRewarded)内ではなく、広告クローズイベント(OnAdClosed)内へLoadAd(zoneId);を実装してください。
-
-## パッケージビルド
-
-下記を参照してください。
-
-[パッケージビルド手順](BuildPackage.md)
-

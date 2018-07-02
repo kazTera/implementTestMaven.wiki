@@ -11,7 +11,7 @@
 
 ## Unityのインストール
 
-ダウンロードページ（３０日無料トライアル版）
+ダウンロードページ
 http://japan.unity3d.com/unity/download/
 
 ## Geniee SDK Unity Pluginのダウンロード

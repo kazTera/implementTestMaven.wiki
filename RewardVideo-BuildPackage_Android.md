@@ -11,9 +11,6 @@
 
 ## 1. gradleでのライブラリ追加
 
-営業担当者に確認の上、「Android/GNAdSDK-X.X.X.jar」、「Android/GNSRewardAdapter-X.X.X.jar」、「Andoird/RewardVideo-Adnws-Android-SDK.zip」をダウンロードしてください。
-<br/>
-
 ### gradleでライブラリを導入する
 
 1. メニューバーの`File > Build Settings...`を開き、以下が設定してください。
@@ -500,6 +497,8 @@ android:configChanges="orientation|keyboardHidden|screenSize"
 ```
 
 #### Vungle
+以下のAndroidManifest設定は、Mavenで導入した場合不要です。
+
 マニフェストファイルにSDKが使用するパーミッションを記述します。
 (記述がないもののみ追加してください。)
 
@@ -512,6 +511,7 @@ android:configChanges="orientation|keyboardHidden|screenSize"
 <uses-permission android:name="android.permission.WAKE_LOCK" />
 ```
 
+以下のAndroidManifest設定は、Mavenで導入した場合不要です。
 ```
  <!-- Vungle -->
  <activity
@@ -625,6 +625,16 @@ android:configChanges="orientation|keyboardHidden|screenSize"
     }
     super.onPause();
   }
+  
+  // onStopで処理を行うために、リスナーの処理を追加してください。
+  @Override
+  protected void onStop() {
+    if (this.lifecycleListener != null) {
+      this.lifecycleListener.onStop();
+    }
+    super.onStop();
+  }
+
 
   // 下記３つのメソッドが定義されているリスナーを作ってください。
   public interface LifecycleListener {
@@ -633,6 +643,8 @@ android:configChanges="orientation|keyboardHidden|screenSize"
     void onResume();
 
     void onPause();
+
+    void onStop();
   }
 ```
 

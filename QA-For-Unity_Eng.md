@@ -8,7 +8,7 @@ A: This is the management ID of the frame issued from Geniee side.
 
 Q: Please tell me the meaning of the type of `Ad Size` set in the SDK plugin.
 
-A: Please refer to [Ad Size Type Type](https://github.com/geniee-ssp/Geniee-SDK-Unity-Plugin/wiki/Banner-Integration-For-Unity)for the type of AdSize I will.
+A: Please refer to [Ad Size Type Type](https://github.com/geniee-ssp/Geniee-SDK-Unity-Plugin/wiki/Banner-Integration-For-Unity_Eng)for the type of AdSize I will.
 
 ---
 

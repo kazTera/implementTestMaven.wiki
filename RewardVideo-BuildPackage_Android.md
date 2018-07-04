@@ -497,8 +497,6 @@ android:configChanges="orientation|keyboardHidden|screenSize"
 ```
 
 #### Vungle
-以下のAndroidManifest設定は、Mavenで導入した場合不要です。
-
 マニフェストファイルにSDKが使用するパーミッションを記述します。
 (記述がないもののみ追加してください。)
 
@@ -511,7 +509,6 @@ android:configChanges="orientation|keyboardHidden|screenSize"
 <uses-permission android:name="android.permission.WAKE_LOCK" />
 ```
 
-以下のAndroidManifest設定は、Mavenで導入した場合不要です。
 ```
  <!-- Vungle -->
  <activity

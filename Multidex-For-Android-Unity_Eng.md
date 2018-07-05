@@ -13,7 +13,7 @@ In this case, please consider one of the following methods.
 
 ### Removing unneeded libraries
 Delete the setting that calls the add network not calling.
-If you are using 'Installing all the ad networks collectively' as described in [[RewardVideo advertisement (Android package build procedure)|RewardVideo-BuildPackage_Android_Eng]]], please refer to each installation procedure of only the ad network to be used Please do it.
+If you are using `When installing all the ad networks collectively` as described in [[RewardVideo advertisement (Android package build procedure)|RewardVideo-BuildPackage_Android_Eng]]], please refer to each installation procedure of only the ad network to be used Please do it.
 
 ### Implementation of Multidex
 There is a way to enable Multidex support so that it can handle over 65,000 methods.

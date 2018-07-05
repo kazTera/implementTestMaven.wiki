@@ -16,6 +16,7 @@
 ### 導入サポート
   - [[よくある質問(Ｑ＆Ａ)|QA-For-Unity]]
   - [[Debugログ出力|Debug-Log-For-Unity]]
+  - [[メソッド数を削減する対応について（Android）|Multidex-For-Android-Unity]]
   - [[バグ報告と改善要望|Report-For-Unity]]
 
 ## English
@@ -36,4 +37,5 @@
 
   - [[Frequently Asked Questions(Ｑ＆Ａ)|QA-For-Unity_Eng]]
   - [[Debug Log output|Debug-Log-For-Unity_Eng]]
+  - [[About reducing the number of methods (Android)|Multidex-For-Android-Unity]]
   - [[Bug report and improvement request|Report-For-Unity_Eng]]

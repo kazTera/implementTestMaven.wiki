@@ -13,7 +13,7 @@ Execution failed for task ':transformClassesWithDexForRelease'.
 
 ### 不要ライブラリの削除
 呼び出しをしていないアドネットワークを呼び出す設定を削除してください。
-[[動画リワード広告(Androidパッケージビルド手順)|RewardVideo-uildPackage_Android]]で記載している`全アドネットワークを一括で導入する場合`を使用している場合、使用するアドネットワークのみの各導入手順を実施してください。
+[[動画リワード広告(Androidパッケージビルド手順)|RewardVideo-BuildPackage_Android]]で記載している`全アドネットワークを一括で導入する場合`を使用している場合、使用するアドネットワークのみの各導入手順を実施してください。
 
 ### Multidexの実装
 Multidex サポートを有効にして、6万5千を超えるメソッド数を扱えるようにする方法があります。

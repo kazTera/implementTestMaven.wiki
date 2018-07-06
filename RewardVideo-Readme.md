@@ -8,10 +8,10 @@
 * Android
     * Android SDK 4.0以降
 * iOS
-    * iOS 8.0以降
+    * iOS 9.0以降
 ## 開発環境
 
-* Unity 5.5以降
+* Unity 2018.1.1.f1以降
 * JDK 1.8以降
 
 ## 関連SDKURL

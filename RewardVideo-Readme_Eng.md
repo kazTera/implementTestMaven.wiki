@@ -16,5 +16,5 @@
 
 ## Related SDKURL
 * [Geniee-iOS-SDK] (https://github.com/geniee-ssp/Geniee-iOS-SDK)
-* [Geniee-Android-SDK] (https://github.com/geniee-ssp/Geniee- Android- SDK)
+* [Geniee-Android-SDK] (https://github.com/geniee-ssp/Geniee-Android-SDK)
 * [Geniee-SDK-Unity-Plugin] (https://github.com/geniee-ssp/Geniee-SDK-Unity-Plugin)

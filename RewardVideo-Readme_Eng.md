@@ -6,9 +6,9 @@
 ## System operating environment
 
 * Android
-     * Android SDK 4.0 or later
+    * Android SDK 4.0 or later
 * iOS
-     * iOS 9.0 or later
+    * iOS 9.0 or later
 ## Development environment
 
 * Unity 2018.1.1.f1 or later

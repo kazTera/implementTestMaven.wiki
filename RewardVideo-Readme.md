@@ -14,18 +14,6 @@
 * Unity 5.5以降
 * JDK 1.8以降
 
-## Plugin導入手順
-
-[プラグイン導入手順](Documents/PluginInstallation.md)
-
-## パッケージビルド手順
-
-[パッケージビルド手順](Documents/BuildPackage.md)
-
-## サンプル説明
-
-[サンプル説明](Documents/RunSample.md)
-
 ## 関連SDKURL
 * [Geniee-iOS-SDK](https://github.com/geniee-ssp/Geniee-iOS-SDK)
 * [Geniee-Android-SDK](https://github.com/geniee-ssp/Geniee-Android-SDK)

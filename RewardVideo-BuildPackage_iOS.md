@@ -5,17 +5,7 @@
 1. xcodeprojの作成
 1. アダプタ追加
 1. Build Settingsの設定
-
-<details><summary>cocoapodsを使用しない場合</summary>
-
-1. フレームワーク追加
-
-1. Libraries追加
-
-1. Target > Build Settings設定
-
-1. Target > Build Phases > Link Binary With Libraries設定
-</details>
+1. 手動で導入する場合
 
 ### 1. xcodeprojの作成
 
@@ -136,9 +126,7 @@ YESに設定してください。
 * CAReward, AMoAdはCocoapods未対応となっておりますので、導入は下記の手動で導入を参照ください。
 
 
-### 手動で導入する（非推奨）
-
-Cocoapodで導入していただいた場合、この手順での導入は不要です。
+### 4.手動で導入する（非推奨）
 
 [[動画リワード広告(手動ビルドマニュアル)|RewardVideo-BuildPackage_not_use_cocoapods_iOS]]
 

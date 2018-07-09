@@ -181,3 +181,11 @@ private void ShowRewardVideoAd()
 広告表示後、事前に次の広告をロードしたい場合の注意点
 
 報酬付与イベント(OnAdRewarded)内ではなく、広告クローズイベント(OnAdClosed)内へLoadAd(zoneId);を実装してください。
+
+
+## 7. Androidパッケージ名について
+Assets/Plugins/Android/AndroidManifest.xml内のpackage名は適宜修正ください。
+
+```
+ package="jp.co.geniee.GNSUnitySampleRewardVideo"
+```

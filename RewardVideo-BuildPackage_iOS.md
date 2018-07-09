@@ -25,8 +25,7 @@
 
 Cocoapodで導入していただいた場合、この手順での導入は不要です。
 
-[手順はこちら](https://github.com/)
-
+[[動画リワード広告(手動ビルドマニュアル)|RewardVideo-BuildPackage_not_use_cocoapods_iOS]]
 
 ### 2. フレームワーク追加
 下記リンクから「iOS/Geniee-iOS-SDK-v.X.X.X.zip」、「iOS/RewardVideo-Adnws-SDK.zip」をダウンロードしてください。<br/>

@@ -217,5 +217,3 @@ YESに設定してください。
 * ImageIO.framework
 * StoreKit.framework
 
-### 7. パッケージ作成
-通常通りiOSのパッケージを作成してください。

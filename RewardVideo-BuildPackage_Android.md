@@ -268,7 +268,7 @@
 	<details><summary>Tapjoyを導入する場合</summary>
 
 	```
-			<!-- GNSRewardAdapter Tapjoy -->
+    <!-- GNSRewardAdapter Tapjoy -->
     <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-Tapjoy:2.1.0">
     <androidSdkPackageIds>
         <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>

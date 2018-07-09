@@ -56,7 +56,7 @@ iPhone 5 Tall(9:16) など縦サイズに変えてください。
 |:--|:--|
 |Load|リワード動画をロードする|
 |Show|リワード動画を再生する|
-|NextScene|SubシーンまたはSampleシーンに移動する|
+|NextScene|SubシーンまたはMainシーンに移動する|
 |Exit|アプリを終了する|
 
 ### 操作例

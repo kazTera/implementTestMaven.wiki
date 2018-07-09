@@ -125,6 +125,10 @@ Xcodeプロジェクトの<app name> Info.plistファイルに以下を追加し
 
 これは、TapjoyのSDKがデバイスにキャッシュされたコンテンツを表示できるようにするためです。これを含まない場合、TapjoyのSDKはTapjoyのサーバーからすべてのコンテンツをストリーミングする必要があります。
 
+### Target -> Build Settings
+
+#### Enable Modules(C and Objective-C)
+YESに設定してください。
 
 
 # 手動で導入する（非推奨）

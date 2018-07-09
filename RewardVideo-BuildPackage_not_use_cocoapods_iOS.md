@@ -1,3 +1,11 @@
+1. フレームワーク追加
+
+1. Libraries追加
+
+1. Target > Build Settings設定
+
+1. Target > Build Phases > Link Binary With Libraries設定
+
 ### 2. フレームワーク追加
 下記リンクから「iOS/Geniee-iOS-SDK-v.X.X.X.zip」、「iOS/RewardVideo-Adnws-SDK.zip」をダウンロードしてください。<br/>
 * [ライブラリダウンロード](https://drive.google.com/open?id=0B9krMgcWEKzoeUJkZjNrX1gtX0E)

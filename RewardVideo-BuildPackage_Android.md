@@ -85,7 +85,7 @@
 	<details><summary>全アドネットワークを一括で導入する場合</summary>
 
 	```
-		<!-- GNSRewardAdapter All ADNW-->
+	    <!-- GNSRewardAdapter All ADNW-->
 	    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter:2.1.0">
 	    <androidSdkPackageIds>
 	        <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>

@@ -1,13 +1,13 @@
 # Androidパッケージビルド手順
 
-
-
 下記ビルド手順に従って作成してください。
 
 1. gradleでのライブラリ追加
     * Mavenでライブラリを導入する
     * 手動でのライブラリ追加
 1. AndroidManifest.xmlの編集
+    1. GNSAdSDKにUnityのActivityのライフサイクルを連結
+    1. 各種アドネットワークを追加
 1. ビルド手順
 
 ## 1. gradleでのライブラリ追加
@@ -424,6 +424,25 @@
 ## 2. AndroidManifest.xmlの編集
 
 Assets -> Plugins -> Android -> AndroidManifest.xml を編集します。
+
+### GNSAdSDKにUnityのActivityのライフサイクルを連結
+
+以下Activityを追加してください。
+
+```
+<activity android:name="jp.co.geniee.utgnsrewardvideo.ExtendsUnityPlayerActivity"
+          android:label="@string/app_name"
+          android:configChanges="orientation|keyboardHidden|screenSize"
+          >
+    <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+    </intent-filter>
+    <meta-data android:name="unityplayer.UnityActivity" android:value="true" />
+</activity>
+```
+
+### 各種アドネットワークを追加
 
 追加したアドネットワークに応じて、以下を追加してください。
 

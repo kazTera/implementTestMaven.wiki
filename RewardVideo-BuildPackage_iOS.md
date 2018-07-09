@@ -32,6 +32,9 @@ Cocoapodで導入していただいた場合、この手順での導入は不要
 ### 3. アダプタ追加
 プロジェクトのルートにadapterフォルダ（フォルダ名は他の名前でも構いません）を作成し、追加したアドネットワークのフレームワークに応じて、アダプタをフォルダにドラッグ・アンド・ドロップして追加してください。
 
+Adapterは下記uriから取得してください。
+https://github.com/geniee-ssp/Geniee-iOS-SDK/tree/master/rewardMediation
+
 * UnityAdsの場合
     * GNSAdapterUnityAdsRewardVideoAd.h
     * GNSAdapterUnityAdsRewardVideoAd.m

@@ -16,7 +16,7 @@
 1. Platform の iOS を選択します。
 1. Bundle Identifierなどを編集していない場合は、 `Player Settings` を押し、必要な設定項目を編集してください。
     * Configuration -> Target SDKで　`Device SDK`　か　`Simulator SDK`　の選択が出来ます。実行環境に応じて切り替えてください。
-    * Target minimum iOS Version を`8.0`以上に設定してください。
+    * Target minimum iOS Version を`9.0`以上に設定してください。
 1. `Build` を押します。
 1. 作成された xcodeproj をXcodeで開いてください。
 

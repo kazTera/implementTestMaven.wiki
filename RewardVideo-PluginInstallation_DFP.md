@@ -14,22 +14,6 @@ UnityへのPlugin導入手順を説明します。
 1. 以下ファイルのチェックボックスがオンになっていることを確認して、`Import` をクリックします。
 
 
-    * GNSAdSDK
-        * Api
-            * RewardVideoAd.cs
-            * VideoRewardData.cs
-            * VideoRewardFailedData.cs
-        * Clients
-            * MockClient.cs
-            * RewardVideoAdClient.cs
-        * Platforms
-            * AdClientFactory.cs
-            * Android
-                * RewardVideoAdClientImpl.cs
-                * Utils.cs
-            * iOS
-                * Externs.cs
-                * RewardVideoAdClientImpl.cs
     * PlayServicesResolver
         * Editor
             * GNDependencies.xml
@@ -41,8 +25,9 @@ UnityへのPlugin導入手順を説明します。
     * Plugins
         * Android
             * AndroidManifest.xml
-            * GNSExtendsUnityPlayerActivity.jar
+            * GNSExtendsDfpUnityPlayerActivity.jar
             * mainTemplate.gradle
+        // 以下iOSはいらない？
         * iOS
             * GNSUInterface.m
             * GNSUObjectCache.h

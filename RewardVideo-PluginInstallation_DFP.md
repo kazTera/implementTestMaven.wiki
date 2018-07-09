@@ -7,10 +7,10 @@ UnityへのPlugin導入手順を説明します。
 1. 動画リワード広告のロード
 1. 動画リワード広告の表示
 
-## 1. GNSAdSDKUnityPlugin-X.X.XをUnityプロジェクトへインポート
+## 1. GNSAdSDKDfpUnityPlugin-X.X.XをUnityプロジェクトへインポート
 1. Pluginを組み込むUnityプロジェクトを開きます。
 1. メニューバーの Assets -> Import Package -> Custom Packageの順に選択します。
-1. Distフォルダの`GNSAdSDKUnityPlugin-X.X.X.unitypackage`ファイルを選択します。
+1. Distフォルダの`GNSAdSDKDfpUnityPlugin-X.X.X.unitypackage`ファイルを選択します。
 1. 以下ファイルのチェックボックスがオンになっていることを確認して、`Import` をクリックします。
 
 

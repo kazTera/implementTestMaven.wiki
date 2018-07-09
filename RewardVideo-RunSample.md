@@ -3,7 +3,10 @@
 サンプルを使用しての動作確認方法を説明します。
 
 ## 1. シーンを開く
-Assets -> Sample -> Scenes -> Sample.unity をダブルクリックし、シーンを開いてください。
+1. Assets -> Sample -> Scenes -> MainScene をダブルクリックし、シーンを開いてください。
+2. MainSceneの下のCanvasをダブルクリックするとScene編集できます。
+
+![](images/unity-openscene.png)
 
 ## 2. Platformの選択
 

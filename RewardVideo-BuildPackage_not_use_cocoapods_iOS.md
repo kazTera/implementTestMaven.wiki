@@ -34,6 +34,7 @@
 * MediaSDK_Resources.bundle
 * Tapjoy.embeddedframework(フォルダごと追加）
 * VungleSDK.embeddedframework(フォルダごと追加）
+* AmoAdSDK(フォルダごと追加)
 
 
 

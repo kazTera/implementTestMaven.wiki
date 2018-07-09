@@ -29,7 +29,9 @@ iPhone 5 Tall(9:16) など縦サイズに変えてください。
 
 ※　iOS Deviceでのパッケージビルドを行う際は、デフォルトで設定されているものではなく、オリジナルの`Bundle Identifier`を設定してください。（Build Settings -> Player Settings -> Other Settings -> Identificationにあります。）
 
-[パッケージビルド手順](BuildPackage.md)
+
+  - [[動画リワード広告(Androidパッケージビルド手順)|RewardVideo-BuildPackage_Android]]
+  - [[動画リワード広告(iOSパッケージビルド手順)|RewardVideo-BuildPackage_iOS]]
 
 ## 6. 動作確認
 
@@ -42,8 +44,8 @@ iPhone 5 Tall(9:16) など縦サイズに変えてください。
 
 #### シーン
 
-* Sample ・・・　サンプルのメイン画面
-* Sub ・・・ サブ画面。シーンが変わってもリワード動画が動作することを確認する画面。
+* MainScene ・・・　サンプルのメイン画面
+* SubScene ・・・ サブ画面。シーンが変わってもリワード動画が動作することを確認する画面。
 
 ### ボタン
 
@@ -51,13 +53,13 @@ iPhone 5 Tall(9:16) など縦サイズに変えてください。
 |:--|:--|
 |Load|リワード動画をロードする|
 |Show|リワード動画を再生する|
-|Next Scene|SubシーンまたはSampleシーンに移動する|
+|NextScene|SubシーンまたはSampleシーンに移動する|
 |Exit|アプリを終了する|
 
 ### 操作例
 
 1. ZoneIDを入力します
 1. `Load`ボタンを押し、動画をロードします
-1. しばらくすると下のログ表示に`OnAdLoaded`が表示されます。
+1. しばらくすると下のログ表示に`AdLoaded`が表示されます。
 1. `Show`ボタンを押し、動画を再生します。
 1. 動画が再生し終わったら、コールバックイベントが呼ばれていることをログ表示で確認します。

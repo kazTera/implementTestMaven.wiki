@@ -326,7 +326,7 @@
 	<details><summary>Nendを導入する場合</summary>
 
 	```
-		<!-- GNSRewardAdapter Nend -->
+    <!-- GNSRewardAdapter Nend -->
     <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-Nend:2.1.0">
     <androidSdkPackageIds>
         <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
@@ -352,7 +352,7 @@
 	<details><summary>Amoadを導入する場合</summary>
 
 	```
-		<!-- GNSRewardAdapter Amoad -->
+    <!-- GNSRewardAdapter Amoad -->
     <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-Amoad:2.1.0">
     <androidSdkPackageIds>
         <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>

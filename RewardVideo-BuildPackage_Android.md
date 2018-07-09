@@ -633,7 +633,7 @@ android:configChanges="orientation|keyboardHidden|screenSize"
   }
 
 
-  // 下記３つのメソッドが定義されているリスナーを作ってください。
+  // 下記メソッドが定義されているリスナーを作ってください。
   public interface LifecycleListener {
     void onStart();
 

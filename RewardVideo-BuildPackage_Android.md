@@ -349,7 +349,7 @@
 
 	</details>
 
-	<details><summary> Amoadを導入する場合</summary>
+	<details><summary>Amoadを導入する場合</summary>
 
 	```
 		<!-- GNSRewardAdapter Amoad -->

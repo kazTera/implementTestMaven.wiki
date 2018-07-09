@@ -10,7 +10,7 @@
 
 ### 2. フレームワーク追加
 下記リンクから「iOS/Geniee-iOS-SDK-v.X.X.X.zip」、「iOS/RewardVideo-Adnws-SDK.zip」をダウンロードしてください。<br/>
-* [ライブラリダウンロード](https://drive.google.com/open?id=0B9krMgcWEKzoeUJkZjNrX1gtX0E)
+* [ライブラリダウンロード](https://drive.google.com/drive/folders/0B9krMgcWEKzoWkpFWVpKS3JMODg)
 </details>
 
 <br/>

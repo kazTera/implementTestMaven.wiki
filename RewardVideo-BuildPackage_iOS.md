@@ -16,14 +16,6 @@
 ```
 <iosPods>
 
-    <iosPod name="Google-Mobile-Ads-SDK" version="~> 7.0" bitcodeEnabled="true"
-            minTargetSdk="6.0">
-      <sources>
-        <source>https://github.com/CocoaPods/Specs</source>
-      </sources>
-    </iosPod>
-
-
     <iosPod name="AdColony" version="~> 3.3.4" />
 
     <iosPod name="AppLovinSDK" version="~> 5.0.1" />

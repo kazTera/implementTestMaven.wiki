@@ -1,4 +1,4 @@
-# iOSパッケージビルド手順
+# iOSビルド手順
 
 下記ビルド手順に従って作成してください。
 
@@ -8,7 +8,6 @@
 1. Libraries追加
 1. Target > Build Settings設定
 1. Target > Build Phases > Link Binary With Libraries設定
-1. パッケージ作成
 
 ### 1. xcodeprojの作成
 

@@ -3,11 +3,18 @@
 下記ビルド手順に従って作成してください。
 
 1. xcodeprojの作成
-1. フレームワーク追加
 1. アダプタ追加
+
+<details><summary>cocoapodsを使用しない場合</summary>
+
+1. フレームワーク追加
+
 1. Libraries追加
+
 1. Target > Build Settings設定
+
 1. Target > Build Phases > Link Binary With Libraries設定
+</details>
 
 ### 1. xcodeprojの作成
 
@@ -17,16 +24,6 @@
     * Configuration -> Target SDKで　`Device SDK`　か　`Simulator SDK`　の選択が出来ます。実行環境に応じて切り替えてください。
     * Target minimum iOS Version を`9.0`以上に設定してください。
 1. `Build` を押します。
-
-
-# Cocoapodsで導入する
-
-# 手動で導入する（非推奨）
-
-Cocoapodで導入していただいた場合、この手順での導入は不要です。
-
-[[動画リワード広告(手動ビルドマニュアル)|RewardVideo-BuildPackage_not_use_cocoapods_iOS]]
-
 
 
 ### 3. アダプタ追加
@@ -94,4 +91,18 @@ Xcodeプロジェクトの<app name> Info.plistファイルに以下を追加し
 ```
 
 これは、TapjoyのSDKがデバイスにキャッシュされたコンテンツを表示できるようにするためです。これを含まない場合、TapjoyのSDKはTapjoyのサーバーからすべてのコンテンツをストリーミングする必要があります。
+
+
+# Cocoapodsで導入する
+
+
+
+# 手動で導入する（非推奨）
+
+Cocoapodで導入していただいた場合、この手順での導入は不要です。
+
+[[動画リワード広告(手動ビルドマニュアル)|RewardVideo-BuildPackage_not_use_cocoapods_iOS]]
+
+
+
 

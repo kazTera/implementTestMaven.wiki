@@ -25,11 +25,13 @@
 
 Cocoapodで導入していただいた場合、この手順での導入は不要です。
 
-　<details><summary>手動手順はこちら</summary>
+[手順はこちら](https://github.com/)
+
 
 ### 2. フレームワーク追加
 下記リンクから「iOS/Geniee-iOS-SDK-v.X.X.X.zip」、「iOS/RewardVideo-Adnws-SDK.zip」をダウンロードしてください。<br/>
 * [ライブラリダウンロード](https://drive.google.com/open?id=0B9krMgcWEKzoeUJkZjNrX1gtX0E)
+</details>
 
 <br/>
 フレームワークをプロジェクトにインポートします。

@@ -27,8 +27,7 @@ UnityへのPlugin導入手順を説明します。
             * AndroidManifest.xml
             * GNSExtendsDfpUnityPlayerActivity.jar
             * mainTemplate.gradle
-        // 以下iOSはいらない？
-        * iOS
+        * iOS(いらない？あとで確認20180709)
             * GNSUInterface.m
             * GNSUObjectCache.h
             * GNSUObjectCache.m

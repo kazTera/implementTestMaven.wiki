@@ -1,4 +1,4 @@
-# iOSビルド手順
+# 動画リワードiOSビルド手順
 
 下記手順に従って作成してください。
 
@@ -128,7 +128,7 @@ YESに設定してください。
 
 ### 4.手動で導入する（非推奨）
 
-[[動画リワード広告(手動ビルドマニュアル)|RewardVideo-BuildPackage_not_use_cocoapods_iOS]]
+[[動画リワード広告(手動導入マニュアル)|RewardVideo-BuildPackage_not_use_cocoapods_iOS]]
 
 
 

@@ -29,7 +29,9 @@ iPhone 5 Tall(9:16) など縦サイズに変えてください。
 
 ※　iOS Deviceでのパッケージビルドを行う際は、デフォルトで設定されているものではなく、オリジナルの`Bundle Identifier`を設定してください。（Build Settings -> Player Settings -> Other Settings -> Identificationにあります。）
 
-[パッケージビルド手順](BuildPackage.md)
+
+  - [[動画リワード広告(Androidパッケージビルド手順)|RewardVideo-BuildPackage_Android]]
+  - [[動画リワード広告(iOSパッケージビルド手順)|RewardVideo-BuildPackage_iOS]]
 
 ## 6. 動作確認
 

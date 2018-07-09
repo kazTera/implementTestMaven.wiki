@@ -4,6 +4,7 @@
 
 1. xcodeprojの作成
 1. アダプタ追加
+1. Build Settingsの設定
 
 <details><summary>cocoapodsを使用しない場合</summary>
 
@@ -58,7 +59,7 @@
 1. `Build` を押します。
 
 
-### 3. アダプタ追加
+### 2. アダプタ追加
 プロジェクト(cocoapods使用されている場合はworkspece,非cocoapodsはxcodeproj)に、追加したアドネットワークのフレームワークに応じて、アダプタをフォルダにドラッグ・アンド・ドロップして追加してください。
 
 Adapterは下記uriから取得してください。
@@ -87,7 +88,7 @@ https://github.com/geniee-ssp/Geniee-iOS-SDK/tree/master/rewardMediation
     * GNSAdapterVungleRewardVideoAd.h
     * GNSAdapterVungleRewardVideoAd.m
 
-### 3-1. Info.plist 編集 (AppLovinを使用する場合のみ)
+### 2-1. Info.plist 編集 (AppLovinを使用する場合のみ)
 AppLovinを使用する場合のみ、Info.plist file に下記を追加してください。
 
 * Key: AppLovinSdkKey
@@ -95,7 +96,7 @@ AppLovinを使用する場合のみ、Info.plist file に下記を追加して�
 
 TxkGJLpgvCNZRQmr88D
 
-### 3-2. 動画広告の画面向き 設定 (CARewardを使用する場合のみ)
+### 2-2. 動画広告の画面向き 設定 (CARewardを使用する場合のみ)
 アダプターファイルGNSAdapterCARewardRewardVideoAd.mの下記箇所にアプリの画面向きに合わせてCAReward動画広告の画面向きを設定します。
 
 * portrait : 縦向き
@@ -111,7 +112,7 @@ TxkGJLpgvCNZRQmr88D
   }
 ```
 
-### 3-3. Info.plist 編集 (Tapjoyを使用する場合のみ)
+### 2-3. Info.plist 編集 (Tapjoyを使用する場合のみ)
 Xcodeプロジェクトの<app name> Info.plistファイルに以下を追加してください：
 ```
 <key>NSAppTransportSecurity</key>
@@ -125,11 +126,13 @@ Xcodeプロジェクトの<app name> Info.plistファイルに以下を追加し
 
 これは、TapjoyのSDKがデバイスにキャッシュされたコンテンツを表示できるようにするためです。これを含まない場合、TapjoyのSDKはTapjoyのサーバーからすべてのコンテンツをストリーミングする必要があります。
 
-### Target -> Build Settings
+### 3. Target -> Build Settings
 
 #### Enable Modules(C and Objective-C)
 YESに設定してください。
 
+
+Cocoapodsでの導入は以上になります。
 
 # 手動で導入する（非推奨）
 

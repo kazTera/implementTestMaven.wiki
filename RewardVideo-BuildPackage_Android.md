@@ -6,7 +6,7 @@
     * Mavenでライブラリを導入する
     * 手動でのライブラリ追加
 1. AndroidManifest.xmlの編集
-    1. GNSAdSDKにUnityのActivityのライフサイクルを連結
+    1. GNSAdSDKにUnityのActivityのライフサイクルを繋ぎ込み
     1. 各種アドネットワークを追加
 1. ビルド手順
 
@@ -425,7 +425,7 @@
 
 Assets -> Plugins -> Android -> AndroidManifest.xml を編集します。
 
-### GNSAdSDKにUnityのActivityのライフサイクルを連結
+### GNSAdSDKにUnityのActivityのライフサイクルを繋ぎ込み
 
 以下Activityを追加してください。
 

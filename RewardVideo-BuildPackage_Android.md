@@ -13,7 +13,7 @@
 
 ### gradleでライブラリを導入する
 
-1. メニューバーの`File > Build Settings...`を開き、以下が設定してください。
+1. メニューバーの`File > Build Settings...`を開き、以下を設定してください。
 
 	* Platform: `Android`
 	* Build System: `Gradle`

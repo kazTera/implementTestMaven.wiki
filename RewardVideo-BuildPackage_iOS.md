@@ -20,6 +20,37 @@
 
 1. メニューバーの File -> Build Settings の順に選択します。
 1. Platform の iOS を選択します。
+1. PlayServicesResolver->Editor->GNDependenciesに使用するADNWを記述してください。　*(cocoapodsを使用しない場合はiosPodsタグ毎削除してださい)
+   
+<iosPods>
+
+    <iosPod name="Google-Mobile-Ads-SDK" version="~> 7.0" bitcodeEnabled="true"
+            minTargetSdk="6.0">
+      <sources>
+        <source>https://github.com/CocoaPods/Specs</source>
+      </sources>
+    </iosPod>
+
+
+    <iosPod name="AdColony" version="~> 3.3.4" />
+
+    <iosPod name="AppLovinSDK" version="~> 5.0.1" />
+
+    <iosPod name="MaioSDK" version="~> 1.3.0" />
+
+    <iosPod name="NendSDK_iOS" version="~> 4.0.6" />
+
+    <iosPod name="TapjoySDK" version="~> 11.12.2" />
+
+    <iosPod name="UnityAds" version="~> 2.2.1" />
+
+    <iosPod name="VungleSDK-iOS" version="~> 6.2.0" />
+
+    <iosPod name="Geniee-iOS-SDK" version="~> 3.0.0" />
+
+  </iosPods>
+
+
 1. Bundle Identifierなどを編集していない場合は、 `Player Settings` を押し、必要な設定項目を編集してください。
     * Configuration -> Target SDKで　`Device SDK`　か　`Simulator SDK`　の選択が出来ます。実行環境に応じて切り替えてください。
     * Target minimum iOS Version を`9.0`以上に設定してください。

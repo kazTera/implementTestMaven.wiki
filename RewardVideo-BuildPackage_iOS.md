@@ -59,9 +59,10 @@
 
 
 ### 3. アダプタ追加
-プロジェクトのルートにadapterフォルダ（フォルダ名は他の名前でも構いません）を作成し、追加したアドネットワークのフレームワークに応じて、アダプタをフォルダにドラッグ・アンド・ドロップして追加してください。
+プロジェクト(cocoapods使用されている場合はworkspece,非cocoapodsはxcodeproj)に、追加したアドネットワークのフレームワークに応じて、アダプタをフォルダにドラッグ・アンド・ドロップして追加してください。
 
 Adapterは下記uriから取得してください。
+
 https://github.com/geniee-ssp/Geniee-iOS-SDK/tree/master/rewardMediation
 
 * UnityAdsの場合
@@ -123,9 +124,6 @@ Xcodeプロジェクトの<app name> Info.plistファイルに以下を追加し
 ```
 
 これは、TapjoyのSDKがデバイスにキャッシュされたコンテンツを表示できるようにするためです。これを含まない場合、TapjoyのSDKはTapjoyのサーバーからすべてのコンテンツをストリーミングする必要があります。
-
-
-# Cocoapodsで導入する
 
 
 

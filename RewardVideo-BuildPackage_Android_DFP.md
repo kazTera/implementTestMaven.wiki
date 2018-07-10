@@ -22,7 +22,7 @@
 2. 使用するファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。
 
 	* AndroidManifest.xml
-	* GNSExtendsUnityPlayerActivity.jar
+	* GNSExtendsDfpUnityPlayerActivity.jar
 	* mainTemplate.gradle
 
 3. 使用するAndroid Supportファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。
@@ -217,7 +217,7 @@
 	<details><summary>AdColonyを導入する場合</summary>
 
 	```
-	<!-- GNSRewardAdapter AdColony -->
+    <!-- GNSRewardAdapter AdColony -->
     <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-AdColony:2.1.0">
     <androidSdkPackageIds>
         <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
@@ -243,7 +243,7 @@
 	<details><summary>CARewardを導入する場合</summary>
 
 	```
-	<!-- GNSRewardAdapter CAReward -->
+    <!-- GNSRewardAdapter CAReward -->
     <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter-CAReward:2.1.0">
     <androidSdkPackageIds>
         <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>

@@ -115,16 +115,13 @@ public void HandleRewardBasedVideoLeftApplication(object sender, EventArgs args)
 
 
 ```
-* RewardVideoAdインスタンスは、動画リワード広告を操作するためのシングルトンオブジェクトとなります。
-* RewardVideoAdインスタンスがシングルトンオブジェクトのため、イベント重複を避けるためにイベント登録は1回だけにすることを推奨します。
+* RewardBasedVideoAdインスタンスは、動画リワード広告を操作するためのシングルトンオブジェクトとなります。
+* RewardBasedVideoAdインスタンスがシングルトンオブジェクトのため、イベント重複を避けるためにイベント登録は1回だけにすることを推奨します。
 
-`VideoRewardData` は下記プロパティを所持しています。
+`Reward` は下記プロパティを所持しています。
 ```
-public class VideoRewardData : EventArgs
+public class Reward : EventArgs
 {
-    // 名前
-    // ※ iOSの場合は、常にnullとなります。
-    public string AdName { get; set; }
     // 金額
     public double Amount { get; set; }
     // 種類
@@ -132,15 +129,10 @@ public class VideoRewardData : EventArgs
 }
 ```
 
-`VideoRewardFailedData` は下記プロパティを所持しています。
+`AdFailedToLoadEventArgs` は下記プロパティを所持しています。
 ```
-public class VideoRewardFailedData : EventArgs
+public class AdFailedToLoadEventArgs : EventArgs
 {
-    // アドネットワーク名
-    // ※ iOSの場合は、常にnullとなります。
-    public string AdnetworkName { get; set; }
-    // コード
-    public int Code { get; set; }
     // メッセージ
     public string Message { get; set; }
 }

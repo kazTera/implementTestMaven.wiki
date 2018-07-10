@@ -429,9 +429,8 @@ Assets -> Plugins -> Android -> AndroidManifest.xml を編集します。
 以下Activityを追加してください。
 
 ```
-<activity android:name="jp.co.geniee.utgnsrewardvideo.ExtendsUnityPlayerActivity"
+<activity android:name="jp.co.geniee.utgnsrewardvideo.ExtendsDfpUnityPlayerActivity"
           android:label="@string/app_name"
-          android:configChanges="orientation|keyboardHidden|screenSize"
           >
     <intent-filter>
         <action android:name="android.intent.action.MAIN" />

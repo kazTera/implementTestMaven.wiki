@@ -67,7 +67,7 @@
 4. `PlayServicesResolver > Editor > GNDependencies` を開き、GNAdSDKを取得するために、以下を記述します。
 
 	```
-	    <!-- GNAdSDK -->
+	<!-- GNAdSDK -->
 	    <androidPackage spec="jp.co.geniee.gnadsdk:GNAdSDK:3.1.0">
 	    <androidSdkPackageIds>
 	        <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>

@@ -598,3 +598,35 @@ android:configChanges="orientation|keyboardHidden|screenSize"
 
 ※ Unity Preferences -> External Toolsの`SDK`と`JDK`のパスを記述していない場合は、記述してからパッケージを作成してください。<br>
 ※ Proguardを設定している場合は、UnityからBuildする事はできません。
+
+## 4. 独自のActivityを使用している場合
+
+このUnityPluginは、Android LifecycleのOnStart、OnResume、OnPause時に広告の処理を行えるように`UnityPlayerActivity`を継承したActivityを使用しています。<br/>
+独自のActivityを使用したい場合は、下記メソッドとインターフェースを独自のActivityに追加してください。<br/>
+
+* Activityに追加するメソッドとインスタンス
+
+```
+  // onStartで処理を行うために、リスナーの処理を追加してください。
+  @Override
+  protected void onStart() {
+    super.onStart();
+  }
+
+  // onResumeで処理を行うために、リスナーの処理を追加してください。
+  @Override
+  protected void onResume() {
+    super.onResume();
+    RewardedVideoAd rewardBasedVideo = MobileAds.getRewardedVideoAdInstance(this);
+    rewardBasedVideo.resume(this);
+  }
+
+  // onPauseで処理を行うために、リスナーの処理を追加してください。
+  @Override
+  protected void onPause() {
+    RewardedVideoAd rewardBasedVideo = MobileAds.getRewardedVideoAdInstance(this);
+    rewardBasedVideo.pause(this);
+    super.onPause();
+  }
+  
+```

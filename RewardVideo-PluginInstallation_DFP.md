@@ -208,10 +208,10 @@ void ShowRewardVideoAd()
 2. AddTestDeviceメソッドをRequestに追加します。
 
 ```
-    AdRequest request = new AdRequest.Builder()
-                               .AddTestDevice("YOUR_TEST_DEVICE_ID")
-                               .Build();
-    rewardBasedVideo.LoadAd(request, defaultUnitId);
+AdRequest request = new AdRequest.Builder()
+                           .AddTestDevice("YOUR_TEST_DEVICE_ID")
+                           .Build();
+rewardBasedVideo.LoadAd(request, defaultUnitId);
 ```
 
 ## 8. Androidパッケージ名について

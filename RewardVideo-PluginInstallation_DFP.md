@@ -1,5 +1,5 @@
 # Plugin導入手順
-UnityへのPlugin導入手順を説明します。
+UnityへのGeniee 動画リワードDFP広告 SDK Unity Plugin導入手順を説明します。
 
 1. GNSAdSDKDfpUnityPlugin-X.X.XをUnityプロジェクトへインポート
 1. Plugin APIを使用し、動画リワード広告のイベントを登録

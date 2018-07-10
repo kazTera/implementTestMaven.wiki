@@ -35,7 +35,7 @@ SDK 導入トラブルの解析には、Debugログ出力することで、原�
             android:name="jp.co.geniee.gnadsdk.rewardvideo.gnslogger.priority"
             android:value="INFO" />
 ```
-2. Android側のlogcatにDebugログが出ます。
+2. Android側のlogcatにDebugログが出るようになります。
 
 ### iOS
 あとで記述

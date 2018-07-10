@@ -9,6 +9,7 @@
     1. GNSAdSDKにUnityのActivityのライフサイクルを繋ぎ込み
     1. 各種アドネットワークを追加
 1. ビルド手順
+1. 独自のActivityを使用している場合
 
 ## 1. gradleでのライブラリ追加
 
@@ -66,16 +67,15 @@
 4. `PlayServicesResolver > Editor > GNDependencies` を開き、GNAdSDKを取得するために、以下を記述します。
 
 	```
-	    <!-- GNAdSDK -->
-	    <androidPackage spec="jp.co.geniee.gnadsdk:GNAdSDK:3.1.0">
-	    <androidSdkPackageIds>
-	        <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
-	      </androidSdkPackageIds>
-	      <repositories>
-	        <repository>https://raw.github.com/geniee-ssp/Geniee-Android-SDK/master/repository</repository>
-	      </repositories>
-	    </androidPackage>
-	
+	<!-- GNAdSDK -->
+	<androidPackage spec="jp.co.geniee.gnadsdk:GNAdSDK:3.1.0">
+	<androidSdkPackageIds>
+	    <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
+	  </androidSdkPackageIds>
+	  <repositories>
+	    <repository>https://raw.github.com/geniee-ssp/Geniee-Android-SDK/master/repository</repository>
+	  </repositories>
+	</androidPackage>
 	```
 	使用するGeniss SDKファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。
 
@@ -86,19 +86,19 @@
 	<details><summary>全アドネットワークを一括で導入する場合</summary>
 
 	```
-	    <!-- GNSRewardAdapter All ADNW-->
-	    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter:2.1.0">
-	    <androidSdkPackageIds>
-	        <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
-	      </androidSdkPackageIds>
-	      <repositories>
-	        <repository>https://raw.github.com/geniee-ssp/Geniee-Android-SDK/master/repository</repository>
-	        <repository>https://jitpack.io/</repository>
-	        <repository>http://fan-adn.github.io/nendSDK-Android-lib/library/</repository>
-	        <repository>https://imobile-maio.github.io/maven/</repository>
-	        <repository>https://adcolony.bintray.com/AdColony/</repository>
-	      </repositories>
-	    </androidPackage>
+	<!-- GNSRewardAdapter All ADNW-->
+    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter:2.1.0">
+    <androidSdkPackageIds>
+        <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
+      </androidSdkPackageIds>
+      <repositories>
+        <repository>https://raw.github.com/geniee-ssp/Geniee-Android-SDK/master/repository</repository>
+        <repository>https://jitpack.io/</repository>
+        <repository>http://fan-adn.github.io/nendSDK-Android-lib/library/</repository>
+        <repository>https://imobile-maio.github.io/maven/</repository>
+        <repository>https://adcolony.bintray.com/AdColony/</repository>
+      </repositories>
+    </androidPackage>
 	```
 	
 	使用するGeniss SDKファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。
@@ -350,7 +350,7 @@
 
 	</details>
 
-	<details><summary>Amoadを導入する場合</summary>
+	<details><summary>AmoAdを導入する場合</summary>
 
 	```
     <!-- GNSRewardAdapter Amoad -->
@@ -432,7 +432,6 @@ Assets -> Plugins -> Android -> AndroidManifest.xml を編集します。
 ```
 <activity android:name="jp.co.geniee.utgnsrewardvideo.ExtendsUnityPlayerActivity"
           android:label="@string/app_name"
-          android:configChanges="orientation|keyboardHidden|screenSize"
           >
     <intent-filter>
         <action android:name="android.intent.action.MAIN" />
@@ -449,22 +448,19 @@ Assets -> Plugins -> Android -> AndroidManifest.xml を編集します。
 ### adcolony
 ```
 <!-- AdColony -->
- <activity android:name="com.adcolony.sdk.AdColonyInterstitialActivity"
+<activity android:name="com.adcolony.sdk.AdColonyInterstitialActivity"
      android:configChanges="keyboardHidden|orientation|screenSize"
      android:hardwareAccelerated="true"/>
- <activity android:name="com.adcolony.sdk.AdColonyAdViewActivity"
+<activity android:name="com.adcolony.sdk.AdColonyAdViewActivity"
      android:configChanges="keyboardHidden|orientation|screenSize"
      android:hardwareAccelerated="true"/>
 ```
 
-AdColonyディレクトリ下のarmeabi, armeabi-v7a, arm64-v8a, x86_64, and x86フォルダの中で必要なフォルダをプロジェクトのlibsに追加してください。
+Assets/Plugins/Android/mainTemplate.gradleのdependenciesに、下記の設定を追加してください。
 
-モジュールのbuild.gradleのdependenciesとandroidのプロパティの部分に、下記の設定を追加してください。
 ```
-sourceSets {
-    main {
-        jniLibs.srcDirs = ['libs']
-    }
+dependencies {
+ compile 'com.adcolony:sdk:3.3.3'
 }
 ```
 
@@ -516,7 +512,7 @@ sourceSets {
 android:configChanges="orientation|keyboardHidden|screenSize"
 ```
 
-#### Vungle
+### Vungle
 マニフェストファイルにSDKが使用するパーミッションを記述します。
 (記述がないもののみ追加してください。)
 
@@ -582,25 +578,25 @@ android:configChanges="orientation|keyboardHidden|screenSize"
  android:permission="android.permission.BIND_JOB_SERVICE" />
 ```
 
-#### AMoad
+### AMoAd
 ```
  <!-- Amoad -->
  <activity android:name="com.amoad.AMoAdInterstitialVideoActivity" />
 ```
 
 
-### 3. ビルド手順
+## 3. ビルド手順
 1. メニューバーの File -> Build Settings の順に選択します。
 1. Platform の Android を選択します。
 1. BuildSystem: "Gradle"を選択します。
 1. Bundle Identifierなどを編集していない場合は、 `Player Settings` を押し、必要な設定項目を編集してください。
-2. `Player Settings>Publishing Settings`で`Minify`の設定を`None`にしてください。
+1. `Player Settings>Publishing Settings`で`Minify`の設定を`None`にしてください。
 1. `Build & Run`することでパッケージビルドの確認が出来ます。
 
 ※ Unity Preferences -> External Toolsの`SDK`と`JDK`のパスを記述していない場合は、記述してからパッケージを作成してください。<br>
 ※ Proguardを設定している場合は、UnityからBuildする事はできません。
 
-### 独自のActivityを使用している場合
+## 4. 独自のActivityを使用している場合
 
 このUnityPluginは、Android LifecycleのOnStart、OnResume、OnPause時に広告の処理を行えるように`UnityPlayerActivity`を継承したActivityを使用しています。<br/>
 独自のActivityを使用したい場合は、下記メソッドとインターフェースを独自のActivityに追加してください。<br/>
@@ -671,4 +667,6 @@ android:configChanges="orientation|keyboardHidden|screenSize"
     // クラス名は例で定義しています。作成したインターフェース名に置き換えてください。
     GNSAdSDK.Android.Utils.LifecycleListenerClassName = "jp.co.geniee.utgnsrewardvideo.ExtendsUnityPlayerActivity$LifecycleListener";
 ```
+
+
 

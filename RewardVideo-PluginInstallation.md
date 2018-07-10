@@ -1,11 +1,13 @@
 # Plugin導入手順
-UnityへのPlugin導入手順を説明します。
+UnityへのGeniee 動画リワード広告 SDK Unity Plugin導入手順を説明します。
 
 1. GNSAdSDKUnityPlugin-X.X.XをUnityプロジェクトへインポート
 1. Plugin APIを使用し、動画リワード広告のイベントを登録
 1. 破棄処理を追加
 1. 動画リワード広告のロード
 1. 動画リワード広告の表示
+1. 広告の事前呼び出しについて
+1. Androidパッケージ名について
 
 ## 1. GNSAdSDKUnityPlugin-X.X.XをUnityプロジェクトへインポート
 1. Pluginを組み込むUnityプロジェクトを開きます。
@@ -60,9 +62,9 @@ using GNSAdSDK.Api;
 
 ...
 
-private static bool isRegistedRewardVideoEventHandler = false;
+static bool isRegistedRewardVideoEventHandler = false;
 
-private void RegistRewardVideoAdEventHandler()
+void RegistRewardVideoAdEventHandler()
 {
     if (!isRegistedRewardVideoEventHandler)
     {
@@ -141,7 +143,7 @@ using GNSAdSDK.Api;
 
 ...
 
-private void LoadRewardVideoAd()
+void LoadRewardVideoAd()
 {
     string zoneId = "";
     #if UNITY_ANDROID
@@ -164,7 +166,7 @@ using GNSAdSDK.Api;
 
 ...
 
-private void ShowRewardVideoAd()
+void ShowRewardVideoAd()
 {
     RewardVideoAd rewardVideoAd = RewardVideoAd.Instance;
     // 動画が表示出来るか確認

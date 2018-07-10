@@ -32,13 +32,6 @@ UnityへのGeniee 動画リワードDFP広告 SDK Unity Plugin導入手順を説
             * AndroidManifest.xml
             * GNSExtendsDfpUnityPlayerActivity.jar
             * mainTemplate.gradle
-        * iOS(いらない？あとで確認20180709)
-            * GNSUInterface.m
-            * GNSUObjectCache.h
-            * GNSUObjectCache.m
-            * GNSURewardVideoAd.h
-            * GNSURewardVideoAd.m
-            * GNSUTypes.h
 
 ## 3. Plugin APIを使用し、動画リワード広告のイベントを登録
 以下は、動画リワード広告を作成してイベントを登録するために必要なコードです。

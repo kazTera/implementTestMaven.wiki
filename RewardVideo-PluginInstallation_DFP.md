@@ -154,24 +154,37 @@ void LoadRewardVideoAd()
         defaultUnitId = "ここにUnitIdを入れてください";
 #endif
     RewardBasedVideoAd rewardBasedVideo = RewardBasedVideoAd.Instance;
-    request = new AdRequest.Builder()
+    AdRequest request = new AdRequest.Builder()
                                // .AddTestDevice("YOUR_TEST_DEVICE_ID")
                                .Build();
     rewardBasedVideo.LoadAd(request, defaultUnitId);
 }
 ```
+
 * RewardBasedVideoAdインスタンスは、動画リワード広告を操作するためのシングルトンオブジェクトとなります。
 * ロードには数秒以上かかることがあるので、早い段階で動画広告をロードしてください。
 * １つの動画の再生完了後に別の動画を見せる場合、再びロードを行う必要があります。
 
-## テストデバイスIDについて
-* このようなメッセージがコンソールまたはlogcat出力を確認します。
+## 5. テストデバイスID設定方法
+* 開発中にテスト広告を有効にすることができます。
+* テストモードにすることなく、多くの広告をクリックした場合は、アカウントが無効となる危険性があります。
+
+1. 設定するにはまずこのようなメッセージがコンソールまたはlogcat出力を確認します。
 
 | OS | 出力例 |
 |---|---|
 | Android | request.testDevices = @[ "YOUR_TEST_DEVICE_ID" ]; |
 | iOS | I/Ads: Use AdRequest.Builder.addTestDevice("YOUR_TEST_DEVICE_ID") |
 
+
+2. AddTestDeviceメソッドをRequestに追加します。
+
+```
+    AdRequest request = new AdRequest.Builder()
+                               .AddTestDevice("YOUR_TEST_DEVICE_ID")
+                               .Build();
+    rewardBasedVideo.LoadAd(request, defaultUnitId);
+```
 
 ## 5. 動画リワード広告の表示
 以下は、動画リワード広告の表示に必要なコードです。動画のロードが完了されると`ShowAd()`の呼び出しが可能となります。

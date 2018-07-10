@@ -195,12 +195,13 @@ using GNSAdSDK.Api;
 
 void ShowRewardVideoAd()
 {
-    RewardVideoAd rewardVideoAd = RewardVideoAd.Instance;
+
+    RewardBasedVideoAd rewardBasedVideo = RewardBasedVideoAd.Instance;
     // 動画が表示出来るか確認
-    if (rewardVideoAd.IsLoaded())
+    if (rewardBasedVideo.IsLoaded())
     {
         // 動画の表示
-        rewardVideoAd.ShowAd();
+        rewardBasedVideo.Show();
     }
 }
 ```
@@ -209,12 +210,12 @@ void ShowRewardVideoAd()
 
 広告表示後、事前に次の広告をロードしたい場合の注意点
 
-報酬付与イベント(OnAdRewarded)内ではなく、広告クローズイベント(OnAdClosed)内へLoadAd(zoneId);を実装してください。
+報酬付与イベント(HandleRewardBasedVideoRewarded)内ではなく、広告クローズイベント(HandleRewardBasedVideoClosed)内へrewardBasedVideo.LoadAd(request, adUnitId);を実装してください。
 
 
 ## 7. Androidパッケージ名について
 Assets/Plugins/Android/AndroidManifest.xml内のpackage名は適宜修正ください。
 
 ```
- package="jp.co.geniee.GNSUnitySampleRewardVideo"
+ package="jp.co.geniee.GNSUnitySampleDfpRewardVideo"
 ```

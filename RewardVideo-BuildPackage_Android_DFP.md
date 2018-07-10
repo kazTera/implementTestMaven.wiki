@@ -350,7 +350,7 @@
 
 	</details>
 
-	<details><summary>Amoadを導入する場合</summary>
+	<details><summary>AMoAdを導入する場合</summary>
 
 	```
     <!-- GNSRewardAdapter Amoad -->
@@ -581,7 +581,7 @@ android:configChanges="orientation|keyboardHidden|screenSize"
  android:permission="android.permission.BIND_JOB_SERVICE" />
 ```
 
-### AMoad
+### AMoAd
 ```
  <!-- Amoad -->
  <activity android:name="com.amoad.AMoAdInterstitialVideoActivity" />

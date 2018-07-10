@@ -68,14 +68,14 @@
 
 	```
 	<!-- GNAdSDK -->
-	    <androidPackage spec="jp.co.geniee.gnadsdk:GNAdSDK:3.1.0">
-	    <androidSdkPackageIds>
-	        <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
-	      </androidSdkPackageIds>
-	      <repositories>
-	        <repository>https://raw.github.com/geniee-ssp/Geniee-Android-SDK/master/repository</repository>
-	      </repositories>
-	    </androidPackage>
+	<androidPackage spec="jp.co.geniee.gnadsdk:GNAdSDK:3.1.0">
+	<androidSdkPackageIds>
+	    <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
+	  </androidSdkPackageIds>
+	  <repositories>
+	    <repository>https://raw.github.com/geniee-ssp/Geniee-Android-SDK/master/repository</repository>
+	  </repositories>
+	</androidPackage>
 	```
 	使用するGeniss SDKファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。
 

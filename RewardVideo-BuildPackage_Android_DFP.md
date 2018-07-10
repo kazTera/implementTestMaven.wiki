@@ -448,10 +448,10 @@ Assets -> Plugins -> Android -> AndroidManifest.xml を編集します。
 ### adcolony
 ```
 <!-- AdColony -->
- <activity android:name="com.adcolony.sdk.AdColonyInterstitialActivity"
+<activity android:name="com.adcolony.sdk.AdColonyInterstitialActivity"
      android:configChanges="keyboardHidden|orientation|screenSize"
      android:hardwareAccelerated="true"/>
- <activity android:name="com.adcolony.sdk.AdColonyAdViewActivity"
+<activity android:name="com.adcolony.sdk.AdColonyAdViewActivity"
      android:configChanges="keyboardHidden|orientation|screenSize"
      android:hardwareAccelerated="true"/>
 ```

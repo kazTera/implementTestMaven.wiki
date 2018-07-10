@@ -6,6 +6,8 @@ UnityへのGeniee 動画リワード広告 SDK Unity Plugin導入手順を説明
 1. 破棄処理を追加
 1. 動画リワード広告のロード
 1. 動画リワード広告の表示
+1. 広告の事前呼び出しについて
+1. Androidパッケージ名について
 
 ## 1. GNSAdSDKUnityPlugin-X.X.XをUnityプロジェクトへインポート
 1. Pluginを組み込むUnityプロジェクトを開きます。

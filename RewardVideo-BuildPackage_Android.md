@@ -456,14 +456,11 @@ Assets -> Plugins -> Android -> AndroidManifest.xml を編集します。
      android:hardwareAccelerated="true"/>
 ```
 
-AdColonyディレクトリ下のarmeabi, armeabi-v7a, arm64-v8a, x86_64, and x86フォルダの中で必要なフォルダをプロジェクトのlibsに追加してください。
+Assets/Plugins/Android/mainTemplate.gradleのdependenciesに、下記の設定を追加してください。
 
-モジュールのbuild.gradleのdependenciesとandroidのプロパティの部分に、下記の設定を追加してください。
 ```
-sourceSets {
-    main {
-        jniLibs.srcDirs = ['libs']
-    }
+dependencies {
+ compile 'com.adcolony:sdk:3.3.3'
 }
 ```
 

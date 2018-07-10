@@ -176,7 +176,6 @@ using GNSAdSDK.Api;
 
 void ShowRewardVideoAd()
 {
-
     RewardBasedVideoAd rewardBasedVideo = RewardBasedVideoAd.Instance;
     // 動画が表示出来るか確認
     if (rewardBasedVideo.IsLoaded())

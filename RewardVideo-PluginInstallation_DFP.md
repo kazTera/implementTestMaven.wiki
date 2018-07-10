@@ -168,6 +168,7 @@ void LoadRewardVideoAd()
 * このようなメッセージがコンソールまたはlogcat出力を確認します。
 
 
+|:-----------|------------:|
 | Android | request.testDevices = @[ "2077ef9a63d2b398840261c8221a0c9b" ]; |
 | iOS | I/Ads: Use AdRequest.Builder.addTestDevice("33BE2250B43518CCDA7DE426D04EE232") |
 

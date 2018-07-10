@@ -166,6 +166,7 @@ void LoadRewardVideoAd()
 
 ## テストデバイスIDについて
 * このようなメッセージがコンソールまたはlogcat出力を確認します。
+
 | OS | 出力例 |
 |---|---|
 | Android | request.testDevices = @[ "YOUR_TEST_DEVICE_ID" ]; |

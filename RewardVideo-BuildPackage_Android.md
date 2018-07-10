@@ -75,7 +75,6 @@
 	        <repository>https://raw.github.com/geniee-ssp/Geniee-Android-SDK/master/repository</repository>
 	      </repositories>
 	    </androidPackage>
-	
 	```
 	使用するGeniss SDKファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。
 

@@ -9,6 +9,7 @@
     1. GNSAdSDKにUnityのActivityのライフサイクルを繋ぎ込み
     1. 各種アドネットワークを追加
 1. ビルド手順
+1. 独自のActivityを使用している場合
 
 ## 1. gradleでのライブラリ追加
 
@@ -514,7 +515,7 @@ sourceSets {
 android:configChanges="orientation|keyboardHidden|screenSize"
 ```
 
-#### Vungle
+### Vungle
 マニフェストファイルにSDKが使用するパーミッションを記述します。
 (記述がないもののみ追加してください。)
 
@@ -580,25 +581,25 @@ android:configChanges="orientation|keyboardHidden|screenSize"
  android:permission="android.permission.BIND_JOB_SERVICE" />
 ```
 
-#### AMoad
+### AMoad
 ```
  <!-- Amoad -->
  <activity android:name="com.amoad.AMoAdInterstitialVideoActivity" />
 ```
 
 
-### 3. ビルド手順
+## 3. ビルド手順
 1. メニューバーの File -> Build Settings の順に選択します。
 1. Platform の Android を選択します。
 1. BuildSystem: "Gradle"を選択します。
 1. Bundle Identifierなどを編集していない場合は、 `Player Settings` を押し、必要な設定項目を編集してください。
-2. `Player Settings>Publishing Settings`で`Minify`の設定を`None`にしてください。
+1. `Player Settings>Publishing Settings`で`Minify`の設定を`None`にしてください。
 1. `Build & Run`することでパッケージビルドの確認が出来ます。
 
 ※ Unity Preferences -> External Toolsの`SDK`と`JDK`のパスを記述していない場合は、記述してからパッケージを作成してください。<br>
 ※ Proguardを設定している場合は、UnityからBuildする事はできません。
 
-### 独自のActivityを使用している場合
+## 4. 独自のActivityを使用している場合
 
 このUnityPluginは、Android LifecycleのOnStart、OnResume、OnPause時に広告の処理を行えるように`UnityPlayerActivity`を継承したActivityを使用しています。<br/>
 独自のActivityを使用したい場合は、下記メソッドとインターフェースを独自のActivityに追加してください。<br/>

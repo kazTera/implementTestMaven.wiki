@@ -603,71 +603,32 @@ android:configChanges="orientation|keyboardHidden|screenSize"
 
 このUnityPluginは、Android LifecycleのOnStart、OnResume、OnPause時に広告の処理を行えるように`UnityPlayerActivity`を継承したActivityを使用しています。<br/>
 独自のActivityを使用したい場合は、下記メソッドとインターフェースを独自のActivityに追加してください。<br/>
-そして、広告処理（広告のロードなど）を行う前にインターフェース名を設定してください。
 
-* Activityに追加するメソッド、インターフェース
+* Activityに追加するメソッドとインスタンス
 
 ```
-  private LifecycleListener lifecycleListener;
-
-  // Listenerを設定するメソッド。メソッド名、仮引数は下記の通りにし、変更しないでください。
-  public void setLifecycleListener(LifecycleListener listener) {
-    this.lifecycleListener = listener;
-  }
-
   // onStartで処理を行うために、リスナーの処理を追加してください。
   @Override
   protected void onStart() {
-    if (this.lifecycleListener != null) {
-      this.lifecycleListener.onStart();
-    }
     super.onStart();
   }
 
   // onResumeで処理を行うために、リスナーの処理を追加してください。
   @Override
   protected void onResume() {
-    if (this.lifecycleListener != null) {
-      this.lifecycleListener.onResume();
-    }
     super.onResume();
+    RewardedVideoAd rewardBasedVideo = MobileAds.getRewardedVideoAdInstance(this);
+    rewardBasedVideo.resume(this);
   }
 
   // onPauseで処理を行うために、リスナーの処理を追加してください。
   @Override
   protected void onPause() {
-    if (this.lifecycleListener != null) {
-      this.lifecycleListener.onPause();
-    }
+    RewardedVideoAd rewardBasedVideo = MobileAds.getRewardedVideoAdInstance(this);
+    rewardBasedVideo.pause(this);
     super.onPause();
   }
   
-  // onStopで処理を行うために、リスナーの処理を追加してください。
-  @Override
-  protected void onStop() {
-    if (this.lifecycleListener != null) {
-      this.lifecycleListener.onStop();
-    }
-    super.onStop();
-  }
-
-
-  // 下記メソッドが定義されているリスナーを作ってください。
-  public interface LifecycleListener {
-    void onStart();
-
-    void onResume();
-
-    void onPause();
-
-    void onStop();
-  }
 ```
 
-* インターフェース名の設定
-
-```
-    // クラス名は例で定義しています。作成したインターフェース名に置き換えてください。
-    GNSAdSDK.Android.Utils.LifecycleListenerClassName = "jp.co.geniee.utgnsrewardvideo.ExtendsUnityPlayerActivity$LifecycleListener";
-```
 

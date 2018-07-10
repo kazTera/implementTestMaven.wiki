@@ -48,38 +48,72 @@ UnityへのGeniee 動画リワードDFP広告 SDK Unity Plugin導入手順を説
 イベントを登録する際は、動画のロードをする前に登録処理を完了させてください。
 
 ```
-using GNSAdSDK.Api;
+using GoogleMobileAds.Api;
 
 ...
 
 static bool isRegistedRewardVideoEventHandler = false;
-
 void RegistRewardVideoAdEventHandler()
 {
     if (!isRegistedRewardVideoEventHandler)
     {
-        RewardVideoAd rewardVideoAd = RewardVideoAd.Instance;
-
-        rewardVideoAd.OnAdLoaded += (object sender, System.EventArgs args) => {
-            // 動画リワード広告のロードが完了した際の処理
-        };
-        rewardVideoAd.OnAdStarted += (object sender, VideoRewardData args) => {
-            // 動画リワード広告が再生された際の処理
-            // ※ iOSに限り、args にはプロパティがすべて空のVideoRewardDataのインスタンスが渡されます。
-        };
-        rewardVideoAd.OnAdRewarded += (object sender, VideoRewardData args) => {
-            // ユーザーにリワードが付与された際の処理
-        };
-        rewardVideoAd.OnAdClosed += (object sender, VideoRewardData args) => {
-            // 動画リワード広告が閉じられた際の処理
-            // ※ iOSに限り、args にはプロパティがすべて空のVideoRewardDataのインスタンスが渡されます。
-        };
-        rewardVideoAd.OnAdFailedToLoad += (object sender, VideoRewardFailedData args) => {
-            // 動画リワード広告のロードが失敗した際の処理
-        };
+        // Get singleton reward based video ad reference.
+        RewardBasedVideoAd rewardBasedVideo = RewardBasedVideoAd.Instance;
+        // Called when an ad request has successfully loaded.
+        rewardBasedVideo.OnAdLoaded += HandleRewardBasedVideoLoaded;
+        // Called when an ad request failed to load.
+        rewardBasedVideo.OnAdFailedToLoad += HandleRewardBasedVideoFailedToLoad;
+        // Called when an ad is shown.
+        rewardBasedVideo.OnAdOpening += HandleRewardBasedVideoOpened;
+        // Called when the ad starts to play.
+        rewardBasedVideo.OnAdStarted += HandleRewardBasedVideoStarted;
+        // Called when the user should be rewarded for watching a video.
+        rewardBasedVideo.OnAdRewarded += HandleRewardBasedVideoRewarded;
+        // Called when the ad is closed.
+        rewardBasedVideo.OnAdClosed += HandleRewardBasedVideoClosed;
+        // Called when the ad click caused the user to leave the application.
+        rewardBasedVideo.OnAdLeavingApplication += HandleRewardBasedVideoLeftApplication;
     }
     isRegistedRewardVideoEventHandler = true;
 }
+public void HandleRewardBasedVideoLoaded(object sender, EventArgs args)
+{
+    MonoBehaviour.print("HandleRewardBasedVideoLoaded event received");
+
+}
+public void HandleRewardBasedVideoFailedToLoad(object sender, AdFailedToLoadEventArgs args)
+{
+    MonoBehaviour.print(
+        "HandleRewardBasedVideoFailedToLoad event received with message: "
+                         + args.Message);
+}
+public void HandleRewardBasedVideoOpened(object sender, EventArgs args)
+{
+    MonoBehaviour.print("HandleRewardBasedVideoOpened event received");
+}
+public void HandleRewardBasedVideoStarted(object sender, EventArgs args)
+{
+    MonoBehaviour.print("HandleRewardBasedVideoStarted event received");
+}
+public void HandleRewardBasedVideoClosed(object sender, EventArgs args)
+{
+    MonoBehaviour.print("HandleRewardBasedVideoClosed event received");
+}
+public void HandleRewardBasedVideoRewarded(object sender, Reward args)
+{
+    string type = args.Type;
+    double amount = args.Amount;
+    RewardBasedVideoAd rewardBasedVideo = RewardBasedVideoAd.Instance;
+    MonoBehaviour.print(
+        "HandleRewardBasedVideoRewarded event received for "
+        + amount.ToString() + " " + type + " " + rewardBasedVideo.MediationAdapterClassName());
+}
+public void HandleRewardBasedVideoLeftApplication(object sender, EventArgs args)
+{
+    MonoBehaviour.print("HandleRewardBasedVideoLeftApplication event received");
+}
+
+
 ```
 * RewardVideoAdインスタンスは、動画リワード広告を操作するためのシングルトンオブジェクトとなります。
 * RewardVideoAdインスタンスがシングルトンオブジェクトのため、イベント重複を避けるためにイベント登録は1回だけにすることを推奨します。

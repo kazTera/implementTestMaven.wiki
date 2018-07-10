@@ -86,19 +86,19 @@
 	<details><summary>全アドネットワークを一括で導入する場合</summary>
 
 	```
-	    <!-- GNSRewardAdapter All ADNW-->
-	    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter:2.1.0">
-	    <androidSdkPackageIds>
-	        <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
-	      </androidSdkPackageIds>
-	      <repositories>
-	        <repository>https://raw.github.com/geniee-ssp/Geniee-Android-SDK/master/repository</repository>
-	        <repository>https://jitpack.io/</repository>
-	        <repository>http://fan-adn.github.io/nendSDK-Android-lib/library/</repository>
-	        <repository>https://imobile-maio.github.io/maven/</repository>
-	        <repository>https://adcolony.bintray.com/AdColony/</repository>
-	      </repositories>
-	    </androidPackage>
+	<!-- GNSRewardAdapter All ADNW-->
+    <androidPackage spec="jp.co.geniee.gnsrewardadapter:GNSRewardAdapter:2.1.0">
+    <androidSdkPackageIds>
+        <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
+      </androidSdkPackageIds>
+      <repositories>
+        <repository>https://raw.github.com/geniee-ssp/Geniee-Android-SDK/master/repository</repository>
+        <repository>https://jitpack.io/</repository>
+        <repository>http://fan-adn.github.io/nendSDK-Android-lib/library/</repository>
+        <repository>https://imobile-maio.github.io/maven/</repository>
+        <repository>https://adcolony.bintray.com/AdColony/</repository>
+      </repositories>
+    </androidPackage>
 	```
 	
 	使用するGeniss SDKファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。

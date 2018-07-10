@@ -10,6 +10,7 @@ UnityへのGeniee 動画リワードDFP広告 SDK Unity Plugin導入手順を説
 
 ## 1. Google Mobile Ads Unity pluginをUnityプロジェクトへインポート
 1. https://developers.google.com/admob/unity/start から Mobile Ads Unity pluginをダウンロード
+1. Pluginを組み込むUnityプロジェクトを開きます。
 1. メニューバーの Assets -> Import Package -> Custom Packageの順に選択します。
 1. ダウンロードした`GoogleMobileAdsPlugin.unitypackage`ファイルを選択します。
 1. すべてのファイルのチェックボックスがオンになっていることを確認して、`Import` をクリックします。

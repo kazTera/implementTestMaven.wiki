@@ -27,11 +27,6 @@ UnityへのGeniee 動画リワードDFP広告 SDK Unity Plugin導入手順を説
     * PlayServicesResolver
         * Editor
             * GNDependencies.xml
-            * Google.IOSResolver_v1.2.61.0.dll
-            * Google.JarResolver_v1.2.61.0.dll
-            * Google.VersionHandler.dll
-            * Google.VersionHandlerImpl_v1.2.61.0.dll
-            * play-services-resolver_v1.2.61.0.txt
     * Plugins
         * Android
             * AndroidManifest.xml

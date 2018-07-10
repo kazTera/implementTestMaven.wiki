@@ -612,7 +612,6 @@ android:configChanges="orientation|keyboardHidden|screenSize"
   protected void onStart() {
     super.onStart();
   }
-
   // onResumeで処理を行うために、リスナーの処理を追加してください。
   @Override
   protected void onResume() {
@@ -620,7 +619,6 @@ android:configChanges="orientation|keyboardHidden|screenSize"
     RewardedVideoAd rewardBasedVideo = MobileAds.getRewardedVideoAdInstance(this);
     rewardBasedVideo.resume(this);
   }
-
   // onPauseで処理を行うために、リスナーの処理を追加してください。
   @Override
   protected void onPause() {
@@ -628,5 +626,4 @@ android:configChanges="orientation|keyboardHidden|screenSize"
     rewardBasedVideo.pause(this);
     super.onPause();
   }
-  
 ```

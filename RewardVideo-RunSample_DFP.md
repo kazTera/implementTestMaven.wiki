@@ -6,7 +6,7 @@
 1. Assets -> Sample -> Scenes -> MainScene をダブルクリックし、シーンを開いてください。
 2. MainSceneの下のCanvasをダブルクリックするとScene編集できます。
 
-![](images/unity-openscene.png)
+![](images/unity-openscene-dfp.png)
 
 ## 2. Platformの選択
 

@@ -166,14 +166,11 @@ void LoadRewardVideoAd()
 
 ## テストデバイスIDについて
 * このようなメッセージがコンソールまたはlogcat出力を確認します。
-
-
+| OS | 出力例 |
 |:-----------|------------:|
-| Android | request.testDevices = @[ "2077ef9a63d2b398840261c8221a0c9b" ]; |
-| iOS | I/Ads: Use AdRequest.Builder.addTestDevice("33BE2250B43518CCDA7DE426D04EE232") |
+| Android | request.testDevices = @[ "YOUR_TEST_DEVICE_ID" ]; |
+| iOS | I/Ads: Use AdRequest.Builder.addTestDevice("YOUR_TEST_DEVICE_ID") |
 
-* 
-* 
 
 ## 5. 動画リワード広告の表示
 以下は、動画リワード広告の表示に必要なコードです。動画のロードが完了されると`ShowAd()`の呼び出しが可能となります。

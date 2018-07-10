@@ -514,7 +514,7 @@ sourceSets {
 android:configChanges="orientation|keyboardHidden|screenSize"
 ```
 
-#### Vungle
+### Vungle
 マニフェストファイルにSDKが使用するパーミッションを記述します。
 (記述がないもののみ追加してください。)
 
@@ -580,7 +580,7 @@ android:configChanges="orientation|keyboardHidden|screenSize"
  android:permission="android.permission.BIND_JOB_SERVICE" />
 ```
 
-#### AMoad
+### AMoad
 ```
  <!-- Amoad -->
  <activity android:name="com.amoad.AMoAdInterstitialVideoActivity" />

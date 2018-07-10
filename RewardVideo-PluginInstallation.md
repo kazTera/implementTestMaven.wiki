@@ -60,9 +60,9 @@ using GNSAdSDK.Api;
 
 ...
 
-private static bool isRegistedRewardVideoEventHandler = false;
+static bool isRegistedRewardVideoEventHandler = false;
 
-private void RegistRewardVideoAdEventHandler()
+void RegistRewardVideoAdEventHandler()
 {
     if (!isRegistedRewardVideoEventHandler)
     {
@@ -141,7 +141,7 @@ using GNSAdSDK.Api;
 
 ...
 
-private void LoadRewardVideoAd()
+void LoadRewardVideoAd()
 {
     string zoneId = "";
     #if UNITY_ANDROID
@@ -164,7 +164,7 @@ using GNSAdSDK.Api;
 
 ...
 
-private void ShowRewardVideoAd()
+void ShowRewardVideoAd()
 {
     RewardVideoAd rewardVideoAd = RewardVideoAd.Instance;
     // 動画が表示出来るか確認

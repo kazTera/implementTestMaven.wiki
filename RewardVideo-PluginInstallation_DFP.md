@@ -138,20 +138,6 @@ public class AdFailedToLoadEventArgs : EventArgs
 }
 ```
 
-## 3. 破棄処理を追加
-Androidの場合OnDestroy時に破棄処理を行うため、下記のようにApplication.Quitのコールバックを設定してください。
-※ iOSのみ作成する場合は、必須ではありません。
-```
-using GNSAdSDK.Api;
-
-...
-
-void OnApplicationQuit()
-{
-    RewardVideoAd.Instance.DisposeAd();
-}
-```
-
 ## 4. 動画リワード広告のロード
 以下は、動画リワード広告のロードに必要なコードです。
 ```
@@ -161,19 +147,34 @@ using GNSAdSDK.Api;
 
 void LoadRewardVideoAd()
 {
-    string zoneId = "";
-    #if UNITY_ANDROID
-        zoneId = "ここにzoneIdを入れてください";
-    #elif UNITY_IPHONE
-        zoneId = "ここにzoneIdを入れてください";
-    #endif
-    RewardVideoAd rewardVideoAd = RewardVideoAd.Instance;
-    rewardVideoAd.LoadAd(zoneId);
+    string defaultUnitId = "";
+#if UNITY_ANDROID
+        defaultUnitId = "ここにUnitIdを入れてください";
+#elif UNITY_IPHONE
+        defaultUnitId = "ここにUnitIdを入れてください";
+#endif
+    RewardBasedVideoAd rewardBasedVideo = RewardBasedVideoAd.Instance;
+    request = new AdRequest.Builder()
+                               // .AddTestDevice("YOUR_TEST_DEVICE_ID")
+                               .Build();
+    rewardBasedVideo.LoadAd(request, defaultUnitId);
 }
 ```
-* RewardVideoAdインスタンスは、動画リワード広告を操作するためのシングルトンオブジェクトとなります。
+* RewardBasedVideoAdインスタンスは、動画リワード広告を操作するためのシングルトンオブジェクトとなります。
 * ロードには数秒以上かかることがあるので、早い段階で動画広告をロードしてください。
 * １つの動画の再生完了後に別の動画を見せる場合、再びロードを行う必要があります。
+
+## テストデバイスIDについて
+* このようなメッセージがコンソールまたはlogcat出力を確認します。
+
+
+| Left align | Right align | Center align |
+|:-----------|------------:|:------------:|
+| This | request.testDevices = @[ "2077ef9a63d2b398840261c8221a0c9b" ]; | This |
+| This | I/Ads: Use AdRequest.Builder.addTestDevice("33BE2250B43518CCDA7DE426D04EE232") | This |
+
+* 
+* 
 
 ## 5. 動画リワード広告の表示
 以下は、動画リワード広告の表示に必要なコードです。動画のロードが完了されると`ShowAd()`の呼び出しが可能となります。

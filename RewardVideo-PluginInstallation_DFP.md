@@ -1,11 +1,16 @@
 # Plugin導入手順
 UnityへのGeniee 動画リワードDFP広告 SDK Unity Plugin導入手順を説明します。
 
+1. Google Mobile Ads Unity pluginをUnityプロジェクトへインポート
 1. GNSAdSDKDfpUnityPlugin-X.X.XをUnityプロジェクトへインポート
 1. Plugin APIを使用し、動画リワード広告のイベントを登録
 1. 破棄処理を追加
 1. 動画リワード広告のロード
 1. 動画リワード広告の表示
+
+## 1. Unityプロジェクトへインポート
+1. https://developers.google.com/admob/unity/startからpluginをダウンロード
+1. 
 
 ## 1. GNSAdSDKDfpUnityPlugin-X.X.XをUnityプロジェクトへインポート
 1. Pluginを組み込むUnityプロジェクトを開きます。

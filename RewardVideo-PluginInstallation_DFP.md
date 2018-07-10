@@ -4,9 +4,11 @@ UnityへのGeniee 動画リワードDFP広告 SDK Unity Plugin導入手順を説
 1. Google Mobile Ads Unity pluginをUnityプロジェクトへインポート
 1. GNSAdSDKDfpUnityPlugin-X.X.XをUnityプロジェクトへインポート
 1. Plugin APIを使用し、動画リワード広告のイベントを登録
-1. 破棄処理を追加
 1. 動画リワード広告のロード
 1. 動画リワード広告の表示
+1. 広告の事前呼び出しについて
+1. テストデバイスID設定方法
+1. Androidパッケージ名について
 
 ## 1. Google Mobile Ads Unity pluginをUnityプロジェクトへインポート
 1. https://developers.google.com/admob/unity/start から Mobile Ads Unity pluginをダウンロード
@@ -15,7 +17,7 @@ UnityへのGeniee 動画リワードDFP広告 SDK Unity Plugin導入手順を説
 1. ダウンロードした`GoogleMobileAdsPlugin.unitypackage`ファイルを選択します。
 1. すべてのファイルのチェックボックスがオンになっていることを確認して、`Import` をクリックします。
 
-## 1. GNSAdSDKDfpUnityPlugin-X.X.XをUnityプロジェクトへインポート
+## 2. GNSAdSDKDfpUnityPlugin-X.X.XをUnityプロジェクトへインポート
 1. Pluginを組み込むUnityプロジェクトを開きます。
 1. メニューバーの Assets -> Import Package -> Custom Packageの順に選択します。
 1. Distフォルダの`GNSAdSDKDfpUnityPlugin-X.X.X.unitypackage`ファイルを選択します。
@@ -43,7 +45,7 @@ UnityへのGeniee 動画リワードDFP広告 SDK Unity Plugin導入手順を説
             * GNSURewardVideoAd.m
             * GNSUTypes.h
 
-## 2. Plugin APIを使用し、動画リワード広告のイベントを登録
+## 3. Plugin APIを使用し、動画リワード広告のイベントを登録
 以下は、動画リワード広告を作成してイベントを登録するために必要なコードです。
 イベントを登録する際は、動画のロードをする前に登録処理を完了させてください。
 
@@ -165,27 +167,6 @@ void LoadRewardVideoAd()
 * ロードには数秒以上かかることがあるので、早い段階で動画広告をロードしてください。
 * １つの動画の再生完了後に別の動画を見せる場合、再びロードを行う必要があります。
 
-## 5. テストデバイスID設定方法
-* 開発中にテスト広告を有効にすることができます。
-* テストモードにすることなく、多くの広告をクリックした場合は、アカウントが無効となる危険性があります。
-
-1. 設定するにはまずこのようなメッセージがコンソールまたはlogcat出力を確認します。
-
-| OS | 出力例 |
-|---|---|
-| Android | request.testDevices = @[ "YOUR_TEST_DEVICE_ID" ]; |
-| iOS | I/Ads: Use AdRequest.Builder.addTestDevice("YOUR_TEST_DEVICE_ID") |
-
-
-2. AddTestDeviceメソッドをRequestに追加します。
-
-```
-    AdRequest request = new AdRequest.Builder()
-                               .AddTestDevice("YOUR_TEST_DEVICE_ID")
-                               .Build();
-    rewardBasedVideo.LoadAd(request, defaultUnitId);
-```
-
 ## 5. 動画リワード広告の表示
 以下は、動画リワード広告の表示に必要なコードです。動画のロードが完了されると`ShowAd()`の呼び出しが可能となります。
 ```
@@ -213,7 +194,28 @@ void ShowRewardVideoAd()
 報酬付与イベント(HandleRewardBasedVideoRewarded)内ではなく、広告クローズイベント(HandleRewardBasedVideoClosed)内へrewardBasedVideo.LoadAd(request, adUnitId);を実装してください。
 
 
-## 7. Androidパッケージ名について
+## 7. テストデバイスID設定方法
+* 開発中にテスト広告を有効にすることができます。
+* テストモードにすることなく、多くの広告をクリックした場合は、アカウントが無効となる危険性があります。
+
+1. 設定するにはまずこのようなメッセージがコンソールまたはlogcat出力を確認します。
+
+| OS | 出力例 |
+|---|---|
+| Android | request.testDevices = @[ "YOUR_TEST_DEVICE_ID" ]; |
+| iOS | I/Ads: Use AdRequest.Builder.addTestDevice("YOUR_TEST_DEVICE_ID") |
+
+
+2. AddTestDeviceメソッドをRequestに追加します。
+
+```
+    AdRequest request = new AdRequest.Builder()
+                               .AddTestDevice("YOUR_TEST_DEVICE_ID")
+                               .Build();
+    rewardBasedVideo.LoadAd(request, defaultUnitId);
+```
+
+## 8. Androidパッケージ名について
 Assets/Plugins/Android/AndroidManifest.xml内のpackage名は適宜修正ください。
 
 ```

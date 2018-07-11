@@ -10,7 +10,7 @@
 
 1. Target > Build Phases > Link Binary With Libraries設定
 
-### 2. フレームワーク追加
+### 1. フレームワーク追加
 下記リンクから「iOS/Geniee-iOS-SDK-v.X.X.X.zip」、「iOS/RewardVideo-Adnws-SDK.zip」をダウンロードしてください。<br/>
 * [ライブラリダウンロード](https://drive.google.com/drive/folders/0B9krMgcWEKzoWkpFWVpKS3JMODg)
 </details>
@@ -39,7 +39,7 @@
 
 
 
-### 4. Libraries追加
+### 2. Libraries追加
 下記をLibrariesフォルダに追加してください。（Geniee-iOS-SDK-v.X.X.X -> GenieeAdsSDK -> libs の中にあります）
 
 * Reachability.h
@@ -73,7 +73,7 @@
 YESに設定してください。
 
 
-### 6. Target > Build Phases > Link Binary With Libraries設定
+### 3. Target > Build Phases > Link Binary With Libraries設定
 下記を追加してください。
 
 * AdSupport.framework

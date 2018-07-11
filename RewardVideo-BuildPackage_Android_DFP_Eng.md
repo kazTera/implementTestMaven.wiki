@@ -379,7 +379,7 @@ Please follow the build procedure below.
 
 	</details>
 
-### Manually installing libraries
+### Manually installing libraries(not recommended)
 
 If you followed the `Introducing libraries with Maven` procedure, you do not need to do this step.
 
@@ -432,7 +432,7 @@ dependencies {
 
 </details>
 
-## 2. AndroidManifest.xmlの編集
+## 2. Edit AndroidManifest.xml
 
 Edit Assets -> Plugins -> Android -> AndroidManifest.xml.
 

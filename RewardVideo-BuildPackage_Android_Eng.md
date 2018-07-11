@@ -380,7 +380,8 @@ Introducing libraries with gradle
 
 	</details>
 
-### Manually install libraries
+### Manually install libraries(not recommended)
+
 
 If you followed the `Installing libraries with Maven` procedure, you do not need to do this step.
 

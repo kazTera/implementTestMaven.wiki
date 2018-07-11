@@ -8,7 +8,8 @@ SDK 導入トラブルの解析には、Debugログ出力することで、原�
 
 | ログ出力フラグ | 出力レベル |
 | ---------------- | ------------ |
-| INFO | ログを出力します |
+| DEBUG | DEBUGとINFOとWRANとERRORログを出力します |
+| INFO | INFOとWRANとERRORログを出力します |
 | WARN | WRANとERRORを出力します |
 | NONE | ログを出力しません |
 
@@ -24,7 +25,8 @@ SDK 導入トラブルの解析には、Debugログ出力することで、原�
 
 | ログ出力フラグ | 出力レベル |
 | ---------------- | ------------ |
-| INFO | ログを出力します |
+| DEBUG | DEBUGとINFOとWRANとERRORログを出力します |
+| INFO | INFOとWRANとERRORログを出力します |
 | WARN | WRANとERRORを出力します |
 
 #### Debugログ出力の設定

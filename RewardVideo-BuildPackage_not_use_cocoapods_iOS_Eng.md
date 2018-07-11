@@ -10,7 +10,7 @@ Please follow the procedure below to create it.
 
 1. Target> Build Phases> Link Binary With Libraries setting
 
-### 2. Added framework
+### 1. Added framework
 Please download "iOS/Geniee-iOS-SDK-v.X.X.X.zip","iOS/RewardVideo-Adnws-SDK.zip" from the link below.<br>
 * [Library Download](https://drive.google.com/drive/folders/0B9krMgcWEKzoWkpFWVpKS3JMODg)
 </details>
@@ -39,14 +39,14 @@ Please add by dragging and dropping the framework of the ad network to be introd
 
 
 
-### 4. Add Libraries
+### 2. Add Libraries
 Please add the following to the Libraries folder.（In Geniee-iOS-SDK-v.X.X.X -> GenieeAdsSDK -> libs）
 
 * Reachability.h
 * Reachability.m
 * KissXML (Add folder)
 
-### 5. Target> Build Settings
+### 3. Target> Build Settings
 
 #### Other Linker Flags
 Please add the following.
@@ -78,7 +78,7 @@ Please add the path to applovin according to the place you added. Below is an ex
 Please set it to YES.
 
 
-### 6. Target > Build Phases > Link Binary With Libraries設定
+### 4. Target > Build Phases > Link Binary With Libraries設定
 Please add the following.
 
 * AdSupport.framework

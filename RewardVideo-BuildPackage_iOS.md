@@ -10,8 +10,8 @@
 ### 1. xcodeprojの作成
 
 1. メニューバーの File -> Build Settings の順に選択します。
-1. Platform の iOS を選択します。
-1. PlayServicesResolver->Editor->GNDependenciesに使用するADNWを記述してください。　*(cocoapodsを使用しない場合はiosPodsタグ毎削除してださい)
+2. Platform の iOS を選択します。
+3. PlayServicesResolver->Editor->GNDependenciesに使用するADNWを記述してください。　*(cocoapodsを使用しない場合はiosPodsタグ毎削除してださい)
    
 ```
 <iosPods>
@@ -35,10 +35,10 @@
   </iosPods>
 
 ```
-1. Bundle Identifierなどを編集していない場合は、 `Player Settings` を押し、必要な設定項目を編集してください。
+4. Bundle Identifierなどを編集していない場合は、 `Player Settings` を押し、必要な設定項目を編集してください。
     * Configuration -> Target SDKで　`Device SDK`　か　`Simulator SDK`　の選択が出来ます。実行環境に応じて切り替えてください。
     * Target minimum iOS Version を`9.0`以上に設定してください。
-1. `Build` を押します。
+5. `Build` を押します。
 
 
 ### 2. アダプタ追加

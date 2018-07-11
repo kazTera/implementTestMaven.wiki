@@ -46,7 +46,7 @@
 * Reachability.m
 * KissXML (フォルダごと追加してください。)
 
-### 5. Target > Build Settings設定
+### 3. Target > Build Settings設定
 
 #### Other Linker Flags
 下記を追加してください。
@@ -73,7 +73,7 @@
 YESに設定してください。
 
 
-### 3. Target > Build Phases > Link Binary With Libraries設定
+### 4. Target > Build Phases > Link Binary With Libraries設定
 下記を追加してください。
 
 * AdSupport.framework

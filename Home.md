@@ -4,6 +4,7 @@
   - [[App IDの取得|Get-AppID]]
 
 ### バナー広告SDK Unity Pluginの実装
+  - [[バナー広告とは|Banner-Readme]]
   - [[バナー広告SDK Unity Pluginの導入|Banner-Install-SDK-Unity-Plugin]]
   - [[バナー広告|Banner-Integration-For-Unity]]
 
@@ -32,6 +33,7 @@
   - [[Get App ID|Get-AppID_Eng]]
 
 ### Implementation of Banner advertisement SDK Unity Plugin
+  - [[Banner advertisement Readme|Banner-Readme_Eng]]
   - [[Implementation of Banner advertisement SDK Unity Plugin|Banner-Install-SDK-Unity-Plugin_Eng]]
   - [[Banner advertisement|Banner-Integration-For-Unity_Eng]]
 

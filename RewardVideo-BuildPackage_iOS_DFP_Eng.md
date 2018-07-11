@@ -1,4 +1,4 @@
-#RewardVideo iOS Build Procedure
+# iOS Package build procedure
 
 Please follow the procedure below to create it.
 

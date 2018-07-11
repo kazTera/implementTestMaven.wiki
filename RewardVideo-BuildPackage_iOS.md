@@ -71,12 +71,12 @@ https://github.com/geniee-ssp/Geniee-iOS-SDK/tree/master/rewardMediation
     * GNSAdapterVungleRewardVideoAd.m
 
 ### 2-1. Info.plist 編集 (AppLovinを使用する場合のみ)
-AppLovinを使用する場合のみ、Info.plist file に下記を追加してください。
+AppLovinを使用する場合のみ、Info.plist file に下記を追加してください(Valueの値に関してはGeniee担当にご連絡お願いします)。
+
 
 * Key: AppLovinSdkKey
-* Value: ``` N4G7uo57iqMqzxtL6sLW8hC0I7SL_CyNGDU90aGkOdXMZPifF2BOkNO1VrNV2KtJXLSTxkGJLpgvCNZRQmr88D ```
+* Value: XXXXXX
 
-TxkGJLpgvCNZRQmr88D
 
 ### 2-2. 動画広告の画面向き 設定 (CARewardを使用する場合のみ)
 アダプターファイルGNSAdapterCARewardRewardVideoAd.mの下記箇所にアプリの画面向きに合わせてCAReward動画広告の画面向きを設定します。

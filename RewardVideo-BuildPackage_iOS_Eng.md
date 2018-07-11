@@ -77,12 +77,10 @@ Create the adapter folder (the folder name can be any other name) in the root of
 
 
 ### 3-1. Info.plist editing (only when using AppLovin)
-Only when using AppLovin, please add the following to Info.plist file.
+Only when using AppLovin, please add the following to Info.plist file(Please contact Geniee in charge regarding the value of Value).
 
 * Key: AppLovinSdkKey
-* Value: ``` N4G7uo57iqMqzxtL6sLW8hC0I7SL_CyNGDU90aGkOdXMZPifF2BOkNO1VrNV2KtJXLSTxkGJLpgvCNZRQmr88D ```
-
-TxkGJLpgvCNZRQmr 88D
+* Value: XXXXXX
 
 ### 3-2. Setting the screen orientation of video advertisement (only when using CAReward)
 In the adapter file GNSAdapterCARewardRewardVideoAd.m, set the screen direction of CAReward video advertisement according to the screen orientation of the application in the following place.

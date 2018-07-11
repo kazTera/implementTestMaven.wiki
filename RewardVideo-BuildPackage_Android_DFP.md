@@ -136,8 +136,11 @@
 	
 	`RewardVideo-Adnws-Android-SDK`から使用するアドネットワークのライブラリを Assets > Plugins > Android 直下に追加してください。
 	
-	* MediaSDK_ver_2_0_0.jar
+	* MediaSDK\_ver\_2\_0\_0.jar
 	* AMoAd-5.2.1jar
+	
+	※ `RewardVideo-Adnws-Android-SDK`については、営業担当者にご確認ください。
+
 	
 	</details>
 
@@ -260,7 +263,7 @@
 	
 	`RewardVideo-Adnws-Android-SDK`から使用するアドネットワークのライブラリを Assets > Plugins > Android 直下に追加してください。
 	
-	* MediaSDK_ver_2_0_0.jar
+	* MediaSDK\_ver\_2\_0\_0.jar
 	
 	※ `RewardVideo-Adnws-Android-SDK`については、営業担当者にご確認ください。
 	
@@ -399,7 +402,7 @@
 `RewardVideo-Adnws-Android-SDK`から使用するアドネットワークのライブラリを Assets > Plugins > Android 直下に追加してください。
 
 * AMoAd-5.2.1.jar
-* MediaSDK_ver_2_0_0.jar
+* MediaSDK\_ver\_2\_0\_0.jar
 * VNG-moat-mobile-app-kit-2.2.0.jar
 * adcolony-3.3.3.jar
 * android-job-1.2.0.jar
@@ -419,6 +422,15 @@
 * vungle-android-sdk-6.2.5.jar
 
 ※ `RewardVideo-Adnws-Android-SDK`については、営業担当者にご確認ください。
+
+Assets/Plugins/Android/mainTemplate.gradleのdependenciesに、下記の設定を追加してください。
+
+```
+dependencies {
+ compile 'com.adcolony:sdk:3.3.3'
+}
+```
+
 </details>
 
 ## 2. AndroidManifest.xmlの編集
@@ -456,13 +468,6 @@ Assets -> Plugins -> Android -> AndroidManifest.xml を編集します。
      android:hardwareAccelerated="true"/>
 ```
 
-Assets/Plugins/Android/mainTemplate.gradleのdependenciesに、下記の設定を追加してください。
-
-```
-dependencies {
- compile 'com.adcolony:sdk:3.3.3'
-}
-```
 
 ### applovin
 ```
@@ -590,11 +595,9 @@ android:configChanges="orientation|keyboardHidden|screenSize"
 1. Platform の Android を選択します。
 1. BuildSystem: "Gradle"を選択します。
 1. Bundle Identifierなどを編集していない場合は、 `Player Settings` を押し、必要な設定項目を編集してください。
-1. `Player Settings>Publishing Settings`で`Minify`の設定を`None`にしてください。
 1. `Build & Run`することでパッケージビルドの確認が出来ます。
 
 ※ Unity Preferences -> External Toolsの`SDK`と`JDK`のパスを記述していない場合は、記述してからパッケージを作成してください。<br>
-※ Proguardを設定している場合は、UnityからBuildする事はできません。
 
 ## 4. 独自のActivityを使用している場合
 

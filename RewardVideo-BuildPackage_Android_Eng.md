@@ -581,11 +581,9 @@ The following AndroidManifest settings are unnecessary when introduced with Mave
 1. Select Platform's Android.
 1. BuildSystem: Select "Gradle".
 1. If you have not edited Bundle Identifier etc., press `Player Settings` and edit the necessary setting items.
-2. Set `Minify` setting to` None` in `Player Settings> Publishing Settings`.
 1. You can check the package build by `Build & Run`.
 
 * Unity Preferences -> If you do not describe the paths of `SDK` and` JDK` of External Tools, please write before you create the package. <br>
-* If you set Proguard, you can not Build from Unity.
 
 ### When using your own Activity
 

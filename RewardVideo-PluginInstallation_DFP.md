@@ -11,7 +11,7 @@ UnityへのGeniee 動画リワードDFP広告 SDK Unity Plugin導入手順を説
 1. Androidパッケージ名について
 
 ## 1. Google Mobile Ads Unity pluginをUnityプロジェクトへインポート
-1. https://developers.google.com/admob/unity/start から Mobile Ads Unity pluginをダウンロードしてください。
+1. [https://developers.google.com/admob/unity/start](https://developers.google.com/admob/unity/start)から Mobile Ads Unity pluginをダウンロードしてください。
 1. Pluginを組み込むUnityプロジェクトを開きます。
 1. メニューバーの Assets -> Import Package -> Custom Packageの順に選択します。
 1. ダウンロードした`GoogleMobileAdsPlugin.unitypackage`ファイルを選択します。
@@ -184,6 +184,7 @@ void ShowRewardVideoAd()
 ## 7. テストデバイスID設定方法
 * 開発中にテスト広告を有効にすることができます。
 * テストモードにすることなく、多くの広告をクリックした場合は、アカウントが無効となる危険性があります。
+* 本番リリース時にはこの設定を必ず削除してください。
 
 1. 設定するにはまずこのようなメッセージがコンソールまたはlogcat出力を確認します。
 

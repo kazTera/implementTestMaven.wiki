@@ -42,9 +42,10 @@ Please follow the procedure below to create it.
   </iosPods>
 
 ```
-1If you have not edited Bundle Identifier etc., please press `Player Settings` and edit the necessary setting items.
-     You can select `Device SDK` or` Simulator SDK` with * Configuration -> Target SDK. Please switch according to the execution environment.
-     * Target minimum Set iOS Version to at least `9.0`.
+
+1. If you have not edited Bundle Identifier etc., please press `Player Settings` and edit the necessary setting items.
+    * You can select `Device SDK` or` Simulator SDK` with * Configuration -> Target SDK. Please switch according to the execution environment.
+    * Target minimum Set iOS Version to at least `9.0`.
 1. Press `Build`.
 
 
@@ -100,8 +101,9 @@ In the adapter file GNSAdapterCARewardRewardVideoAd.m, set the screen direction 
   }
 ```
 
-### 2-3. Info.plist 編集 (Tapjoyを使用する場合のみ)
-Xcodeプロジェクトの<app name> Info.plistファイルに以下を追加してください：
+### 2-3. Info.plist edit (only when using Tapjoy)
+Add the following to the <app name> Info.plist file of the Xcode project:
+
 ```
 <key>NSAppTransportSecurity</key>
 <dict>

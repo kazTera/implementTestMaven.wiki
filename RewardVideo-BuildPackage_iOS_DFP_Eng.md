@@ -47,7 +47,7 @@ Please follow the procedure below to create it.
     * You can select `Device SDK` or` Simulator SDK` with * Configuration -> Target SDK. Please switch according to the execution environment.
     * Target minimum Set iOS Version to at least `9.0`.
 5. Press `Build`.
-6. (If you use the cocoapods) ```pod update``` run  
+6. (If you use the cocoapods) Run in the dir with xcode project ```pod update```
 7. ensure that it is the library is downloaded to the bottom of the Pods / Pods open the Xcode project side of xcworkspece side (if you are using cocoapods).
 
 ### 2. Add an adapter

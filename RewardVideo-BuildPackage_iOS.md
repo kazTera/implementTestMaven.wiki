@@ -80,7 +80,7 @@ https://github.com/geniee-ssp/Geniee-iOS-SDK/tree/master/rewardMediation
 すべてを有効にするにはrewardMediationディレクトリをプロジェクト直下にドラッグ・アンド・ドロップして追加してください。
 
 ### 2-1. Info.plist 編集 (AppLovinを使用する場合のみ)
-AppLovinを使用する場合のみ、Info.plist file（Open as > Source Code)に下記を追加してください(Valueの値に関してはGeniee担当にご連絡お願いします)。
+AppLovinを使用する場合のみ、Info.plist (Open as > Source Code)に下記を追加してください(XXXXXXの値に関してはGeniee担当にご連絡お願いします)。
 
 ```
 <key>AppLovinSdkKey</key>
@@ -104,7 +104,7 @@ AppLovinを使用する場合のみ、Info.plist file（Open as > Source Code)�
 ```
 
 ### 2-3. Info.plist 編集 (Tapjoyを使用する場合のみ)
-Xcodeプロジェクトの<app name> Info.plist （Open as > Source Code)ファイルに以下を追加してください：
+Xcodeプロジェクトの<app name> Info.plist (Open as > Source Code)ファイルに以下を追加してください：
 ```
 <key>NSAppTransportSecurity</key>
 <dict>

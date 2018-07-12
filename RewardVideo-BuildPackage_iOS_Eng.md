@@ -1,95 +1,98 @@
-# iOS Package build procedure
+# IOS package build procedure
 
-## iOS
+Please be created in accordance with the following procedure.
 
-Please follow the build procedure below.
+1. Create a xcodeproj
+1. Add Adapter
+1. Build Settings settings
+1. If you are introduced manually
 
-1. Creating xcodeproj
-1. Added framework
-1. Adding an adapter
-1. Addition of Libraries
-1. Target> Build Settings setting
-1. Target> Build Phases> Link Binary With Libraries setting
-1. Package creation
+### 1. Create a xcodeproj
 
+1. Choose> Build Settings - of the menu bar File.
+2. Select the iOS of the Platform.
+3. PlayServicesResolver-> Editor-> Please describe the ADNW to be used to GNDependencies. * (Please delete every iosPods tag if you do not want to use the cocoapods)
 
-### 1. Creating xcodeproj
+```
+<iosPods>
 
-1. Select File -> Build Settings from the menu bar.
-1. Select Platform iOS.
-1. If you have not edited Bundle Identifier etc., press `Player Settings` and edit the necessary setting items.
-    You can select `Device SDK` or` Simulator SDK` with * Configuration -> Target SDK. Please switch according to the execution environment.
-    * Target minimum Set iOS Version to at least `8.0`.
-1. Press `Build`.
-1. Open the created xcodeproj with Xcode.
+    <iosPod name="AdColony" version="~> 3.3.4" />
 
-### 2. Add framework
-Please download "iOS / Geniee - iOS - SDK - v. X. X. X. zip", "iOS / Reward Video - Adnws - SDK.zip" from the link below. .
-* [Library Download] (https://drive.google.com/open?id=0B9krMgcWEKzoeUJkZjNrX1gtX0E)
+    <iosPod name="AppLovinSDK" version="~> 5.0.1" />
 
-<br/>
-Import the framework into the project.
-<br/>
-drag and drop the following framework into the 'Frameworks' folder.
+    <iosPod name="MaioSDK" version="~> 1.3.0" />
 
-* GNAdSDK.framework
+    <iosPod name="NendSDK_iOS" version="~> 4.0.6" />
 
-<br/>
-Please add by dragging and dropping the framework of the ad network to be introduced into the Frameworks folder.
+    <iosPod name="TapjoySDK" version="~> 11.12.2" />
 
-* applovin(Add for each folder）
-* AdColony.framework
-* Maio.framework
-* UnityAds.framework
-* MediaSDK.framework
-* MediaSDK_Resources.bundle
-* Tapjoy.embeddedframework(Add for each folder）
-* VungleSDK.embeddedframework(Add for each folder）
+    <iosPod name="UnityAds" version="~> 2.2.1" />
 
+    <iosPod name="VungleSDK-iOS" version="~> 6.2.0" />
 
-### 3. Add adapter
-(xcworkspece if it is cocoapods use, non-cocoapods is xcodeproj) project, depending on the framework of the added ad network, please add drag-and-drop to the adapter to the folder.
+    <iosPod name="Geniee-iOS-SDK" version="~> 3.0.0" />
 
-* For UnityAds
+  </iosPods>
+
+```
+
+4. If you have not edited the like Bundle Identifier, press the `Player Settings`, please edit the setting you want.
+    * Configuration -> Target You can select the `Device SDK` or` Simulator SDK` in the SDK. Please be switched in response to the execution environment.
+    * Target minimum Please be set to `9.0` or more iOS Version.
+5. `Press the Build`.
+
+6. ensure that it is the library is downloaded to the bottom of the Pods / Pods open the Xcode project side of xcworkspece side (if you are using cocoapods).
+
+### 2. Add Adapter
+(Xcworkspece if it is cocoapods use, non-cocoapods is xcodeproj) project, depending on the framework of the added ad network, please add drag-and-drop to the adapter to the folder.
+
+Adapter, please obtained from the following uri.
+
+https://github.com/geniee-ssp/Geniee-iOS-SDK/tree/master/rewardMediation
+
+* In the case of UnityAds
     * GNSAdapterUnityAdsRewardVideoAd.h
     * GNSAdapterUnityAdsRewardVideoAd.m
-* For AdColony
+* In the case of AdColony
     * GNSAdapterAdColonyRewardVideoAd.h
     * GNSAdapterAdColonyRewardVideoAd.m
-* For Maio
+* In the case of Maio
     * GNSAdapterMaioRewardVideoAd.h
     * GNSAdapterMaioRewardVideoAd.m
-* For AppLovin
+* In the case of AppLovin
     * GNSAdapterAppLovinRewardVideoAd.h
     * GNSAdapterAppLovinRewardVideoAd.m
-* For CAReward
+* In the case of CAReward
     * GNSAdapterCARewardRewardVideoAd.h
     * GNSAdapterCARewardRewardVideoAd.m
-* For Tapjoy
+* In the case of Tapjoy
     * GNSAdapterTapjoyRewardVideoAd.h
     * GNSAdapterTapjoyRewardVideoAd.m
-* For Vungle
+* In the case of Vungle
     * GNSAdapterVungleRewardVideoAd.h
     * GNSAdapterVungleRewardVideoAd.m
-* For Nend
+* In the case of Nend
     * GNSAdapterNendRewardVideoAd.h
     * GNSAdapterNendRewardVideoAd.m
-* For Amoad
+* In the case of Amoad
     * GNSAdapterAmoadRewardVideoAd.h
     * GNSAdapterAmoadRewardVideoAd.m
 
-### 3-1. Info.plist editing (only when using AppLovin)
-Only when using AppLovin, please add the following to Info.plist file(Please contact Geniee in charge regarding the value of Value).
+Please add drag-and-drop the rewardMediation directory directly under the project to enable all.
 
-* Key: AppLovinSdkKey
-* Value: XXXXXX
+### 2-1. Info.plist editing (if you use the AppLovin only)
+If you want to use the AppLovin only, please add the following to the Info.plist (Open as> Source Code) (with respect to the value of XXXXXX please contact us to Geniee charge).
 
-### 3-2. Setting the screen orientation of video advertisement (only when using CAReward)
-In the adapter file GNSAdapterCARewardRewardVideoAd.m, set the screen direction of CAReward video advertisement according to the screen orientation of the application in the following place.
+```
+<key>AppLovinSdkKey</key>
+<string>XXXXXX</string>
+```
 
-* portrait: portrait orientation
-* landscape: landscape orientation
+### 2-2. Video ad screen orientation setting (if you use the CAReward only)
+Set the CAReward video ad screen orientation to suit the application screen orientation of the following portion of the adapter file GNSAdapterCARewardRewardVideoAd.m.
 
+* Portrait: portrait
+* Landscape: Landscape
 ```
   - (id<GNSAdNetworkExtras>)networkExtrasParameter:
   (GNSAdNetworkExtraParams *) parameter
@@ -101,130 +104,30 @@ In the adapter file GNSAdapterCARewardRewardVideoAd.m, set the screen direction 
   }
 ```
 
-### 3-3. Info.plist editing (only when using Tapjoy)
-Add the following to the <app name> Info.plist file of the Xcode project:
+### 2-3. Info.plist editing (if you use the Tapjoy only)
+Please add the following to the <app name> Info.plist (Open as> Source Code) file of your Xcode project:
 ```
-<key> NSAppTransportSecurity </key>
+<key>NSAppTransportSecurity</key>
 <dict>
-  <key> NSAllowsLocalNetworking </key>
+  <key>NSAllowsLocalNetworking</key>
   <true/>
-  <key> NSAllowsArbitraryLoads </key>
+  <key>NSAllowsArbitraryLoads</key>
   <true/>
 </dict>
-
 ```
 
-This is to allow Tapjoy's SDK to display cached content on the device. If you do not include this, Tapjoy's SDK needs to stream all content from Tapjoy's server.
+This is because the SDK of Tapjoy to be able to display the content that has been cached on the device. If you do not include this, SDK of Tapjoy will need to stream all of the content from the server of Tapjoy.
 
-### 4. Add Libraries
-Please add the following to the Libraries folder. (In Geniee - iOS - SDK - v. X. X. X -> GenieeAdsSDK -> libs)
-
-* Reachability.h
-* Reachability.m
-* KissXML (Please add each folder.)
-
-### 5. Target> Build Settings setting
-
-#### Other Linker Flags
-Please add the following.
-* - lxml 2
-* -fobjc-arc
-
-【_ _ AppLovin & Vungle is also added below added _ _]
-* -ObjC
-
-#### Header Search Paths
-Please add the following.
-* $ {SDKROOT} / usr / include / libxml 2
-
-
-#### Library Search Paths
-Please add the following.
-* $ (SRCROOT) / Libraries
-
-【_ _ AppLovin to use, also add the following _ _ _
-
-Please add the path to applovin according to the place you added. Below is an example.
-* $ (PROJECT_DIR) / applovin
-
+### 3. Target -> Build Settings (All)
 
 #### Enable Modules (C and Objective-C)
-Please set it to YES.
-
-### 6. Target> Build Phases> Link Binary With Libraries Settings
-Please add the following.
-
-* AdSupport.framework
-* AudioToolbox.framework
-* AVFoundation.framework
-* CoreFoundation.framework
-* CoreGraphics.framework
-* CoreLocation.framework
-* CoreMedia.framework
-* CoreTelephony.framework
-* Foundation.framework
-* libxml2.2.tbd
-* MessageUI.framework
-* QuartzCore.framework
-* SystemConfiguration.framework
-* UIkit.framework
-
-Please add the following according to the ad network to be introduced.
-
-#### AdColony
-* libz.1.2.5.tbd
-* EventKit.framework
-* EventKitUI.framework
-* MediaPlayer.framework
-* Social.framework (Set to Optional)
-* StoreKit.framework (Set to Optional)
-* WebKit.framework (Set to Optional)
-
-#### AppLovin
-* StoreKit.framework
-* WebKit.framework (Set to Optional)
-
-#### CAReward
-* WebKit.framework (Set to Optional)
-* StoreKit.framework (Set to Optional)
-
-#### Tapjoy
-* CFNetwork
-* CoreData
-* CoreMotion
-* ImageIO.framework (SDK 11.10 and higher)
-* libc++
-* libsqlite3.0
-* libz
-* MapKit
-* MediaPlayer
-* MobileCoreServices
-* PassKit (Can be marked Optional for compatibility with older version of  iOS)
-* Security
-* StoreKit (Can be marked Optional for compatibility with older versions iOS)
-
-#### Vungle
-* CFNetwork.frameworkk
-* libz.dylib or libz.tbd
-* libsqlite3.dylib or libsqlite3.tbd
-* MediaPlayer.frameworkk
-* StoreKit.framework
-* WebKit.framework (Set to Optional)
-
-### Nend
-* AdSupport.framework
-* Security.framework
-* ImageIO.framework
-* AVFoundation.framework
-* CoreMedia.framework
-* SystemConfiguration.framework
-* WebKit.framework
-* CoreLocation.framework
-* CoreMotion.framework
-* CoreTelephony.framework
+Please set to YES.
 
 
+#### introduction in Cocoapods will be more.
+* CAReward, because AMoAd we become with the corresponding non-Cocoapods, introduction, please refer to the introduction in the manual below.
 
 
-### 7. Package creation
-Please create an iOS package as usual.
+### 4. introduced manually (not recommended)
+
+[[Video Rewards ad (manual installation manual) | RewardVideo-BuildPackage_not_use_cocoapods_iOS_Eng]]

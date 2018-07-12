@@ -48,7 +48,7 @@ Please add by dragging and dropping the framework of the ad network to be introd
 
 
 ### 3. Add adapter
-Create the adapter folder (the folder name can be any other name) in the root of the project and drag and drop the adapter to the folder according to the framework of the added ad network and add it.
+(xcworkspece if it is cocoapods use, non-cocoapods is xcodeproj) project, depending on the framework of the added ad network, please add drag-and-drop to the adapter to the folder.
 
 * For UnityAds
     * GNSAdapterUnityAdsRewardVideoAd.h
@@ -62,19 +62,21 @@ Create the adapter folder (the folder name can be any other name) in the root of
 * For AppLovin
     * GNSAdapterAppLovinRewardVideoAd.h
     * GNSAdapterAppLovinRewardVideoAd.m
-* CAReward case
+* For CAReward
     * GNSAdapterCARewardRewardVideoAd.h
     * GNSAdapterCARewardRewardVideoAd.m
-* In case of Tapjoy
+* For Tapjoy
     * GNSAdapterTapjoyRewardVideoAd.h
     * GNSAdapterTapjoyRewardVideoAd.m
-* Vungle case
+* For Vungle
     * GNSAdapterVungleRewardVideoAd.h
     * GNSAdapterVungleRewardVideoAd.m
 * For Nend
     * GNSAdapterNendRewardVideoAd.h
     * GNSAdapterNendRewardVideoAd.m
-
+* For Amoad
+    * GNSAdapterAmoadRewardVideoAd.h
+    * GNSAdapterAmoadRewardVideoAd.m
 
 ### 3-1. Info.plist editing (only when using AppLovin)
 Only when using AppLovin, please add the following to Info.plist file(Please contact Geniee in charge regarding the value of Value).

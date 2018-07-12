@@ -1,4 +1,4 @@
-# 動画リワードiOSビルド手順
+# iOSパッケージビルド手順
 
 下記手順に従って作成してください。
 
@@ -10,8 +10,8 @@
 ### 1. xcodeprojの作成
 
 1. メニューバーの File -> Build Settings の順に選択します。
-1. Platform の iOS を選択します。
-1. PlayServicesResolver->Editor->GNDependenciesに使用するADNWを記述してください。　*(cocoapodsを使用しない場合はiosPodsタグ毎削除してださい)
+2. Platform の iOS を選択します。
+3. PlayServicesResolver->Editor->GNDependenciesに使用するADNWを記述してください。　*(cocoapodsを使用しない場合はiosPodsタグ毎削除してださい)
    
 ```
 <iosPods>
@@ -43,14 +43,14 @@
 
 ```
 
-1. Bundle Identifierなどを編集していない場合は、 `Player Settings` を押し、必要な設定項目を編集してください。
+4. Bundle Identifierなどを編集していない場合は、 `Player Settings` を押し、必要な設定項目を編集してください。
     * Configuration -> Target SDKで　`Device SDK`　か　`Simulator SDK`　の選択が出来ます。実行環境に応じて切り替えてください。
     * Target minimum iOS Version を`9.0`以上に設定してください。
-1. `Build` を押します。
+5. `Build` を押します。
 
 
 ### 2. アダプタ追加
-プロジェクト(cocoapods使用されている場合はworkspece,非cocoapodsはxcodeproj)に、追加したアドネットワークのフレームワークに応じて、アダプタをフォルダにドラッグ・アンド・ドロップして追加してください。
+プロジェクト(cocoapods使用されている場合はxcworkspece,非cocoapodsはxcodeproj)に、追加したアドネットワークのフレームワークに応じて、アダプタをフォルダにドラッグ・アンド・ドロップして追加してください。
 
 Adapterは下記uriから取得してください。
 
@@ -77,6 +77,12 @@ Adapterは下記uriから取得してください。
 * Vungleの場合
     * GNSAdapterVungleRewardVideoAd.h
     * GNSAdapterVungleRewardVideoAd.m
+* Nendの場合
+    * GNSAdapterNendRewardVideoAd.h
+    * GNSAdapterNendRewardVideoAd.m
+* Amoadの場合
+    * GNSAdapterAmoadRewardVideoAd.h
+    * GNSAdapterAmoadRewardVideoAd.m
 
 ### 2-1. Info.plist 編集 (AppLovinを使用する場合のみ)
 AppLovinを使用する場合のみ、Info.plist file に下記を追加してください(Valueの値に関してはGeniee担当にご連絡お願いします)。

@@ -30,11 +30,12 @@ However, please do not output logs when releasing the application.
 #### Setting Debug log output
 1. Add the following to Assets / Plugins / Android / AndroidManifest.xml.
 
-`` `
+```
 <meta-data
-             android: name = "jp.co.geniee.gnadsdk.rewardvideo.gnslogger.priority"
-             android: value = "INFO" />
-`` `
+            android:name="jp.co.geniee.gnadsdk.rewardvideo.gnslogger.priority"
+            android:value="INFO" />
+```
+
 2. Debug log will appear in logcat on Android side.
 
 ### iOS

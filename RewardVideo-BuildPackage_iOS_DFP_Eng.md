@@ -1,4 +1,4 @@
-#RewardVideo iOS Build Procedure
+# iOS Package build procedure
 
 Please follow the procedure below to create it.
 
@@ -50,7 +50,7 @@ Please follow the procedure below to create it.
 
 
 ### 2. Add an adapter
-In the project (workspece if cocoapods is used, xcodeproj for non-cocoapods), add the adapter by dragging and dropping it to the folder according to the framework of the added ad network.
+In the project (xcworkspece if cocoapods is used, xcodeproj for non-cocoapods), add the adapter by dragging and dropping it to the folder according to the framework of the added ad network.
 
 Please obtain the Adapter from uri below.
 
@@ -77,6 +77,12 @@ Please obtain the Adapter from uri below.
 * For Vungle
     * GNSAdapterVungleRewardVideoAd.h
     * GNSAdapterVungleRewardVideoAd.m
+* For Nend
+    * GNSAdapterNendRewardVideoAd.h
+    * GNSAdapterNendRewardVideoAd.m
+* For Amoad
+    * GNSAdapterAmoadRewardVideoAd.h
+    * GNSAdapterAmoadRewardVideoAd.m
 
 ### 2-1. Info.plist editing (only when using AppLovin)
 Only when using AppLovin, please add the following to Info.plist file(Please contact Geniee in charge regarding the value of Value).

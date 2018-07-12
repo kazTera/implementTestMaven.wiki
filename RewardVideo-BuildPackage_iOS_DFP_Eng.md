@@ -47,7 +47,8 @@ Please follow the procedure below to create it.
     * You can select `Device SDK` or` Simulator SDK` with * Configuration -> Target SDK. Please switch according to the execution environment.
     * Target minimum Set iOS Version to at least `9.0`.
 5. Press `Build`.
-6. ensure that it is the library is downloaded to the bottom of the Pods / Pods open the Xcode project side of xcworkspece side (if you are using cocoapods).
+6. (If you use the cocoapods) ```pod update``` run  
+7. ensure that it is the library is downloaded to the bottom of the Pods / Pods open the Xcode project side of xcworkspece side (if you are using cocoapods).
 
 ### 2. Add an adapter
 In the project (xcworkspece if cocoapods is used, xcodeproj for non-cocoapods), add the adapter by dragging and dropping it to the folder according to the framework of the added ad network.

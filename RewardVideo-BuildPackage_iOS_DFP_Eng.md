@@ -50,7 +50,7 @@ Please follow the procedure below to create it.
 
 
 ### 2. Add an adapter
-In the project (workspece if cocoapods is used, xcodeproj for non-cocoapods), add the adapter by dragging and dropping it to the folder according to the framework of the added ad network.
+In the project (xcworkspece if cocoapods is used, xcodeproj for non-cocoapods), add the adapter by dragging and dropping it to the folder according to the framework of the added ad network.
 
 Please obtain the Adapter from uri below.
 

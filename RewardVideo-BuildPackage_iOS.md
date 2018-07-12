@@ -76,13 +76,15 @@ https://github.com/geniee-ssp/Geniee-iOS-SDK/tree/master/rewardMediation
     * GNSAdapterAmoadRewardVideoAd.h
     * GNSAdapterAmoadRewardVideoAd.m
 
+すべてを有効にするにはrewardMediationディレクトリをプロジェクト直下にドラッグ・アンド・ドロップして追加してください。
+
 ### 2-1. Info.plist 編集 (AppLovinを使用する場合のみ)
-AppLovinを使用する場合のみ、Info.plist file に下記を追加してください(Valueの値に関してはGeniee担当にご連絡お願いします)。
+AppLovinを使用する場合のみ、Info.plist file（Open as > Source Code)に下記を追加してください(Valueの値に関してはGeniee担当にご連絡お願いします)。
 
-
-* Key: AppLovinSdkKey
-* Value: XXXXXX
-
+```
+<key>AppLovinSdkKey</key>
+<string>XXXXXX</string>
+```
 
 ### 2-2. 動画広告の画面向き 設定 (CARewardを使用する場合のみ)
 アダプターファイルGNSAdapterCARewardRewardVideoAd.mの下記箇所にアプリの画面向きに合わせてCAReward動画広告の画面向きを設定します。
@@ -101,7 +103,7 @@ AppLovinを使用する場合のみ、Info.plist file に下記を追加して�
 ```
 
 ### 2-3. Info.plist 編集 (Tapjoyを使用する場合のみ)
-Xcodeプロジェクトの<app name> Info.plistファイルに以下を追加してください：
+Xcodeプロジェクトの<app name> Info.plist （Open as > Source Code)ファイルに以下を追加してください：
 ```
 <key>NSAppTransportSecurity</key>
 <dict>

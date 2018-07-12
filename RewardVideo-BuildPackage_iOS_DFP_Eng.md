@@ -10,8 +10,8 @@ Please follow the procedure below to create it.
 ### 1. Creating xcodeproj
 
 1. Select File -> Build Settings from the menu bar.
-1. Select Platform iOS.
-1. Describe the ADNW to be used for PlayServicesResolver-> Editor-> GND dependencies. * (If you do not use cocoapods please delete every iosPods tag)
+2. Select Platform iOS.
+3. Describe the ADNW to be used for PlayServicesResolver-> Editor-> GND dependencies. * (If you do not use cocoapods please delete every iosPods tag)
    
 ```
 <iosPods>
@@ -43,11 +43,11 @@ Please follow the procedure below to create it.
 
 ```
 
-1. If you have not edited Bundle Identifier etc., please press `Player Settings` and edit the necessary setting items.
+4. If you have not edited Bundle Identifier etc., please press `Player Settings` and edit the necessary setting items.
     * You can select `Device SDK` or` Simulator SDK` with * Configuration -> Target SDK. Please switch according to the execution environment.
     * Target minimum Set iOS Version to at least `9.0`.
-1. Press `Build`.
-
+5. Press `Build`.
+6. ensure that it is the library is downloaded to the bottom of the Pods / Pods open the Xcode project side of xcworkspece side (if you are using cocoapods).
 
 ### 2. Add an adapter
 In the project (xcworkspece if cocoapods is used, xcodeproj for non-cocoapods), add the adapter by dragging and dropping it to the folder according to the framework of the added ad network.
@@ -85,11 +85,15 @@ Please obtain the Adapter from uri below.
     * GNSAdapterAmoadRewardVideoAd.h
     * GNSAdapterAmoadRewardVideoAd.m
 
-### 2-1. Info.plist editing (only when using AppLovin)
-Only when using AppLovin, please add the following to Info.plist file(Please contact Geniee in charge regarding the value of Value).
+Please add drag-and-drop the rewardMediation directory directly under the project to enable all.
 
-* Key: AppLovinSdkKey
-* Value: XXXXXXX
+### 2-1. Info.plist editing (only when using AppLovin)
+Only when using AppLovin, please add the following to Info.plist (Open as> Source Code)(Please contact Geniee in charge regarding the value of XXXXXX).
+
+```
+<key>AppLovinSdkKey</key>
+<string>XXXXXX</string>
+```
 
 ### 2-2. Screen orientation setting for RewardVideo advertisement (only when using CAReward)
 In the adapter file GNSAdapterCARewardRewardVideoAd.m, set the screen direction of CAReward RewardVideo advertisement according to the screen orientation of the application in the following place.
@@ -109,7 +113,7 @@ In the adapter file GNSAdapterCARewardRewardVideoAd.m, set the screen direction 
 ```
 
 ### 2-3. Info.plist edit (only when using Tapjoy)
-Add the following to the <app name> Info.plist file of the Xcode project:
+Add the following to the <app name> Info.plist (Open as> Source Code) of the Xcode project:
 
 ```
 <key>NSAppTransportSecurity</key>
@@ -124,7 +128,7 @@ Add the following to the <app name> Info.plist file of the Xcode project:
 This is to allow Tapjoy's SDK to display cached content on the device. If you do not include this, Tapjoy's SDK needs to stream all content from Tapjoy's server.
 
 
-### 3. Target -> Build Settings
+### 3. Target -> Build Settings (All)
 
 #### Enable Modules(C and Objective-C)
 Please set it to YES.

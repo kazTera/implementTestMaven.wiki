@@ -77,6 +77,12 @@ Please obtain the Adapter from uri below.
 * For Vungle
     * GNSAdapterVungleRewardVideoAd.h
     * GNSAdapterVungleRewardVideoAd.m
+* For Nend
+    * GNSAdapterNendRewardVideoAd.h
+    * GNSAdapterNendRewardVideoAd.m
+* For Amoad
+    * GNSAdapterAmoadRewardVideoAd.h
+    * GNSAdapterAmoadRewardVideoAd.m
 
 ### 2-1. Info.plist editing (only when using AppLovin)
 Only when using AppLovin, please add the following to Info.plist file(Please contact Geniee in charge regarding the value of Value).

@@ -62,19 +62,21 @@ Please add by dragging and dropping the framework of the ad network to be introd
 * For AppLovin
     * GNSAdapterAppLovinRewardVideoAd.h
     * GNSAdapterAppLovinRewardVideoAd.m
-* CAReward case
+* For CAReward
     * GNSAdapterCARewardRewardVideoAd.h
     * GNSAdapterCARewardRewardVideoAd.m
-* In case of Tapjoy
+* For Tapjoy
     * GNSAdapterTapjoyRewardVideoAd.h
     * GNSAdapterTapjoyRewardVideoAd.m
-* Vungle case
+* For Vungle
     * GNSAdapterVungleRewardVideoAd.h
     * GNSAdapterVungleRewardVideoAd.m
 * For Nend
     * GNSAdapterNendRewardVideoAd.h
     * GNSAdapterNendRewardVideoAd.m
-
+* For Amoad
+    * GNSAdapterAmoadRewardVideoAd.h
+    * GNSAdapterAmoadRewardVideoAd.m
 
 ### 3-1. Info.plist editing (only when using AppLovin)
 Only when using AppLovin, please add the following to Info.plist file(Please contact Geniee in charge regarding the value of Value).

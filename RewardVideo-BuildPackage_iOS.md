@@ -39,7 +39,7 @@
     * Configuration -> Target SDKで　`Device SDK`　か　`Simulator SDK`　の選択が出来ます。実行環境に応じて切り替えてください。
     * Target minimum iOS Version を`9.0`以上に設定してください。
 5. `Build` を押します。
-6. (cocoapodsを使用する場合) ```pod update```を実行
+6. (cocoapodsを使用する場合) ```pod update```をxcodeプロジェクト内で実行
 7. (cocoapodsを使用する場合)xcworkspece側のXcodeプロジェクト側を開きPods/Podsの下にライブラリがダウンロードされてることを確認。
 
 ### 2. アダプタ追加

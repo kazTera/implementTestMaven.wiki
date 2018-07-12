@@ -81,6 +81,26 @@ Please follow the build procedure below.
 
 	* jp.co.geniee.gnadsdk.GNAdSDK-3.1.0.aar
 
+	
+5. Open `PlayServicesResolver>Editor>GNDependencies` and get the GNAdDFPRewardMediationAdapter by writing:
+
+	```
+    <!-- GNAdDFPRewardMediationAdapter -->
+    <androidPackage spec="jp.co.geniee.gnaddfprewardmediationadapter:GNAdDFPRewardMediationAdapter:1.0.0">
+    <androidSdkPackageIds>
+        <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
+      </androidSdkPackageIds>
+      <repositories>
+        <repository>https://raw.github.com/geniee-ssp/Geniee-Android-SDK/master/repository</repository>
+      </repositories>
+    </androidPackage>
+	```
+	
+	Please make sure that the Geniss SDK file to be used has the following library created under `Assets>Plugins>Android`.
+
+	* jp.co.geniee.gnaddfprewardmediationadapter. GNAdDFPRewardMediationAdapter-1.0.0.aar
+
+
 6. Open `PlayServicesResolver>Editor>GNDependencies` and install` GNSRewardAdapter` by adding the following. Depending on the ad network to be acquired, change the description.
 
 	<details><summary>When introducing all ad networks at once</summary>

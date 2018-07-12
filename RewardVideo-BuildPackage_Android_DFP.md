@@ -81,6 +81,25 @@
 
 	* jp.co.geniee.gnadsdk.GNAdSDK-3.1.0.aar
 
+	
+5. `PlayServicesResolver>Editor>GNDependencies` を開き、GNAdDFPRewardMediationAdapterを取得するために、以下を記述します。
+
+	```
+    <!-- GNAdDFPRewardMediationAdapter -->
+    <androidPackage spec="jp.co.geniee.gnaddfprewardmediationadapter:GNAdDFPRewardMediationAdapter:1.0.0">
+    <androidSdkPackageIds>
+        <androidSdkPackageId>extra-geniee-repository</androidSdkPackageId>
+      </androidSdkPackageIds>
+      <repositories>
+        <repository>https://raw.github.com/geniee-ssp/Geniee-Android-SDK/master/repository</repository>
+      </repositories>
+    </androidPackage>
+	```
+	使用するGeniss SDKファイルが Assets > Plugins > Android 直下に以下のライブラリが生成されていることを確認してください。
+
+	* jp.co.geniee.gnaddfprewardmediationadapter. GNAdDFPRewardMediationAdapter-1.0.0.aar
+
+
 6. `PlayServicesResolver > Editor > GNDependencies` を開き、以下を追記することで`GNSRewardAdapter`を導入します。アドネットワークによって、記載を変更します。
 
 	<details><summary>全アドネットワークを一括で導入する場合</summary>

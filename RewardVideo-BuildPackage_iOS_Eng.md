@@ -48,7 +48,7 @@ Please add by dragging and dropping the framework of the ad network to be introd
 
 
 ### 3. Add adapter
-Create the adapter folder (the folder name can be any other name) in the root of the project and drag and drop the adapter to the folder according to the framework of the added ad network and add it.
+(xcworkspece if it is cocoapods use, non-cocoapods is xcodeproj) project, depending on the framework of the added ad network, please add drag-and-drop to the adapter to the folder.
 
 * For UnityAds
     * GNSAdapterUnityAdsRewardVideoAd.h

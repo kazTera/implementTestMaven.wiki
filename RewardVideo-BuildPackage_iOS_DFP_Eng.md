@@ -56,31 +56,32 @@ Please obtain the Adapter from uri below.
 
 [https://github.com/geniee-ssp/Geniee-iOS-SDK/tree/master/rewardMediation](https://github.com/geniee-ssp/Geniee-iOS-SDK/tree/master/rewardMediation)
 
-* For UnityAds
+
+* In the case of UnityAds
     * GNSAdapterUnityAdsRewardVideoAd.h
     * GNSAdapterUnityAdsRewardVideoAd.m
-* For AdColony
+* In the case of AdColony
     * GNSAdapterAdColonyRewardVideoAd.h
     * GNSAdapterAdColonyRewardVideoAd.m
-* For Maio
+* In the case of Maio
     * GNSAdapterMaioRewardVideoAd.h
     * GNSAdapterMaioRewardVideoAd.m
-* For AppLovin
+* In the case of AppLovin
     * GNSAdapterAppLovinRewardVideoAd.h
     * GNSAdapterAppLovinRewardVideoAd.m
-* For CAReward
+* In the case of CAReward
     * GNSAdapterCARewardRewardVideoAd.h
     * GNSAdapterCARewardRewardVideoAd.m
-* For Tapjoy
+* In the case of Tapjoy
     * GNSAdapterTapjoyRewardVideoAd.h
     * GNSAdapterTapjoyRewardVideoAd.m
-* For Vungle
+* In the case of Vungle
     * GNSAdapterVungleRewardVideoAd.h
     * GNSAdapterVungleRewardVideoAd.m
-* For Nend
+* In the case of Nend
     * GNSAdapterNendRewardVideoAd.h
     * GNSAdapterNendRewardVideoAd.m
-* For Amoad
+* In the case of Amoad
     * GNSAdapterAmoadRewardVideoAd.h
     * GNSAdapterAmoadRewardVideoAd.m
 

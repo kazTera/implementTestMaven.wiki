@@ -48,6 +48,7 @@
     * Target minimum iOS Version を`9.0`以上に設定してください。
 5. `Build` を押します。
 
+6. (cocoapodsを使用する場合)xcworkspece側のXcodeプロジェクト側を開きPods/Podsの下にライブラリがダウンロードされてることを確認。
 
 ### 2. アダプタ追加
 プロジェクト(cocoapods使用されている場合はxcworkspece,非cocoapodsはxcodeproj)に、追加したアドネットワークのフレームワークに応じて、アダプタをフォルダにドラッグ・アンド・ドロップして追加してください。
@@ -84,11 +85,15 @@ Adapterは下記uriから取得してください。
     * GNSAdapterAmoadRewardVideoAd.h
     * GNSAdapterAmoadRewardVideoAd.m
 
-### 2-1. Info.plist 編集 (AppLovinを使用する場合のみ)
-AppLovinを使用する場合のみ、Info.plist file に下記を追加してください(Valueの値に関してはGeniee担当にご連絡お願いします)。
+すべてを有効にするにはrewardMediationディレクトリをプロジェクト直下にドラッグ・アンド・ドロップして追加してください。
 
-* Key: AppLovinSdkKey
-* Value: XXXXXX
+### 2-1. Info.plist 編集 (AppLovinを使用する場合のみ)
+AppLovinを使用する場合のみ、Info.plist (Open as > Source Code) に下記を追加してください(XXXXXXの値に関してはGeniee担当にご連絡お願いします)。
+
+```
+<key>AppLovinSdkKey</key>
+<string>XXXXXX</string>
+```
 
 
 ### 2-2. 動画広告の画面向き 設定 (CARewardを使用する場合のみ)
@@ -109,7 +114,7 @@ AppLovinを使用する場合のみ、Info.plist file に下記を追加して�
 ```
 
 ### 2-3. Info.plist 編集 (Tapjoyを使用する場合のみ)
-Xcodeプロジェクトの<app name> Info.plistファイルに以下を追加してください：
+Xcodeプロジェクトの<app name> Info.plist (Open as > Source Code)ファイルに以下を追加してください：
 
 ```
 <key>NSAppTransportSecurity</key>

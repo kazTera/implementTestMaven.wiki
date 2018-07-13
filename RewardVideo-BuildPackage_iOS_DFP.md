@@ -145,6 +145,9 @@ YESに設定してください。
 
 [[動画リワード広告(手動導入マニュアル)|RewardVideo-BuildPackage_not_use_cocoapods_iOS]]
 
-
-
+#### GenieeDFPリワードメディエーションアダプタの導入
+1. https://github.com/geniee-ssp/Geniee-iOS-SDK/tree/master/GNAdDFPRewardMediationAdapter/Framework/
+からGNAdDFPRewardMediationAdapter.frameworkをDL
+1. GNAdDFPRewardMediationAdapter.frameworkをFrameworkにドラッグアンドドロップ
+1. GeneralのLinked Frameworks and LibrariesにあるGNAdDFPRewardMediationAdapter.frameworkを削除して、Embedded Binariesに追加する
 

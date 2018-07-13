@@ -150,4 +150,5 @@ YESに設定してください。
 からGNAdDFPRewardMediationAdapter.frameworkをDL
 1. GNAdDFPRewardMediationAdapter.frameworkをFrameworkにドラッグアンドドロップ
 1. GeneralのLinked Frameworks and LibrariesにあるGNAdDFPRewardMediationAdapter.frameworkを削除して、Embedded Binariesに追加する
+![](images/unity-DFPAdapter-EmbeddedBinaries.png)
 

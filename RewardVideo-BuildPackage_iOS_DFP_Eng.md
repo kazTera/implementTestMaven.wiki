@@ -146,6 +146,6 @@ Please set it to YES.
 DL the GNAdDFPRewardMediationAdapter.framework from
 1. Drag and drop the GNAdDFPRewardMediationAdapter.framework to the Framework
 1. Remove the GNAdDFPRewardMediationAdapter.framework in the Linked Frameworks and Libraries of the General, to add to the Embedded Binaries
-! [] (images/unity-DFPAdapter-EmbeddedBinaries.png)
+![](images/unity-DFPAdapter-EmbeddedBinaries.png)
 
 

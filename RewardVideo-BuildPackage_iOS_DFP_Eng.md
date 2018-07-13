@@ -141,11 +141,11 @@ Please set it to YES.
 
 [[RewardVideo advertisement (manual installation manual)|RewardVideo-BuildPackage_not_use_cocoapods_iOS_Eng]]
 
-The introduction of the #### GenieeDFP Rewards mediation adapter
+#### The introduction of GenieeDFP Rewards mediation adapter
 1. https://github.com/geniee-ssp/Geniee-iOS-SDK/tree/master/GNAdDFPRewardMediationAdapter/Framework/
 DL the GNAdDFPRewardMediationAdapter.framework from
 1. Drag and drop the GNAdDFPRewardMediationAdapter.framework to the Framework
 1. Remove the GNAdDFPRewardMediationAdapter.framework in the Linked Frameworks and Libraries of the General, to add to the Embedded Binaries
-! [] (Images / unity-DFPAdapter-EmbeddedBinaries.png)
+! [] (Images/unity-DFPAdapter-EmbeddedBinaries.png)
 
 
